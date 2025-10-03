@@ -1,0 +1,252 @@
+\doxysection{Playlist\+Menu.\+java}
+\hypertarget{_playlist_menu_8java_source}{}\label{_playlist_menu_8java_source}\index{music-\/app/src/main/java/com/valarmorghulis/music/PlaylistMenu.java@{music-\/app/src/main/java/com/valarmorghulis/music/PlaylistMenu.java}}
+\mbox{\hyperlink{_playlist_menu_8java}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00001}00001\ }
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00006}00006\ \textcolor{keyword}{package\ }com.valarmorghulis.music;}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00007}00007\ }
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00008}00008\ \textcolor{keyword}{import}\ java.awt.BorderLayout;}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00009}00009\ \textcolor{keyword}{import}\ java.awt.GridLayout;}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00010}00010\ \textcolor{keyword}{import}\ java.util.Collection;}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00011}00011\ \textcolor{keyword}{import}\ java.util.List;}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00012}00012\ }
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00013}00013\ \textcolor{keyword}{import}\ javax.swing.DefaultListModel;}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00014}00014\ \textcolor{keyword}{import}\ javax.swing.JButton;}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00015}00015\ \textcolor{keyword}{import}\ javax.swing.JFrame;}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00016}00016\ \textcolor{keyword}{import}\ javax.swing.JList;}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00017}00017\ \textcolor{keyword}{import}\ javax.swing.JOptionPane;}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00018}00018\ \textcolor{keyword}{import}\ javax.swing.JPanel;}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00019}00019\ \textcolor{keyword}{import}\ javax.swing.JScrollPane;}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00020}00020\ \textcolor{keyword}{import}\ javax.swing.ListSelectionModel;}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00021}00021\ \textcolor{keyword}{import}\ javax.swing.JLabel;}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00022}00022\ \textcolor{keyword}{import}\ javax.swing.ImageIcon;}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00023}00023\ \textcolor{keyword}{import}\ java.awt.Color;}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00024}00024\ \textcolor{keyword}{import}\ java.awt.Font;}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00025}00025\ }
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00031}00031\ \textcolor{keyword}{class\ }PlaylistMenu\ \textcolor{keyword}{extends}\ JFrame\ \{}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00035}00035\ \ \ \ \ \textcolor{keyword}{private}\ PlaylistManager\ playlistManager;\ \textcolor{comment}{//\ Playlist\ yöneticisi}}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00036}00036\ \ \ \ \ }
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00040}00040\ \ \ \ \ \textcolor{keyword}{private}\ SongManager\ songManager;\ \textcolor{comment}{//\ Şarkı\ yöneticisi}}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00041}00041\ \ \ \ \ }
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00045}00045\ \ \ \ \ \textcolor{keyword}{private}\ JList<Playlist>\ playlistJList;\ \textcolor{comment}{//\ Playlist\ listesi}}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00046}00046\ \ \ \ \ }
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00050}00050\ \ \ \ \ \textcolor{keyword}{private}\ DefaultListModel<Playlist>\ playlistModel;\ \textcolor{comment}{//\ Playlist\ modeli}}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00051}00051\ }
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00057}00057\ \ \ \ \ \textcolor{keyword}{public}\ PlaylistMenu(PlaylistManager\ playlistManager,\ SongManager\ songManager)\ \{}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00058}00058\ \ \ \ \ \ \ \ \ getContentPane().setBackground(\textcolor{keyword}{new}\ Color(216,\ 191,\ 216));}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00059}00059\ \ \ \ \ \ \ \ \ this.playlistManager\ =\ playlistManager;}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00060}00060\ \ \ \ \ \ \ \ \ this.songManager\ =\ songManager;}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00061}00061\ \ \ \ \ \ \ \ \ setTitle(\textcolor{stringliteral}{"{}Playlist\ Menu"{}});}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00062}00062\ \ \ \ \ \ \ \ \ setSize(634,\ 400);}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00063}00063\ \ \ \ \ \ \ \ \ setDefaultCloseOperation(JFrame.DISPOSE\_ON\_CLOSE);}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00064}00064\ }
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00065}00065\ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ Playlist\ Modeli\ ve\ Listesi}}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00066}00066\ \ \ \ \ \ \ \ \ playlistModel\ =\ \textcolor{keyword}{new}\ DefaultListModel<>();}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00067}00067\ \ \ \ \ \ \ \ \ playlistJList\ =\ \textcolor{keyword}{new}\ JList<>(playlistModel);}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00068}00068\ \ \ \ \ \ \ \ \ playlistJList.setFont(\textcolor{keyword}{new}\ Font(\textcolor{stringliteral}{"{}Tahoma"{}},\ Font.PLAIN,\ 13));}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00069}00069\ \ \ \ \ \ \ \ \ playlistJList.setForeground(Color.WHITE);}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00070}00070\ \ \ \ \ \ \ \ \ playlistJList.setBackground(Color.BLACK);}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00071}00071\ \ \ \ \ \ \ \ \ playlistJList.setSelectionMode(ListSelectionModel.SINGLE\_SELECTION);}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00072}00072\ \ \ \ \ \ \ \ \ loadPlaylists();}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00073}00073\ }
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00074}00074\ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ Sağ\ panel:\ Playlist\ işlemleri}}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00075}00075\ \ \ \ \ \ \ \ \ JPanel\ buttonPanel\ =\ \textcolor{keyword}{new}\ JPanel();}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00076}00076\ \ \ \ \ \ \ \ \ buttonPanel.setBackground(Color.BLACK);}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00077}00077\ \ \ \ \ \ \ \ \ buttonPanel.setBounds(156,\ 0,\ 475,\ 361);}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00078}00078\ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00079}00079\ \ \ \ \ \ \ \ \ JButton\ createButton\ =\ \textcolor{keyword}{new}\ JButton(\textcolor{stringliteral}{"{}Create\ Playlist"{}});}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00080}00080\ \ \ \ \ \ \ \ \ createButton.setFont(\textcolor{keyword}{new}\ Font(\textcolor{stringliteral}{"{}Bookman\ Old\ Style"{}},\ Font.BOLD,\ 14));}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00081}00081\ \ \ \ \ \ \ \ \ createButton.setBorderPainted(\textcolor{keyword}{false});}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00082}00082\ \ \ \ \ \ \ \ \ createButton.setBackground(\textcolor{keyword}{new}\ Color(216,\ 191,\ 216));}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00083}00083\ \ \ \ \ \ \ \ \ createButton.setBounds(10,\ 270,\ 142,\ 66);}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00084}00084\ \ \ \ \ \ \ \ \ createButton.addActionListener(e\ -\/>\ createPlaylist());}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00085}00085\ }
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00086}00086\ \ \ \ \ \ \ \ \ JButton\ editButton\ =\ \textcolor{keyword}{new}\ JButton(\textcolor{stringliteral}{"{}Edit\ Playlist"{}});}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00087}00087\ \ \ \ \ \ \ \ \ editButton.setFont(\textcolor{keyword}{new}\ Font(\textcolor{stringliteral}{"{}Bookman\ Old\ Style"{}},\ Font.BOLD,\ 14));}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00088}00088\ \ \ \ \ \ \ \ \ editButton.setBorderPainted(\textcolor{keyword}{false});}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00089}00089\ \ \ \ \ \ \ \ \ editButton.setBackground(\textcolor{keyword}{new}\ Color(216,\ 191,\ 216));}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00090}00090\ \ \ \ \ \ \ \ \ editButton.setBounds(314,\ 270,\ 142,\ 66);}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00091}00091\ \ \ \ \ \ \ \ \ editButton.addActionListener(e\ -\/>\ editPlaylist());}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00092}00092\ }
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00093}00093\ \ \ \ \ \ \ \ \ JButton\ deleteButton\ =\ \textcolor{keyword}{new}\ JButton(\textcolor{stringliteral}{"{}Delete\ Playlist"{}});}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00094}00094\ \ \ \ \ \ \ \ \ deleteButton.setFont(\textcolor{keyword}{new}\ Font(\textcolor{stringliteral}{"{}Bookman\ Old\ Style"{}},\ Font.BOLD,\ 14));}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00095}00095\ \ \ \ \ \ \ \ \ deleteButton.setBorderPainted(\textcolor{keyword}{false});}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00096}00096\ \ \ \ \ \ \ \ \ deleteButton.setBackground(\textcolor{keyword}{new}\ Color(216,\ 191,\ 216));}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00097}00097\ \ \ \ \ \ \ \ \ deleteButton.setBounds(162,\ 270,\ 142,\ 66);}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00098}00098\ \ \ \ \ \ \ \ \ deleteButton.addActionListener(e\ -\/>\ deletePlaylist());}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00099}00099\ \ \ \ \ \ \ \ \ buttonPanel.setLayout(\textcolor{keyword}{null});}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00100}00100\ }
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00101}00101\ \ \ \ \ \ \ \ \ buttonPanel.add(createButton);}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00102}00102\ \ \ \ \ \ \ \ \ buttonPanel.add(editButton);}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00103}00103\ \ \ \ \ \ \ \ \ buttonPanel.add(deleteButton);}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00104}00104\ \ \ \ \ \ \ \ \ getContentPane().setLayout(\textcolor{keyword}{null});}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00105}00105\ }
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00106}00106\ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ Pencereye\ ekle}}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00107}00107\ \ \ \ \ \ \ \ \ JScrollPane\ scrollPane\ =\ \textcolor{keyword}{new}\ JScrollPane(playlistJList);}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00108}00108\ \ \ \ \ \ \ \ \ scrollPane.setBounds(8,\ 10,\ 139,\ 339);}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00109}00109\ \ \ \ \ \ \ \ \ getContentPane().add(scrollPane);}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00110}00110\ \ \ \ \ \ \ \ \ getContentPane().add(buttonPanel);}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00111}00111\ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00112}00112\ \ \ \ \ \ \ \ \ JLabel\ lblNewLabel\ =\ \textcolor{keyword}{new}\ JLabel();}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00113}00113\ \ \ \ \ \ \ \ \ lblNewLabel.setIcon(\textcolor{keyword}{new}\ ImageIcon(getClass().getResource(\textcolor{stringliteral}{"{}/assets/nota.png"{}})));}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00114}00114\ \ \ \ \ \ \ \ \ lblNewLabel.setBounds(-\/21,\ 0,\ 486,\ 259);}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00115}00115\ \ \ \ \ \ \ \ \ buttonPanel.add(lblNewLabel);}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00116}00116\ }
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00117}00117\ \ \ \ \ \ \ \ \ setVisible(\textcolor{keyword}{true});}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00118}00118\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00119}00119\ }
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00123}00123\ \ \ \ \ \textcolor{keyword}{private}\ \textcolor{keywordtype}{void}\ loadPlaylists()\ \{}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00124}00124\ \ \ \ \ \ \ \ \ Collection<Playlist>\ playlists\ =\ playlistManager.getAllPlaylists();}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00125}00125\ \ \ \ \ \ \ \ \ playlistModel.clear();}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00126}00126\ \ \ \ \ \ \ \ \ playlists.forEach(playlistModel::addElement);}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00127}00127\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00128}00128\ }
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00133}00133\ \ \ \ \ \textcolor{keyword}{private}\ \textcolor{keywordtype}{void}\ createPlaylist()\ \{}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00134}00134\ \ \ \ \ \ \ \ \ String\ playlistName\ =\ JOptionPane.showInputDialog(\textcolor{keyword}{this},\ \textcolor{stringliteral}{"{}Enter\ Playlist\ Name:"{}});}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00135}00135\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (playlistName\ ==\ \textcolor{keyword}{null}\ ||\ playlistName.trim().isEmpty())\ \{}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00136}00136\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return};}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00137}00137\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00138}00138\ }
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00139}00139\ \ \ \ \ \ \ \ \ playlistName\ =\ playlistName.trim();}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00140}00140\ }
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00141}00141\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (!playlistManager.addPlaylist(playlistName))\ \{}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00142}00142\ \ \ \ \ \ \ \ \ \ \ \ \ JOptionPane.showMessageDialog(\textcolor{keyword}{this},\ \textcolor{stringliteral}{"{}Playlist\ already\ exists\ or\ invalid\ input."{}});}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00143}00143\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return};}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00144}00144\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00145}00145\ }
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00146}00146\ \ \ \ \ \ \ \ \ Playlist\ newPlaylist\ =\ \textcolor{keyword}{new}\ Playlist(playlistName);}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00147}00147\ }
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00148}00148\ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ Şarkı\ seçimi}}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00149}00149\ \ \ \ \ \ \ \ \ List<Song>\ allSongs\ =\ songManager.getAllSongs().stream().toList();}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00150}00150\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (allSongs.isEmpty())\ \{}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00151}00151\ \ \ \ \ \ \ \ \ \ \ \ \ JOptionPane.showMessageDialog(\textcolor{keyword}{this},\ \textcolor{stringliteral}{"{}No\ songs\ available\ to\ add\ to\ the\ playlist."{}});}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00152}00152\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return};}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00153}00153\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00154}00154\ }
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00155}00155\ \ \ \ \ \ \ \ \ JList<Song>\ songSelectionList\ =\ \textcolor{keyword}{new}\ JList<>(\textcolor{keyword}{new}\ DefaultListModel<>());}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00156}00156\ \ \ \ \ \ \ \ \ DefaultListModel<Song>\ songModel\ =\ (DefaultListModel<Song>)\ songSelectionList.getModel();}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00157}00157\ \ \ \ \ \ \ \ \ allSongs.forEach(songModel::addElement);}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00158}00158\ \ \ \ \ \ \ \ \ songSelectionList.setSelectionMode(ListSelectionModel.MULTIPLE\_INTERVAL\_SELECTION);}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00159}00159\ }
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00160}00160\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ result\ =\ JOptionPane.showConfirmDialog(}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00161}00161\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{this},}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00162}00162\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{new}\ JScrollPane(songSelectionList),}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00163}00163\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{stringliteral}{"{}Select\ Songs\ for\ Playlist"{}},}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00164}00164\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ JOptionPane.OK\_CANCEL\_OPTION}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00165}00165\ \ \ \ \ \ \ \ \ );}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00166}00166\ }
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00167}00167\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (result\ ==\ JOptionPane.OK\_OPTION)\ \{}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00168}00168\ \ \ \ \ \ \ \ \ \ \ \ \ List<Song>\ selectedSongs\ =\ songSelectionList.getSelectedValuesList();}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00169}00169\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (selectedSongs.isEmpty())\ \{}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00170}00170\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ JOptionPane.showMessageDialog(\textcolor{keyword}{this},\ \textcolor{stringliteral}{"{}You\ must\ select\ at\ least\ one\ song\ for\ the\ playlist."{}});}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00171}00171\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return};}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00172}00172\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00173}00173\ \ \ \ \ \ \ \ \ \ \ \ \ newPlaylist.getSongs().addAll(selectedSongs);}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00174}00174\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{boolean}\ updateSuccess\ =\ playlistManager.updatePlaylist(playlistName,\ newPlaylist);\ \textcolor{comment}{//\ Güncelleme\ başarısını\ kontrol\ edin}}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00175}00175\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (updateSuccess)\ \{}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00176}00176\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ playlistModel.addElement(newPlaylist);}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00177}00177\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ JOptionPane.showMessageDialog(\textcolor{keyword}{this},\ \textcolor{stringliteral}{"{}Playlist\ created\ successfully."{}});}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00178}00178\ \ \ \ \ \ \ \ \ \ \ \ \ \}\ \textcolor{keywordflow}{else}\ \{}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00179}00179\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ JOptionPane.showMessageDialog(\textcolor{keyword}{this},\ \textcolor{stringliteral}{"{}Failed\ to\ create\ playlist."{}});}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00180}00180\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00181}00181\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00182}00182\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00183}00183\ }
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00188}00188\ \ \ \ \ \textcolor{keyword}{private}\ \textcolor{keywordtype}{void}\ editPlaylist()\ \{}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00189}00189\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ selectedIndex\ =\ playlistJList.getSelectedIndex();}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00190}00190\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (selectedIndex\ ==\ -\/1)\ \{}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00191}00191\ \ \ \ \ \ \ \ \ \ \ \ \ JOptionPane.showMessageDialog(\textcolor{keyword}{this},\ \textcolor{stringliteral}{"{}Please\ select\ a\ playlist\ to\ edit."{}});}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00192}00192\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return};}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00193}00193\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00194}00194\ }
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00195}00195\ \ \ \ \ \ \ \ \ Playlist\ selectedPlaylist\ =\ playlistModel.getElementAt(selectedIndex);}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00196}00196\ \ \ \ \ \ \ \ \ String\ oldPlaylistName\ =\ selectedPlaylist.getName();\ \textcolor{comment}{//\ Eski\ adı\ saklayın}}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00197}00197\ }
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00198}00198\ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ Yeni\ isim\ girme}}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00199}00199\ \ \ \ \ \ \ \ \ String\ newPlaylistName\ =\ JOptionPane.showInputDialog(\textcolor{keyword}{this},\ \textcolor{stringliteral}{"{}Enter\ New\ Playlist\ Name:"{}},\ selectedPlaylist.getName());}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00200}00200\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (newPlaylistName\ ==\ \textcolor{keyword}{null}\ ||\ newPlaylistName.trim().isEmpty())\ \{}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00201}00201\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return};}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00202}00202\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00203}00203\ }
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00204}00204\ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ Eğer\ isim\ değiştiyse\ ve\ yeni\ isim\ zaten\ varsa}}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00205}00205\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (!newPlaylistName.equalsIgnoreCase(oldPlaylistName)\ \&\&\ playlistManager.getAllPlaylists().stream()}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00206}00206\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ .anyMatch(p\ -\/>\ p.getName().equalsIgnoreCase(newPlaylistName)))\ \{}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00207}00207\ \ \ \ \ \ \ \ \ \ \ \ \ JOptionPane.showMessageDialog(\textcolor{keyword}{this},\ \textcolor{stringliteral}{"{}A\ playlist\ with\ this\ name\ already\ exists."{}});}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00208}00208\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return};}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00209}00209\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00210}00210\ }
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00211}00211\ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ Şarkı\ seçimi}}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00212}00212\ \ \ \ \ \ \ \ \ List<Song>\ allSongs\ =\ songManager.getAllSongs().stream().toList();}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00213}00213\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (allSongs.isEmpty())\ \{}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00214}00214\ \ \ \ \ \ \ \ \ \ \ \ \ JOptionPane.showMessageDialog(\textcolor{keyword}{this},\ \textcolor{stringliteral}{"{}No\ songs\ available\ to\ add\ to\ the\ playlist."{}});}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00215}00215\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return};}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00216}00216\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00217}00217\ }
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00218}00218\ \ \ \ \ \ \ \ \ JList<Song>\ songSelectionList\ =\ \textcolor{keyword}{new}\ JList<>(\textcolor{keyword}{new}\ DefaultListModel<>());}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00219}00219\ \ \ \ \ \ \ \ \ DefaultListModel<Song>\ songModel\ =\ (DefaultListModel<Song>)\ songSelectionList.getModel();}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00220}00220\ \ \ \ \ \ \ \ \ allSongs.forEach(songModel::addElement);}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00221}00221\ \ \ \ \ \ \ \ \ songSelectionList.setSelectionMode(ListSelectionModel.MULTIPLE\_INTERVAL\_SELECTION);}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00222}00222\ }
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00223}00223\ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ Önceden\ seçili\ şarkıları\ işaretleme}}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00224}00224\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{for}\ (\textcolor{keywordtype}{int}\ i\ =\ 0;\ i\ <\ allSongs.size();\ i++)\ \{}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00225}00225\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (selectedPlaylist.getSongs().contains(allSongs.get(i)))\ \{}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00226}00226\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ songSelectionList.addSelectionInterval(i,\ i);}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00227}00227\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00228}00228\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00229}00229\ }
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00230}00230\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ result\ =\ JOptionPane.showConfirmDialog(}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00231}00231\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{this},}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00232}00232\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{new}\ JScrollPane(songSelectionList),}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00233}00233\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{stringliteral}{"{}Edit\ Songs\ in\ Playlist"{}},}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00234}00234\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ JOptionPane.OK\_CANCEL\_OPTION}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00235}00235\ \ \ \ \ \ \ \ \ );}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00236}00236\ }
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00237}00237\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (result\ ==\ JOptionPane.OK\_OPTION)\ \{}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00238}00238\ \ \ \ \ \ \ \ \ \ \ \ \ List<Song>\ selectedSongs\ =\ songSelectionList.getSelectedValuesList();}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00239}00239\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (selectedSongs.isEmpty())\ \{}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00240}00240\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ JOptionPane.showMessageDialog(\textcolor{keyword}{this},\ \textcolor{stringliteral}{"{}You\ must\ select\ at\ least\ one\ song\ for\ the\ playlist."{}});}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00241}00241\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return};}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00242}00242\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00243}00243\ }
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00244}00244\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ Playlist\ güncelleme}}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00245}00245\ \ \ \ \ \ \ \ \ \ \ \ \ selectedPlaylist.setName(newPlaylistName);}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00246}00246\ \ \ \ \ \ \ \ \ \ \ \ \ selectedPlaylist.getSongs().clear();}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00247}00247\ \ \ \ \ \ \ \ \ \ \ \ \ selectedPlaylist.getSongs().addAll(selectedSongs);}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00248}00248\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{boolean}\ updateSuccess\ =\ playlistManager.updatePlaylist(oldPlaylistName,\ selectedPlaylist);\ \textcolor{comment}{//\ Eski\ adı\ kullanın}}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00249}00249\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (updateSuccess)\ \{}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00250}00250\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ playlistModel.set(selectedIndex,\ selectedPlaylist);}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00251}00251\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ JOptionPane.showMessageDialog(\textcolor{keyword}{this},\ \textcolor{stringliteral}{"{}Playlist\ updated\ successfully."{}});}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00252}00252\ \ \ \ \ \ \ \ \ \ \ \ \ \}\ \textcolor{keywordflow}{else}\ \{}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00253}00253\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ JOptionPane.showMessageDialog(\textcolor{keyword}{this},\ \textcolor{stringliteral}{"{}Failed\ to\ update\ playlist."{}});}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00254}00254\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00255}00255\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00256}00256\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00257}00257\ }
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00262}00262\ \ \ \ \ \textcolor{keyword}{private}\ \textcolor{keywordtype}{void}\ deletePlaylist()\ \{}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00263}00263\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ selectedIndex\ =\ playlistJList.getSelectedIndex();}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00264}00264\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (selectedIndex\ ==\ -\/1)\ \{}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00265}00265\ \ \ \ \ \ \ \ \ \ \ \ \ JOptionPane.showMessageDialog(\textcolor{keyword}{this},\ \textcolor{stringliteral}{"{}Please\ select\ a\ playlist\ to\ delete."{}});}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00266}00266\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return};}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00267}00267\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00268}00268\ }
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00269}00269\ \ \ \ \ \ \ \ \ Playlist\ selectedPlaylist\ =\ playlistModel.getElementAt(selectedIndex);}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00270}00270\ }
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00271}00271\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ confirmation\ =\ JOptionPane.showConfirmDialog(}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00272}00272\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{this},}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00273}00273\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{stringliteral}{"{}Are\ you\ sure\ you\ want\ to\ delete\ the\ playlist:\ "{}}\ +\ selectedPlaylist.getName()\ +\ \textcolor{stringliteral}{"{}?"{}},}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00274}00274\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{stringliteral}{"{}Confirm\ Delete"{}},}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00275}00275\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ JOptionPane.YES\_NO\_OPTION}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00276}00276\ \ \ \ \ \ \ \ \ );}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00277}00277\ }
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00278}00278\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (confirmation\ ==\ JOptionPane.YES\_OPTION)\ \{}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00279}00279\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (playlistManager.removePlaylist(selectedPlaylist.getName()))\ \{}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00280}00280\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ playlistModel.remove(selectedIndex);}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00281}00281\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ JOptionPane.showMessageDialog(\textcolor{keyword}{this},\ \textcolor{stringliteral}{"{}Playlist\ deleted\ successfully."{}});}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00282}00282\ \ \ \ \ \ \ \ \ \ \ \ \ \}\ \textcolor{keywordflow}{else}\ \{}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00283}00283\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ JOptionPane.showMessageDialog(\textcolor{keyword}{this},\ \textcolor{stringliteral}{"{}Failed\ to\ delete\ playlist."{}});}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00284}00284\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00285}00285\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00286}00286\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_playlist_menu_8java_source_l00287}00287\ \}}
+
+\end{DoxyCode}

@@ -1,0 +1,184 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.12.0" xml:lang="en-US">
+  <compounddef id="classcom_1_1valarmorghulis_1_1music_1_1_genre_manager_g_u_i" kind="class" language="Java" prot="package">
+    <compoundname>com::valarmorghulis::music::GenreManagerGUI</compoundname>
+    <basecompoundref prot="public" virt="non-virtual">JFrame</basecompoundref>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="classcom_1_1valarmorghulis_1_1music_1_1_genre_manager_g_u_i_1ae620ddd7954c0ab10b45ccd961d48996" prot="private" static="no" mutable="no">
+        <type><ref refid="classcom_1_1valarmorghulis_1_1music_1_1_genre_manager" kindref="compound">GenreManager</ref></type>
+        <definition>GenreManager com.valarmorghulis.music.GenreManagerGUI.genreManager</definition>
+        <argsstring></argsstring>
+        <name>genreManager</name>
+        <qualifiedname>com.valarmorghulis.music.GenreManagerGUI.genreManager</qualifiedname>
+        <briefdescription>
+<para>Instance of <ref refid="classcom_1_1valarmorghulis_1_1music_1_1_genre_manager" kindref="compound">GenreManager</ref> to handle genre operations. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/GenreManagerGUI.java" line="24" column="26" bodyfile="music-app/src/main/java/com/valarmorghulis/music/GenreManagerGUI.java" bodystart="24" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classcom_1_1valarmorghulis_1_1music_1_1_genre_manager_g_u_i_1a269ed91f305576a4449508c62509c534" prot="private" static="no" mutable="no">
+        <type>JList&lt; Genre &gt;</type>
+        <definition>JList&lt;Genre&gt; com.valarmorghulis.music.GenreManagerGUI.genreJList</definition>
+        <argsstring></argsstring>
+        <name>genreJList</name>
+        <qualifiedname>com.valarmorghulis.music.GenreManagerGUI.genreJList</qualifiedname>
+        <briefdescription>
+<para>JList component to display the list of genres. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/GenreManagerGUI.java" line="29" column="19" bodyfile="music-app/src/main/java/com/valarmorghulis/music/GenreManagerGUI.java" bodystart="29" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classcom_1_1valarmorghulis_1_1music_1_1_genre_manager_g_u_i_1ae7f118eadeed3dbdee7f650db3793c0c" prot="private" static="no" mutable="no">
+        <type>DefaultListModel&lt; Genre &gt;</type>
+        <definition>DefaultListModel&lt;Genre&gt; com.valarmorghulis.music.GenreManagerGUI.listModel</definition>
+        <argsstring></argsstring>
+        <name>listModel</name>
+        <qualifiedname>com.valarmorghulis.music.GenreManagerGUI.listModel</qualifiedname>
+        <briefdescription>
+<para>Model for the JList to manage genre data. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/GenreManagerGUI.java" line="34" column="30" bodyfile="music-app/src/main/java/com/valarmorghulis/music/GenreManagerGUI.java" bodystart="34" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_genre_manager_g_u_i_1af4f55d80f9109b36aeddb648ba8ed34e" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>com.valarmorghulis.music.GenreManagerGUI.GenreManagerGUI</definition>
+        <argsstring>(GenreManager genreManager)</argsstring>
+        <name>GenreManagerGUI</name>
+        <qualifiedname>com.valarmorghulis.music.GenreManagerGUI.GenreManagerGUI</qualifiedname>
+        <param>
+          <type><ref refid="classcom_1_1valarmorghulis_1_1music_1_1_genre_manager" kindref="compound">GenreManager</ref></type>
+          <declname>genreManager</declname>
+        </param>
+        <briefdescription>
+<para>Constructs the GenreManagerGUI with the specified <ref refid="classcom_1_1valarmorghulis_1_1music_1_1_genre_manager" kindref="compound">GenreManager</ref>. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>genreManager</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The <ref refid="classcom_1_1valarmorghulis_1_1music_1_1_genre_manager" kindref="compound">GenreManager</ref> instance to manage genre data. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/GenreManagerGUI.java" line="40" column="12" bodyfile="music-app/src/main/java/com/valarmorghulis/music/GenreManagerGUI.java" bodystart="40" bodyend="98"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-func">
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_genre_manager_g_u_i_1ade316017ac775fbd65241b99d5f8ef9a" prot="private" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void com.valarmorghulis.music.GenreManagerGUI.loadGenres</definition>
+        <argsstring>()</argsstring>
+        <name>loadGenres</name>
+        <qualifiedname>com.valarmorghulis.music.GenreManagerGUI.loadGenres</qualifiedname>
+        <briefdescription>
+<para>Loads all genres from the <ref refid="classcom_1_1valarmorghulis_1_1music_1_1_genre_manager" kindref="compound">GenreManager</ref> and populates the JList. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/GenreManagerGUI.java" line="103" column="18" bodyfile="music-app/src/main/java/com/valarmorghulis/music/GenreManagerGUI.java" bodystart="103" bodyend="109"/>
+      </memberdef>
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_genre_manager_g_u_i_1ab36dd4378eb1158168d1ec5b849fd924" prot="private" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void com.valarmorghulis.music.GenreManagerGUI.addGenre</definition>
+        <argsstring>()</argsstring>
+        <name>addGenre</name>
+        <qualifiedname>com.valarmorghulis.music.GenreManagerGUI.addGenre</qualifiedname>
+        <briefdescription>
+<para>Opens a dialog to add a new genre and updates the genre list upon successful addition. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/GenreManagerGUI.java" line="114" column="18" bodyfile="music-app/src/main/java/com/valarmorghulis/music/GenreManagerGUI.java" bodystart="114" bodyend="137"/>
+      </memberdef>
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_genre_manager_g_u_i_1ae3ab745fdcddfd957798b70cf15fad14" prot="private" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void com.valarmorghulis.music.GenreManagerGUI.editGenre</definition>
+        <argsstring>()</argsstring>
+        <name>editGenre</name>
+        <qualifiedname>com.valarmorghulis.music.GenreManagerGUI.editGenre</qualifiedname>
+        <briefdescription>
+<para>Opens a dialog to edit the selected genre and updates the genre list upon successful update. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/GenreManagerGUI.java" line="142" column="18" bodyfile="music-app/src/main/java/com/valarmorghulis/music/GenreManagerGUI.java" bodystart="142" bodyend="171"/>
+      </memberdef>
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_genre_manager_g_u_i_1a68bf609bfe92182fafe53995c415b4af" prot="private" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void com.valarmorghulis.music.GenreManagerGUI.deleteGenre</definition>
+        <argsstring>()</argsstring>
+        <name>deleteGenre</name>
+        <qualifiedname>com.valarmorghulis.music.GenreManagerGUI.deleteGenre</qualifiedname>
+        <briefdescription>
+<para>Deletes the selected genre after user confirmation and updates the genre list upon successful deletion. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/GenreManagerGUI.java" line="176" column="18" bodyfile="music-app/src/main/java/com/valarmorghulis/music/GenreManagerGUI.java" bodystart="176" bodyend="192"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>Provides a graphical user interface for managing music genres. </para>
+    </briefdescription>
+    <detaileddescription>
+<para>This class extends <computeroutput><ref refid="" kindref="compound">JFrame</ref></computeroutput> and offers functionalities to add, edit, delete, and display music genres using <computeroutput><ref refid="classcom_1_1valarmorghulis_1_1music_1_1_genre_manager" kindref="compound">GenreManager</ref></computeroutput>. It utilizes Swing components to create an interactive UI. </para>
+    </detaileddescription>
+    <inheritancegraph>
+      <node id="1">
+        <label>com.valarmorghulis.music.GenreManagerGUI</label>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>JFrame</label>
+      </node>
+    </inheritancegraph>
+    <collaborationgraph>
+      <node id="1">
+        <label>com.valarmorghulis.music.GenreManagerGUI</label>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>JFrame</label>
+      </node>
+    </collaborationgraph>
+    <location file="music-app/src/main/java/com/valarmorghulis/music/GenreManagerGUI.java" line="20" column="1" bodyfile="music-app/src/main/java/com/valarmorghulis/music/GenreManagerGUI.java" bodystart="20" bodyend="193"/>
+    <listofallmembers>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_genre_manager_g_u_i_1ab36dd4378eb1158168d1ec5b849fd924" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::GenreManagerGUI</scope><name>addGenre</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_genre_manager_g_u_i_1a68bf609bfe92182fafe53995c415b4af" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::GenreManagerGUI</scope><name>deleteGenre</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_genre_manager_g_u_i_1ae3ab745fdcddfd957798b70cf15fad14" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::GenreManagerGUI</scope><name>editGenre</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_genre_manager_g_u_i_1a269ed91f305576a4449508c62509c534" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::GenreManagerGUI</scope><name>genreJList</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_genre_manager_g_u_i_1ae620ddd7954c0ab10b45ccd961d48996" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::GenreManagerGUI</scope><name>genreManager</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_genre_manager_g_u_i_1af4f55d80f9109b36aeddb648ba8ed34e" prot="public" virt="non-virtual"><scope>com::valarmorghulis::music::GenreManagerGUI</scope><name>GenreManagerGUI</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_genre_manager_g_u_i_1ae7f118eadeed3dbdee7f650db3793c0c" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::GenreManagerGUI</scope><name>listModel</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_genre_manager_g_u_i_1ade316017ac775fbd65241b99d5f8ef9a" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::GenreManagerGUI</scope><name>loadGenres</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

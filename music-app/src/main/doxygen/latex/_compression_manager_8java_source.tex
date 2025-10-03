@@ -1,0 +1,53 @@
+\doxysection{Compression\+Manager.\+java}
+\hypertarget{_compression_manager_8java_source}{}\label{_compression_manager_8java_source}\index{music-\/app/src/main/java/com/valarmorghulis/music/CompressionManager.java@{music-\/app/src/main/java/com/valarmorghulis/music/CompressionManager.java}}
+\mbox{\hyperlink{_compression_manager_8java}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\Hypertarget{_compression_manager_8java_source_l00001}00001\ \textcolor{keyword}{package\ }com.valarmorghulis.music;}
+\DoxyCodeLine{\Hypertarget{_compression_manager_8java_source_l00002}00002\ }
+\DoxyCodeLine{\Hypertarget{_compression_manager_8java_source_l00003}00003\ \textcolor{keyword}{import}\ java.io.ByteArrayInputStream;}
+\DoxyCodeLine{\Hypertarget{_compression_manager_8java_source_l00004}00004\ \textcolor{keyword}{import}\ java.io.ByteArrayOutputStream;}
+\DoxyCodeLine{\Hypertarget{_compression_manager_8java_source_l00005}00005\ \textcolor{keyword}{import}\ java.io.IOException;}
+\DoxyCodeLine{\Hypertarget{_compression_manager_8java_source_l00006}00006\ \textcolor{keyword}{import}\ java.util.zip.*;}
+\DoxyCodeLine{\Hypertarget{_compression_manager_8java_source_l00007}00007\ }
+\DoxyCodeLine{\Hypertarget{_compression_manager_8java_source_l00018}\mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_compression_manager}{00018}}\ \textcolor{keyword}{public}\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_compression_manager}{CompressionManager}}\ \{}
+\DoxyCodeLine{\Hypertarget{_compression_manager_8java_source_l00019}00019\ }
+\DoxyCodeLine{\Hypertarget{_compression_manager_8java_source_l00030}\mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_compression_manager_a5c94dcba821ea410f6885a31be95f505}{00030}}\ \ \ \ \ \textcolor{keyword}{public}\ \textcolor{keywordtype}{byte}[]\ \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_compression_manager_a5c94dcba821ea410f6885a31be95f505}{compressText}}(String\ data)\ \textcolor{keywordflow}{throws}\ IOException\ \{}
+\DoxyCodeLine{\Hypertarget{_compression_manager_8java_source_l00031}00031\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (data\ ==\ \textcolor{keyword}{null}\ ||\ data.length()\ ==\ 0)\ \{}
+\DoxyCodeLine{\Hypertarget{_compression_manager_8java_source_l00032}00032\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \textcolor{keyword}{null};}
+\DoxyCodeLine{\Hypertarget{_compression_manager_8java_source_l00033}00033\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_compression_manager_8java_source_l00034}00034\ \ \ \ \ \ \ \ \ ByteArrayOutputStream\ bos\ =\ \textcolor{keyword}{new}\ ByteArrayOutputStream();}
+\DoxyCodeLine{\Hypertarget{_compression_manager_8java_source_l00035}00035\ \ \ \ \ \ \ \ \ DeflaterOutputStream\ dos\ =\ \textcolor{keyword}{new}\ DeflaterOutputStream(bos,\ \textcolor{keyword}{new}\ Deflater(Deflater.BEST\_COMPRESSION));}
+\DoxyCodeLine{\Hypertarget{_compression_manager_8java_source_l00036}00036\ \ \ \ \ \ \ \ \ dos.write(data.getBytes(\textcolor{stringliteral}{"{}UTF-\/8"{}}));}
+\DoxyCodeLine{\Hypertarget{_compression_manager_8java_source_l00037}00037\ \ \ \ \ \ \ \ \ dos.close();}
+\DoxyCodeLine{\Hypertarget{_compression_manager_8java_source_l00038}00038\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ bos.toByteArray();}
+\DoxyCodeLine{\Hypertarget{_compression_manager_8java_source_l00039}00039\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_compression_manager_8java_source_l00040}00040\ }
+\DoxyCodeLine{\Hypertarget{_compression_manager_8java_source_l00051}\mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_compression_manager_a4c73d66354bdfdb397b2fb19ea103be4}{00051}}\ \ \ \ \ \textcolor{keyword}{public}\ String\ \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_compression_manager_a4c73d66354bdfdb397b2fb19ea103be4}{decompressText}}(\textcolor{keywordtype}{byte}[]\ compressedData)\ \textcolor{keywordflow}{throws}\ IOException\ \{}
+\DoxyCodeLine{\Hypertarget{_compression_manager_8java_source_l00052}00052\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (compressedData\ ==\ \textcolor{keyword}{null}\ ||\ compressedData.length\ ==\ 0)\ \{}
+\DoxyCodeLine{\Hypertarget{_compression_manager_8java_source_l00053}00053\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \textcolor{keyword}{null};}
+\DoxyCodeLine{\Hypertarget{_compression_manager_8java_source_l00054}00054\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_compression_manager_8java_source_l00055}00055\ \ \ \ \ \ \ \ \ ByteArrayInputStream\ bis\ =\ \textcolor{keyword}{new}\ ByteArrayInputStream(compressedData);}
+\DoxyCodeLine{\Hypertarget{_compression_manager_8java_source_l00056}00056\ \ \ \ \ \ \ \ \ InflaterInputStream\ iis\ =\ \textcolor{keyword}{new}\ InflaterInputStream(bis,\ \textcolor{keyword}{new}\ Inflater());}
+\DoxyCodeLine{\Hypertarget{_compression_manager_8java_source_l00057}00057\ \ \ \ \ \ \ \ \ ByteArrayOutputStream\ bos\ =\ \textcolor{keyword}{new}\ ByteArrayOutputStream();}
+\DoxyCodeLine{\Hypertarget{_compression_manager_8java_source_l00058}00058\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{byte}[]\ buffer\ =\ \textcolor{keyword}{new}\ \textcolor{keywordtype}{byte}[1024];}
+\DoxyCodeLine{\Hypertarget{_compression_manager_8java_source_l00059}00059\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ len;}
+\DoxyCodeLine{\Hypertarget{_compression_manager_8java_source_l00060}00060\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{while}\ ((len\ =\ iis.read(buffer))\ >\ 0)\ \{}
+\DoxyCodeLine{\Hypertarget{_compression_manager_8java_source_l00061}00061\ \ \ \ \ \ \ \ \ \ \ \ \ bos.write(buffer,\ 0,\ len);}
+\DoxyCodeLine{\Hypertarget{_compression_manager_8java_source_l00062}00062\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_compression_manager_8java_source_l00063}00063\ \ \ \ \ \ \ \ \ iis.close();}
+\DoxyCodeLine{\Hypertarget{_compression_manager_8java_source_l00064}00064\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \textcolor{keyword}{new}\ String(bos.toByteArray(),\ \textcolor{stringliteral}{"{}UTF-\/8"{}});}
+\DoxyCodeLine{\Hypertarget{_compression_manager_8java_source_l00065}00065\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_compression_manager_8java_source_l00066}00066\ }
+\DoxyCodeLine{\Hypertarget{_compression_manager_8java_source_l00078}\mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_compression_manager_ab8b06e51138a7263e8fe331ade169f38}{00078}}\ \ \ \ \ \textcolor{keyword}{public}\ \textcolor{keywordtype}{byte}[]\ \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_compression_manager_ab8b06e51138a7263e8fe331ade169f38}{compressFile}}(String\ filePath)\ \textcolor{keywordflow}{throws}\ IOException\ \{}
+\DoxyCodeLine{\Hypertarget{_compression_manager_8java_source_l00079}00079\ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ File\ reading\ and\ compression\ operations}}
+\DoxyCodeLine{\Hypertarget{_compression_manager_8java_source_l00080}00080\ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ This\ example\ is\ only\ valid\ for\ text\ files}}
+\DoxyCodeLine{\Hypertarget{_compression_manager_8java_source_l00081}00081\ \ \ \ \ \ \ \ \ String\ data\ =\ \textcolor{keyword}{new}\ String(java.nio.file.Files.readAllBytes(java.nio.file.Paths.get(filePath)),\ \textcolor{stringliteral}{"{}UTF-\/8"{}});}
+\DoxyCodeLine{\Hypertarget{_compression_manager_8java_source_l00082}00082\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_compression_manager_a5c94dcba821ea410f6885a31be95f505}{compressText}}(data);}
+\DoxyCodeLine{\Hypertarget{_compression_manager_8java_source_l00083}00083\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_compression_manager_8java_source_l00084}00084\ }
+\DoxyCodeLine{\Hypertarget{_compression_manager_8java_source_l00095}\mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_compression_manager_a10d435a8f3bc2eee22d3baa8826efa39}{00095}}\ \ \ \ \ \textcolor{keyword}{public}\ String\ \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_compression_manager_a10d435a8f3bc2eee22d3baa8826efa39}{decompressFile}}(\textcolor{keywordtype}{byte}[]\ compressedData)\ \textcolor{keywordflow}{throws}\ IOException\ \{}
+\DoxyCodeLine{\Hypertarget{_compression_manager_8java_source_l00096}00096\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_compression_manager_a4c73d66354bdfdb397b2fb19ea103be4}{decompressText}}(compressedData);}
+\DoxyCodeLine{\Hypertarget{_compression_manager_8java_source_l00097}00097\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_compression_manager_8java_source_l00098}00098\ \}}
+
+\end{DoxyCode}

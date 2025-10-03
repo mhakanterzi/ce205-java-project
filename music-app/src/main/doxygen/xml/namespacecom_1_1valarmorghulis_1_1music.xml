@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.12.0" xml:lang="en-US">
+  <compounddef id="namespacecom_1_1valarmorghulis_1_1music" kind="namespace" language="Java">
+    <compoundname>com::valarmorghulis::music</compoundname>
+    <innerclass refid="classcom_1_1valarmorghulis_1_1music_1_1_admin_menu" prot="package">com::valarmorghulis::music::AdminMenu</innerclass>
+    <innerclass refid="classcom_1_1valarmorghulis_1_1music_1_1_artist" prot="public">com::valarmorghulis::music::Artist</innerclass>
+    <innerclass refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager" prot="public">com::valarmorghulis::music::ArtistManager</innerclass>
+    <innerclass refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_g_u_i" prot="package">com::valarmorghulis::music::ArtistManagerGUI</innerclass>
+    <innerclass refid="classcom_1_1valarmorghulis_1_1music_1_1_compression_manager" prot="public">com::valarmorghulis::music::CompressionManager</innerclass>
+    <innerclass refid="classcom_1_1valarmorghulis_1_1music_1_1_connected_components_menu" prot="package">com::valarmorghulis::music::ConnectedComponentsMenu</innerclass>
+    <innerclass refid="classcom_1_1valarmorghulis_1_1music_1_1_genre" prot="package">com::valarmorghulis::music::Genre</innerclass>
+    <innerclass refid="classcom_1_1valarmorghulis_1_1music_1_1_genre_manager" prot="public">com::valarmorghulis::music::GenreManager</innerclass>
+    <innerclass refid="classcom_1_1valarmorghulis_1_1music_1_1_genre_manager_g_u_i" prot="package">com::valarmorghulis::music::GenreManagerGUI</innerclass>
+    <innerclass refid="classcom_1_1valarmorghulis_1_1music_1_1_graph_traversal" prot="public">com::valarmorghulis::music::GraphTraversal</innerclass>
+    <innerclass refid="classcom_1_1valarmorghulis_1_1music_1_1_graph_traversal_g_u_i" prot="package">com::valarmorghulis::music::GraphTraversalGUI</innerclass>
+    <innerclass refid="classcom_1_1valarmorghulis_1_1music_1_1_hash_table" prot="public">com::valarmorghulis::music::HashTable</innerclass>
+    <innerclass refid="classcom_1_1valarmorghulis_1_1music_1_1_huffman_coding" prot="public">com::valarmorghulis::music::HuffmanCoding</innerclass>
+    <innerclass refid="classcom_1_1valarmorghulis_1_1music_1_1_huffman_coding_g_u_i" prot="package">com::valarmorghulis::music::HuffmanCodingGUI</innerclass>
+    <innerclass refid="classcom_1_1valarmorghulis_1_1music_1_1_k_m_p_algorithm" prot="public">com::valarmorghulis::music::KMPAlgorithm</innerclass>
+    <innerclass refid="classcom_1_1valarmorghulis_1_1music_1_1_login_menu" prot="public">com::valarmorghulis::music::LoginMenu</innerclass>
+    <innerclass refid="classcom_1_1valarmorghulis_1_1music_1_1_playlist" prot="public">com::valarmorghulis::music::Playlist</innerclass>
+    <innerclass refid="classcom_1_1valarmorghulis_1_1music_1_1_playlist_manager" prot="public">com::valarmorghulis::music::PlaylistManager</innerclass>
+    <innerclass refid="classcom_1_1valarmorghulis_1_1music_1_1_playlist_menu" prot="package">com::valarmorghulis::music::PlaylistMenu</innerclass>
+    <innerclass refid="classcom_1_1valarmorghulis_1_1music_1_1_popular_songs_menu" prot="package">com::valarmorghulis::music::PopularSongsMenu</innerclass>
+    <innerclass refid="classcom_1_1valarmorghulis_1_1music_1_1_post_login_menu" prot="package">com::valarmorghulis::music::PostLoginMenu</innerclass>
+    <innerclass refid="classcom_1_1valarmorghulis_1_1music_1_1_relationships_manager_g_u_i" prot="package">com::valarmorghulis::music::RelationshipsManagerGUI</innerclass>
+    <innerclass refid="classcom_1_1valarmorghulis_1_1music_1_1_search_menu" prot="package">com::valarmorghulis::music::SearchMenu</innerclass>
+    <innerclass refid="classcom_1_1valarmorghulis_1_1music_1_1_song" prot="public">com::valarmorghulis::music::Song</innerclass>
+    <innerclass refid="classcom_1_1valarmorghulis_1_1music_1_1_song_manager" prot="public">com::valarmorghulis::music::SongManager</innerclass>
+    <innerclass refid="classcom_1_1valarmorghulis_1_1music_1_1_song_manager_g_u_i" prot="package">com::valarmorghulis::music::SongManagerGUI</innerclass>
+    <innerclass refid="classcom_1_1valarmorghulis_1_1music_1_1_user" prot="package">com::valarmorghulis::music::User</innerclass>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="music-app/src/main/java/com/valarmorghulis/music/AdminMenu.java" line="1" column="15"/>
+  </compounddef>
+</doxygen>

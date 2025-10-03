@@ -1,0 +1,220 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.12.0" xml:lang="en-US">
+  <compounddef id="classcom_1_1valarmorghulis_1_1music_1_1_admin_menu" kind="class" language="Java" prot="package">
+    <compoundname>com::valarmorghulis::music::AdminMenu</compoundname>
+    <basecompoundref prot="public" virt="non-virtual">JFrame</basecompoundref>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="classcom_1_1valarmorghulis_1_1music_1_1_admin_menu_1ad9cc523deae0d322e03da865b6f85f5f" prot="private" static="no" mutable="no">
+        <type><ref refid="classcom_1_1valarmorghulis_1_1music_1_1_genre_manager" kindref="compound">GenreManager</ref></type>
+        <definition>GenreManager com.valarmorghulis.music.AdminMenu.genreManager</definition>
+        <argsstring></argsstring>
+        <name>genreManager</name>
+        <qualifiedname>com.valarmorghulis.music.AdminMenu.genreManager</qualifiedname>
+        <briefdescription>
+<para>Manages genres within the application. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/AdminMenu.java" line="25" column="26" bodyfile="music-app/src/main/java/com/valarmorghulis/music/AdminMenu.java" bodystart="25" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classcom_1_1valarmorghulis_1_1music_1_1_admin_menu_1abfaa08064f3cb23989e012a8378db13f" prot="private" static="no" mutable="no">
+        <type><ref refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager" kindref="compound">ArtistManager</ref></type>
+        <definition>ArtistManager com.valarmorghulis.music.AdminMenu.artistManager</definition>
+        <argsstring></argsstring>
+        <name>artistManager</name>
+        <qualifiedname>com.valarmorghulis.music.AdminMenu.artistManager</qualifiedname>
+        <briefdescription>
+<para>Manages artists within the application. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/AdminMenu.java" line="30" column="27" bodyfile="music-app/src/main/java/com/valarmorghulis/music/AdminMenu.java" bodystart="30" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classcom_1_1valarmorghulis_1_1music_1_1_admin_menu_1aa433c7c681976398cadce6ba5711566c" prot="private" static="no" mutable="no">
+        <type><ref refid="classcom_1_1valarmorghulis_1_1music_1_1_song_manager" kindref="compound">SongManager</ref></type>
+        <definition>SongManager com.valarmorghulis.music.AdminMenu.songManager</definition>
+        <argsstring></argsstring>
+        <name>songManager</name>
+        <qualifiedname>com.valarmorghulis.music.AdminMenu.songManager</qualifiedname>
+        <briefdescription>
+<para>Manages songs within the application. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/AdminMenu.java" line="35" column="25" bodyfile="music-app/src/main/java/com/valarmorghulis/music/AdminMenu.java" bodystart="35" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classcom_1_1valarmorghulis_1_1music_1_1_admin_menu_1aca787cf6464b6ecab944a368bd85862c" prot="private" static="no" mutable="no">
+        <type><ref refid="classcom_1_1valarmorghulis_1_1music_1_1_playlist_manager" kindref="compound">PlaylistManager</ref></type>
+        <definition>PlaylistManager com.valarmorghulis.music.AdminMenu.playlistManager</definition>
+        <argsstring></argsstring>
+        <name>playlistManager</name>
+        <qualifiedname>com.valarmorghulis.music.AdminMenu.playlistManager</qualifiedname>
+        <briefdescription>
+<para>Manages playlists within the application. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/AdminMenu.java" line="40" column="29" bodyfile="music-app/src/main/java/com/valarmorghulis/music/AdminMenu.java" bodystart="40" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_admin_menu_1a37a3ab94edb951db2c141e2c512b5c16" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>com.valarmorghulis.music.AdminMenu.AdminMenu</definition>
+        <argsstring>(GenreManager genreManager, ArtistManager artistManager, SongManager songManager, PlaylistManager playlistManager)</argsstring>
+        <name>AdminMenu</name>
+        <qualifiedname>com.valarmorghulis.music.AdminMenu.AdminMenu</qualifiedname>
+        <param>
+          <type><ref refid="classcom_1_1valarmorghulis_1_1music_1_1_genre_manager" kindref="compound">GenreManager</ref></type>
+          <declname>genreManager</declname>
+        </param>
+        <param>
+          <type><ref refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager" kindref="compound">ArtistManager</ref></type>
+          <declname>artistManager</declname>
+        </param>
+        <param>
+          <type><ref refid="classcom_1_1valarmorghulis_1_1music_1_1_song_manager" kindref="compound">SongManager</ref></type>
+          <declname>songManager</declname>
+        </param>
+        <param>
+          <type><ref refid="classcom_1_1valarmorghulis_1_1music_1_1_playlist_manager" kindref="compound">PlaylistManager</ref></type>
+          <declname>playlistManager</declname>
+        </param>
+        <briefdescription>
+<para>Constructor for the AdminMenu class. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>genreManager</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The manager responsible for genre operations. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>artistManager</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The manager responsible for artist operations. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>songManager</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The manager responsible for song operations. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>playlistManager</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The manager responsible for playlist operations. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+<para>Button to manage songs.</para>
+<para>Button to manage artists.</para>
+<para>Button to manage genres.</para>
+<para>Button to manage playlists.</para>
+<para>Button to search songs.</para>
+<para>Button to view popular songs.</para>
+<para>Button to manage relationships between artists.</para>
+<para>Button to handle artist relationship traversals.</para>
+<para>Button to find connected components among artists.</para>
+<para>Button to access Huffman Coding functionalities.</para>
+<para>Button to add a new artist.</para>
+<para>Button to add a new genre.</para>
+<para>Button to exit the application.</para>
+<para>Label to display an image/icon.</para>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/AdminMenu.java" line="50" column="12" bodyfile="music-app/src/main/java/com/valarmorghulis/music/AdminMenu.java" bodystart="50" bodyend="201"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-func">
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_admin_menu_1a47e73acb90b79ffadcdb735b65c2d31c" prot="private" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void com.valarmorghulis.music.AdminMenu.addArtist</definition>
+        <argsstring>()</argsstring>
+        <name>addArtist</name>
+        <qualifiedname>com.valarmorghulis.music.AdminMenu.addArtist</qualifiedname>
+        <briefdescription>
+<para>Handles the action of adding a new artist. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This method displays a dialog for entering the artist&apos;s name and adds the artist to the <ref refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager" kindref="compound">ArtistManager</ref> if the input is valid. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/AdminMenu.java" line="209" column="18" bodyfile="music-app/src/main/java/com/valarmorghulis/music/AdminMenu.java" bodystart="209" bodyend="231"/>
+      </memberdef>
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_admin_menu_1a3d582a1548ae000bcf9417153bc99cf8" prot="private" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void com.valarmorghulis.music.AdminMenu.addGenre</definition>
+        <argsstring>()</argsstring>
+        <name>addGenre</name>
+        <qualifiedname>com.valarmorghulis.music.AdminMenu.addGenre</qualifiedname>
+        <briefdescription>
+<para>Handles the action of adding a new genre. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This method displays a dialog for entering the genre&apos;s name and adds the genre to the <ref refid="classcom_1_1valarmorghulis_1_1music_1_1_genre_manager" kindref="compound">GenreManager</ref> if the input is valid. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/AdminMenu.java" line="239" column="18" bodyfile="music-app/src/main/java/com/valarmorghulis/music/AdminMenu.java" bodystart="239" bodyend="261"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>Provides an administrative interface for managing music-related entities. </para>
+    </briefdescription>
+    <detaileddescription>
+<para>This class extends JFrame and offers a graphical user interface (GUI) for administrators to manage songs, artists, genres, playlists, and relationships between artists. It includes buttons for various management tasks and integrates different manager classes to handle the underlying data. </para>
+    </detaileddescription>
+    <inheritancegraph>
+      <node id="1">
+        <label>com.valarmorghulis.music.AdminMenu</label>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>JFrame</label>
+      </node>
+    </inheritancegraph>
+    <collaborationgraph>
+      <node id="1">
+        <label>com.valarmorghulis.music.AdminMenu</label>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>JFrame</label>
+      </node>
+    </collaborationgraph>
+    <location file="music-app/src/main/java/com/valarmorghulis/music/AdminMenu.java" line="21" column="1" bodyfile="music-app/src/main/java/com/valarmorghulis/music/AdminMenu.java" bodystart="21" bodyend="262"/>
+    <listofallmembers>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_admin_menu_1a47e73acb90b79ffadcdb735b65c2d31c" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::AdminMenu</scope><name>addArtist</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_admin_menu_1a3d582a1548ae000bcf9417153bc99cf8" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::AdminMenu</scope><name>addGenre</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_admin_menu_1a37a3ab94edb951db2c141e2c512b5c16" prot="public" virt="non-virtual"><scope>com::valarmorghulis::music::AdminMenu</scope><name>AdminMenu</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_admin_menu_1abfaa08064f3cb23989e012a8378db13f" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::AdminMenu</scope><name>artistManager</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_admin_menu_1ad9cc523deae0d322e03da865b6f85f5f" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::AdminMenu</scope><name>genreManager</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_admin_menu_1aca787cf6464b6ecab944a368bd85862c" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::AdminMenu</scope><name>playlistManager</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_admin_menu_1aa433c7c681976398cadce6ba5711566c" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::AdminMenu</scope><name>songManager</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

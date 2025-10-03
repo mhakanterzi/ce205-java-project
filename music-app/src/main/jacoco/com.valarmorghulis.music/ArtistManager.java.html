@@ -1,0 +1,220 @@
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"><html xmlns="http://www.w3.org/1999/xhtml" lang="en"><head><meta http-equiv="Content-Type" content="text/html;charset=UTF-8"/><link rel="stylesheet" href="../jacoco-resources/report.css" type="text/css"/><link rel="shortcut icon" href="../jacoco-resources/report.gif" type="image/gif"/><title>ArtistManager.java</title><link rel="stylesheet" href="../jacoco-resources/prettify.css" type="text/css"/><script type="text/javascript" src="../jacoco-resources/prettify.js"></script></head><body onload="window['PR_TAB_WIDTH']=4;prettyPrint()"><div class="breadcrumb" id="breadcrumb"><span class="info"><a href="../jacoco-sessions.html" class="el_session">Sessions</a></span><a href="../index.html" class="el_report">music-app</a> &gt; <a href="index.source.html" class="el_package">com.valarmorghulis.music</a> &gt; <span class="el_source">ArtistManager.java</span></div><h1>ArtistManager.java</h1><pre class="source lang-java linenums">package com.valarmorghulis.music;
+
+import java.io.*;
+import java.util.Collection;
+
+/**
+ * @class ArtistManager
+ * @brief Manages artists within the music application.
+ *
+ * @details This class handles operations related to artists, including adding,
+ * removing, updating artists, and managing collaborations between artists.
+ * It utilizes a hash table for efficient storage and retrieval of artist data.
+ */
+public class ArtistManager {
+    /**
+     * @brief The file path where artist data is stored.
+     */
+    private static final String ARTIST_FILE = &quot;Artists.bin&quot;;
+
+    /**
+     * @brief Hash table to store artists with their names as keys.
+     */
+    private HashTable&lt;String, Artist&gt; artistTable;
+
+    /**
+     * @brief The initial size of the hash table.
+     */
+<span class="fc" id="L28">    private int tableSize = 100; // Hash table size</span>
+
+    /**
+     * @brief Constructor for the ArtistManager class.
+     *
+     * Initializes the artist table by loading existing artists from the storage file.
+     */
+<span class="fc" id="L35">    public ArtistManager() {</span>
+<span class="fc" id="L36">        artistTable = loadArtists();</span>
+<span class="fc" id="L37">    }</span>
+
+    /**
+     * @brief Loads artists from the storage file into the hash table.
+     *
+     * @return A hash table containing all loaded artists.
+     *
+     * @details This method attempts to read the artist data from a binary file.
+     * If the file does not exist or an error occurs during reading, a new
+     * empty hash table is created.
+     */
+    @SuppressWarnings(&quot;unchecked&quot;)
+    protected HashTable&lt;String, Artist&gt; loadArtists() {
+<span class="fc" id="L50">        HashTable&lt;String, Artist&gt; table = new HashTable&lt;&gt;(tableSize);</span>
+<span class="nc" id="L51">        try (ObjectInputStream ois = new ObjectInputStream(new FileInputStream(ARTIST_FILE))) {</span>
+<span class="nc" id="L52">            Object obj = ois.readObject();</span>
+            // Compatibility check for older versions using instanceof
+<span class="nc bnc" id="L54" title="All 2 branches missed.">            if (obj instanceof HashTable&lt;?, ?&gt;) {</span>
+<span class="nc" id="L55">                table = (HashTable&lt;String, Artist&gt;) obj;</span>
+            }
+<span class="fc" id="L57">        } catch (FileNotFoundException e) {</span>
+            // If file does not exist, create an empty table
+<span class="fc" id="L59">            table = new HashTable&lt;&gt;(tableSize);</span>
+<span class="nc" id="L60">        } catch (IOException | ClassNotFoundException e) {</span>
+<span class="nc" id="L61">            e.printStackTrace();</span>
+<span class="nc" id="L62">            table = new HashTable&lt;&gt;(tableSize);</span>
+<span class="pc" id="L63">        }</span>
+<span class="fc" id="L64">        return table;</span>
+    }
+
+    /**
+     * @brief Saves the current state of artists to the storage file.
+     *
+     * @details This method serializes the hash table containing all artists
+     * and writes it to a binary file for persistent storage.
+     */
+    protected void saveArtists() {
+<span class="fc" id="L74">        try (ObjectOutputStream oos = new ObjectOutputStream(new FileOutputStream(ARTIST_FILE))) {</span>
+<span class="fc" id="L75">            oos.writeObject(artistTable);</span>
+<span class="nc" id="L76">        } catch (IOException e) {</span>
+<span class="nc" id="L77">            e.printStackTrace();</span>
+<span class="fc" id="L78">        }</span>
+<span class="fc" id="L79">    }</span>
+
+    /**
+     * @brief Adds a new artist to the manager.
+     *
+     * @param artistName The name of the artist to add.
+     * @return True if the artist was added successfully, false otherwise.
+     *
+     * @details This method trims the artist name, checks for validity and uniqueness,
+     * and then adds the artist to the hash table. It also saves the updated table
+     * to persistent storage.
+     */
+    public boolean addArtist(String artistName) {
+<span class="fc bfc" id="L92" title="All 6 branches covered.">        if (artistName == null || artistName.trim().isEmpty() || artistTable.get(artistName.trim().toLowerCase()) != null) {</span>
+<span class="fc" id="L93">            return false;</span>
+        }
+<span class="fc" id="L95">        Artist newArtist = new Artist(artistName.trim());</span>
+<span class="fc" id="L96">        artistTable.put(newArtist.getArtistName().toLowerCase(), newArtist);</span>
+<span class="fc" id="L97">        saveArtists();</span>
+<span class="fc" id="L98">        return true;</span>
+    }
+
+    /**
+     * @brief Removes an existing artist from the manager.
+     *
+     * @param artistName The name of the artist to remove.
+     * @return True if the artist was removed successfully, false otherwise.
+     *
+     * @details This method retrieves the artist from the hash table, removes all
+     * collaborations associated with the artist, and then removes the artist from
+     * the hash table. It also saves the updated table to persistent storage.
+     */
+    public boolean removeArtist(String artistName) {
+<span class="fc" id="L112">        Artist artist = artistTable.get(artistName.trim().toLowerCase());</span>
+<span class="fc bfc" id="L113" title="All 2 branches covered.">        if (artist != null) {</span>
+            // Remove collaborations
+<span class="pc bpc" id="L115" title="1 of 2 branches missed.">            for (Artist collaborator : artist.getCollaborations()) {</span>
+<span class="nc" id="L116">                collaborator.getCollaborations().remove(artist);</span>
+<span class="nc" id="L117">            }</span>
+<span class="fc" id="L118">            artistTable.remove(artistName.trim().toLowerCase());</span>
+<span class="fc" id="L119">            saveArtists();</span>
+<span class="fc" id="L120">            return true;</span>
+        }
+<span class="fc" id="L122">        return false;</span>
+    }
+
+    /**
+     * @brief Updates the name of an existing artist.
+     *
+     * @param oldName The current name of the artist.
+     * @param newName The new name to assign to the artist.
+     * @return True if the artist was updated successfully, false otherwise.
+     *
+     * @details This method ensures that the new name is valid and not already taken.
+     * It then updates the artist's name in the hash table and saves the changes.
+     */
+    public boolean updateArtist(String oldName, String newName) {
+<span class="pc bpc" id="L136" title="1 of 4 branches missed.">        if (newName == null || newName.trim().isEmpty()) {</span>
+<span class="fc" id="L137">            return false;</span>
+        }
+<span class="fc" id="L139">        oldName = oldName.trim();</span>
+<span class="fc" id="L140">        newName = newName.trim();</span>
+<span class="pc bpc" id="L141" title="1 of 4 branches missed.">        if (!oldName.equalsIgnoreCase(newName) &amp;&amp; artistTable.get(newName.toLowerCase()) != null) {</span>
+<span class="fc" id="L142">            return false; // An artist with the new name already exists</span>
+        }
+<span class="fc" id="L144">        Artist artist = artistTable.get(oldName.toLowerCase());</span>
+<span class="fc bfc" id="L145" title="All 2 branches covered.">        if (artist != null) {</span>
+<span class="fc" id="L146">            artist.setArtistName(newName);</span>
+<span class="fc" id="L147">            artistTable.remove(oldName.toLowerCase());</span>
+<span class="fc" id="L148">            artistTable.put(newName.toLowerCase(), artist);</span>
+<span class="fc" id="L149">            saveArtists();</span>
+<span class="fc" id="L150">            return true;</span>
+        }
+<span class="fc" id="L152">        return false;</span>
+    }
+
+    /**
+     * @brief Adds a collaboration between two artists.
+     *
+     * @param artistName1 The name of the first artist.
+     * @param artistName2 The name of the second artist.
+     * @return True if the collaboration was added successfully, false otherwise.
+     *
+     * @details This method ensures that both artists exist and are not the same.
+     * It then establishes a mutual collaboration between the two artists and saves the changes.
+     */
+    public boolean addCollaboration(String artistName1, String artistName2) {
+<span class="fc" id="L166">        Artist artist1 = artistTable.get(artistName1.trim().toLowerCase());</span>
+<span class="fc" id="L167">        Artist artist2 = artistTable.get(artistName2.trim().toLowerCase());</span>
+<span class="pc bpc" id="L168" title="1 of 6 branches missed.">        if (artist1 != null &amp;&amp; artist2 != null &amp;&amp; !artist1.equals(artist2)) {</span>
+<span class="fc" id="L169">            artist1.addCollaboration(artist2);</span>
+<span class="fc" id="L170">            saveArtists();</span>
+<span class="fc" id="L171">            return true;</span>
+        }
+<span class="fc" id="L173">        return false;</span>
+    }
+
+    /**
+     * @brief Removes a collaboration between two artists.
+     *
+     * @param artistName1 The name of the first artist.
+     * @param artistName2 The name of the second artist.
+     * @return True if the collaboration was removed successfully, false otherwise.
+     *
+     * @details This method ensures that both artists exist and that a collaboration
+     * between them exists. It then removes the mutual collaboration and saves the changes.
+     */
+    public boolean removeCollaboration(String artistName1, String artistName2) {
+<span class="fc" id="L187">        Artist artist1 = artistTable.get(artistName1.trim().toLowerCase());</span>
+<span class="fc" id="L188">        Artist artist2 = artistTable.get(artistName2.trim().toLowerCase());</span>
+<span class="pc bpc" id="L189" title="1 of 6 branches missed.">        if (artist1 != null &amp;&amp; artist2 != null &amp;&amp; artist1.getCollaborations().contains(artist2)) {</span>
+<span class="fc" id="L190">            artist1.removeCollaboration(artist2);</span>
+<span class="fc" id="L191">            saveArtists();</span>
+<span class="fc" id="L192">            return true;</span>
+        }
+<span class="fc" id="L194">        return false;</span>
+    }
+
+    /**
+     * @brief Retrieves all artists managed by the ArtistManager.
+     *
+     * @return A collection of all artists.
+     *
+     * @details This method returns all the artist objects stored in the hash table.
+     */
+    public Collection&lt;Artist&gt; getAllArtists() {
+<span class="fc" id="L205">        return artistTable.values();</span>
+    }
+
+    /**
+     * @brief Retrieves a specific artist by name.
+     *
+     * @param artistName The name of the artist to retrieve.
+     * @return The Artist object if found, or null otherwise.
+     *
+     * @details This method searches the hash table for an artist with the specified name.
+     */
+    public Artist getArtist(String artistName) {
+<span class="fc" id="L217">        return artistTable.get(artistName.trim().toLowerCase());</span>
+    }
+}
+</pre><div class="footer"><span class="right">Created with <a href="http://www.jacoco.org/jacoco">JaCoCo</a> 0.8.7.202105040129</span></div></body></html>

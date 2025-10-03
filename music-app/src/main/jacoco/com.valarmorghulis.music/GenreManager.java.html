@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"><html xmlns="http://www.w3.org/1999/xhtml" lang="en"><head><meta http-equiv="Content-Type" content="text/html;charset=UTF-8"/><link rel="stylesheet" href="../jacoco-resources/report.css" type="text/css"/><link rel="shortcut icon" href="../jacoco-resources/report.gif" type="image/gif"/><title>GenreManager.java</title><link rel="stylesheet" href="../jacoco-resources/prettify.css" type="text/css"/><script type="text/javascript" src="../jacoco-resources/prettify.js"></script></head><body onload="window['PR_TAB_WIDTH']=4;prettyPrint()"><div class="breadcrumb" id="breadcrumb"><span class="info"><a href="../jacoco-sessions.html" class="el_session">Sessions</a></span><a href="../index.html" class="el_report">music-app</a> &gt; <a href="index.source.html" class="el_package">com.valarmorghulis.music</a> &gt; <span class="el_source">GenreManager.java</span></div><h1>GenreManager.java</h1><pre class="source lang-java linenums">/**
+ * @file GenreManager.java
+ * @brief This file contains the GenreManager class responsible for managing music genres.
+ * @details The GenreManager class provides functionalities to add, remove, update, and retrieve music genres.
+ */
+package com.valarmorghulis.music;
+
+import java.io.*;
+import java.util.Collection;
+
+/**
+ * @class GenreManager
+ * @brief Manages music genres including addition, removal, update, and retrieval of genres.
+ * @details This class handles the storage and manipulation of music genres using a hash table. It supports operations such as adding a new genre, removing an existing genre, updating genre names, and fetching genres from persistent storage.
+ */
+public class GenreManager {
+    /**
+     * @brief The file path where genres are stored.
+     */
+    private static final String GENRE_FILE = &quot;Genres.bin&quot;;
+    
+    /**
+     * @brief Hash table to store genres with genre name as the key.
+     */
+    private HashTable&lt;String, Genre&gt; genreTable;
+    
+    /**
+     * @brief The size of the hash table.
+     */
+<span class="fc" id="L30">    private int tableSize = 100; // Hash tablosu boyutu</span>
+
+    /**
+     * @brief Constructs a GenreManager and initializes the genre table by loading existing genres.
+     */
+<span class="fc" id="L35">    public GenreManager() {</span>
+<span class="fc" id="L36">        genreTable = loadGenres();</span>
+<span class="fc" id="L37">    }</span>
+
+    /**
+     * @brief Loads genres from the persistent storage into the hash table.
+     * @return A HashTable containing all loaded genres.
+     */
+    @SuppressWarnings(&quot;unchecked&quot;)
+    private HashTable&lt;String, Genre&gt; loadGenres() {
+<span class="fc" id="L45">        HashTable&lt;String, Genre&gt; table = new HashTable&lt;&gt;(tableSize);</span>
+<span class="nc" id="L46">        try (ObjectInputStream ois = new ObjectInputStream(new FileInputStream(GENRE_FILE))) {</span>
+<span class="nc" id="L47">            Object obj = ois.readObject();</span>
+            // Java 16 Type Pattern yerine klasik instanceof
+<span class="nc bnc" id="L49" title="All 2 branches missed.">            if (obj instanceof HashTable&lt;?, ?&gt;) {</span>
+<span class="nc" id="L50">                table = (HashTable&lt;String, Genre&gt;) obj;</span>
+            }
+<span class="fc" id="L52">        } catch (FileNotFoundException e) {</span>
+            // Dosya yoksa, boş bir tablo oluştur
+<span class="fc" id="L54">            table = new HashTable&lt;&gt;(tableSize);</span>
+<span class="nc" id="L55">        } catch (IOException | ClassNotFoundException e) {</span>
+<span class="nc" id="L56">            e.printStackTrace();</span>
+<span class="nc" id="L57">            table = new HashTable&lt;&gt;(tableSize);</span>
+<span class="pc" id="L58">        }</span>
+<span class="fc" id="L59">        return table;</span>
+    }
+
+    /**
+     * @brief Saves the current state of genres to the persistent storage.
+     */
+    private void saveGenres() {
+<span class="fc" id="L66">        try (ObjectOutputStream oos = new ObjectOutputStream(new FileOutputStream(GENRE_FILE))) {</span>
+<span class="fc" id="L67">            oos.writeObject(genreTable);</span>
+<span class="nc" id="L68">        } catch (IOException e) {</span>
+<span class="nc" id="L69">            e.printStackTrace();</span>
+<span class="fc" id="L70">        }</span>
+<span class="fc" id="L71">    }</span>
+
+    /**
+     * @brief Adds a new genre to the genre table.
+     * @param genreName The name of the genre to be added.
+     * @return {@code true} if the genre was added successfully; {@code false} otherwise.
+     */
+    public boolean addGenre(String genreName) {
+<span class="fc bfc" id="L79" title="All 6 branches covered.">        if (genreName == null || genreName.trim().isEmpty() || genreTable.get(genreName.trim().toLowerCase()) != null) {</span>
+<span class="fc" id="L80">            return false;</span>
+        }
+<span class="fc" id="L82">        Genre newGenre = new Genre(genreName.trim());</span>
+<span class="fc" id="L83">        genreTable.put(newGenre.getGenreName().toLowerCase(), newGenre);</span>
+<span class="fc" id="L84">        saveGenres();</span>
+<span class="fc" id="L85">        return true;</span>
+    }
+
+    /**
+     * @brief Removes an existing genre from the genre table.
+     * @param genreName The name of the genre to be removed.
+     * @return {@code true} if the genre was removed successfully; {@code false} otherwise.
+     */
+    public boolean removeGenre(String genreName) {
+<span class="fc" id="L94">        Genre genre = genreTable.get(genreName.trim().toLowerCase());</span>
+<span class="fc bfc" id="L95" title="All 2 branches covered.">        if (genre != null) {</span>
+<span class="fc" id="L96">            genreTable.remove(genreName.trim().toLowerCase());</span>
+<span class="fc" id="L97">            saveGenres();</span>
+<span class="fc" id="L98">            return true;</span>
+        }
+<span class="fc" id="L100">        return false;</span>
+    }
+
+    /**
+     * @brief Updates the name of an existing genre.
+     * @param oldName The current name of the genre.
+     * @param newName The new name to be assigned to the genre.
+     * @return {@code true} if the genre was updated successfully; {@code false} otherwise.
+     */
+    public boolean updateGenre(String oldName, String newName) {
+<span class="pc bpc" id="L110" title="1 of 4 branches missed.">        if (newName == null || newName.trim().isEmpty()) {</span>
+<span class="fc" id="L111">            return false;</span>
+        }
+<span class="fc" id="L113">        oldName = oldName.trim();</span>
+<span class="fc" id="L114">        newName = newName.trim();</span>
+<span class="pc bpc" id="L115" title="1 of 4 branches missed.">        if (!oldName.equalsIgnoreCase(newName) &amp;&amp; genreTable.get(newName.toLowerCase()) != null) {</span>
+<span class="fc" id="L116">            return false; // Yeni isimde bir tür zaten var</span>
+        }
+<span class="fc" id="L118">        Genre genre = genreTable.get(oldName.toLowerCase());</span>
+<span class="fc bfc" id="L119" title="All 2 branches covered.">        if (genre != null) {</span>
+<span class="fc" id="L120">            genre.setGenreName(newName);</span>
+<span class="fc" id="L121">            genreTable.remove(oldName.toLowerCase());</span>
+<span class="fc" id="L122">            genreTable.put(newName.toLowerCase(), genre);</span>
+<span class="fc" id="L123">            saveGenres();</span>
+<span class="fc" id="L124">            return true;</span>
+        }
+<span class="fc" id="L126">        return false;</span>
+    }
+
+    /**
+     * @brief Retrieves all genres from the genre table.
+     * @return A {@code Collection} of {@code Genre} objects representing all genres.
+     */
+    public Collection&lt;Genre&gt; getAllGenres() {
+<span class="fc" id="L134">        return genreTable.values();</span>
+    }
+
+    /**
+     * @brief Retrieves a specific genre by its name.
+     * @param genreName The name of the genre to retrieve.
+     * @return The {@code Genre} object if found; {@code null} otherwise.
+     */
+    public Genre getGenre(String genreName) {
+<span class="fc" id="L143">        return genreTable.get(genreName.trim().toLowerCase());</span>
+    }
+}
+</pre><div class="footer"><span class="right">Created with <a href="http://www.jacoco.org/jacoco">JaCoCo</a> 0.8.7.202105040129</span></div></body></html>

@@ -1,0 +1,309 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.12.0" xml:lang="en-US">
+  <compounddef id="classcom_1_1valarmorghulis_1_1music_1_1_huffman_coding_1_1_node" kind="class" language="Java" prot="private">
+    <compoundname>com::valarmorghulis::music::HuffmanCoding::Node</compoundname>
+    <basecompoundref prot="public" virt="non-virtual">Comparable&lt; Node &gt;</basecompoundref>
+    <basecompoundref prot="public" virt="non-virtual">Serializable</basecompoundref>
+    <sectiondef kind="private-static-attrib">
+      <memberdef kind="variable" id="classcom_1_1valarmorghulis_1_1music_1_1_huffman_coding_1_1_node_1a1d0a41b94a0ec2e5be051af909ea1136" prot="private" static="yes" mutable="no">
+        <type>final long</type>
+        <definition>final long com.valarmorghulis.music.HuffmanCoding.Node.serialVersionUID</definition>
+        <argsstring></argsstring>
+        <name>serialVersionUID</name>
+        <qualifiedname>com.valarmorghulis.music.HuffmanCoding.Node.serialVersionUID</qualifiedname>
+        <initializer>= 1L</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/HuffmanCoding.java" line="23" column="35" bodyfile="music-app/src/main/java/com/valarmorghulis/music/HuffmanCoding.java" bodystart="23" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="package-attrib">
+      <memberdef kind="variable" id="classcom_1_1valarmorghulis_1_1music_1_1_huffman_coding_1_1_node_1abd347991197dc2a01016963f560a6af3" prot="package" static="no" mutable="no">
+        <type>char</type>
+        <definition>char com.valarmorghulis.music.HuffmanCoding.Node.ch</definition>
+        <argsstring></argsstring>
+        <name>ch</name>
+        <qualifiedname>com.valarmorghulis.music.HuffmanCoding.Node.ch</qualifiedname>
+        <briefdescription>
+<para>The character represented by this node. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/HuffmanCoding.java" line="26" column="14" bodyfile="music-app/src/main/java/com/valarmorghulis/music/HuffmanCoding.java" bodystart="26" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classcom_1_1valarmorghulis_1_1music_1_1_huffman_coding_1_1_node_1a027fda153ad2443d8791714e4fecb238" prot="package" static="no" mutable="no">
+        <type>int</type>
+        <definition>int com.valarmorghulis.music.HuffmanCoding.Node.freq</definition>
+        <argsstring></argsstring>
+        <name>freq</name>
+        <qualifiedname>com.valarmorghulis.music.HuffmanCoding.Node.freq</qualifiedname>
+        <briefdescription>
+<para>The frequency of the character. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/HuffmanCoding.java" line="29" column="13" bodyfile="music-app/src/main/java/com/valarmorghulis/music/HuffmanCoding.java" bodystart="29" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classcom_1_1valarmorghulis_1_1music_1_1_huffman_coding_1_1_node_1aae63a8b583b8de8fc5e2b4b8435c0ee3" prot="package" static="no" mutable="no">
+        <type>Node</type>
+        <definition>Node com.valarmorghulis.music.HuffmanCoding.Node.left</definition>
+        <argsstring></argsstring>
+        <name>left</name>
+        <qualifiedname>com.valarmorghulis.music.HuffmanCoding.Node.left</qualifiedname>
+        <briefdescription>
+<para>Left child node. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/HuffmanCoding.java" line="32" column="14" bodyfile="music-app/src/main/java/com/valarmorghulis/music/HuffmanCoding.java" bodystart="32" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classcom_1_1valarmorghulis_1_1music_1_1_huffman_coding_1_1_node_1a5d6ecc8229af0e31291166d208d30ced" prot="package" static="no" mutable="no">
+        <type>Node</type>
+        <definition>Node com.valarmorghulis.music.HuffmanCoding.Node.right</definition>
+        <argsstring></argsstring>
+        <name>right</name>
+        <qualifiedname>com.valarmorghulis.music.HuffmanCoding.Node.right</qualifiedname>
+        <briefdescription>
+<para>Right child node. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/HuffmanCoding.java" line="35" column="14" bodyfile="music-app/src/main/java/com/valarmorghulis/music/HuffmanCoding.java" bodystart="35" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="package-func">
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_huffman_coding_1_1_node_1a0c37b1266aa0ce3fbfa966908312d335" prot="package" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>com.valarmorghulis.music.HuffmanCoding.Node.Node</definition>
+        <argsstring>(char ch, int freq)</argsstring>
+        <name>Node</name>
+        <qualifiedname>com.valarmorghulis.music.HuffmanCoding.Node.Node</qualifiedname>
+        <param>
+          <type>char</type>
+          <declname>ch</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>freq</declname>
+        </param>
+        <briefdescription>
+<para>Constructor for a leaf node. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>ch</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The character. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>freq</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The frequency of the character. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/HuffmanCoding.java" line="42" column="9" bodyfile="music-app/src/main/java/com/valarmorghulis/music/HuffmanCoding.java" bodystart="42" bodyend="45"/>
+      </memberdef>
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_huffman_coding_1_1_node_1ac3ec2ca2217cb135c05d6c9448e41f94" prot="package" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>com.valarmorghulis.music.HuffmanCoding.Node.Node</definition>
+        <argsstring>(char ch, int freq, Node left, Node right)</argsstring>
+        <name>Node</name>
+        <qualifiedname>com.valarmorghulis.music.HuffmanCoding.Node.Node</qualifiedname>
+        <param>
+          <type>char</type>
+          <declname>ch</declname>
+        </param>
+        <param>
+          <type>int</type>
+          <declname>freq</declname>
+        </param>
+        <param>
+          <type>Node</type>
+          <declname>left</declname>
+        </param>
+        <param>
+          <type>Node</type>
+          <declname>right</declname>
+        </param>
+        <briefdescription>
+<para>Constructor for an internal node. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>ch</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The character (null for internal nodes). </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>freq</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The combined frequency of child nodes. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>left</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The left child node. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>right</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The right child node. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/HuffmanCoding.java" line="54" column="9" bodyfile="music-app/src/main/java/com/valarmorghulis/music/HuffmanCoding.java" bodystart="54" bodyend="59"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_huffman_coding_1_1_node_1ae82f01be31b11c0d77f20a3bd2ec7f09" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>int</type>
+        <definition>int com.valarmorghulis.music.HuffmanCoding.Node.compareTo</definition>
+        <argsstring>(Node o)</argsstring>
+        <name>compareTo</name>
+        <qualifiedname>com.valarmorghulis.music.HuffmanCoding.Node.compareTo</qualifiedname>
+        <param>
+          <type>Node</type>
+          <declname>o</declname>
+        </param>
+        <briefdescription>
+<para>Compares two nodes based on their frequency. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>o</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The other node to compare. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>The difference in frequency. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/HuffmanCoding.java" line="67" column="20" bodyfile="music-app/src/main/java/com/valarmorghulis/music/HuffmanCoding.java" bodystart="67" bodyend="69"/>
+      </memberdef>
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_huffman_coding_1_1_node_1af0e1dc33e25038997ed65c4f37ac5920" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>boolean</type>
+        <definition>boolean com.valarmorghulis.music.HuffmanCoding.Node.isLeaf</definition>
+        <argsstring>()</argsstring>
+        <name>isLeaf</name>
+        <qualifiedname>com.valarmorghulis.music.HuffmanCoding.Node.isLeaf</qualifiedname>
+        <briefdescription>
+<para>Checks if the node is a leaf node. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para>True if the node has no children, false otherwise. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/HuffmanCoding.java" line="75" column="24" bodyfile="music-app/src/main/java/com/valarmorghulis/music/HuffmanCoding.java" bodystart="75" bodyend="77"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>Represents a node in the Huffman tree. </para>
+    </briefdescription>
+    <detaileddescription>
+<para>Each node can represent either a character with a specific frequency or an internal node that connects two child nodes. </para>
+    </detaileddescription>
+    <inheritancegraph>
+      <node id="2">
+        <label>Comparable&lt; Node &gt;</label>
+      </node>
+      <node id="1">
+        <label>com.valarmorghulis.music.HuffmanCoding.Node</label>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+        <childnode refid="3" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="3">
+        <label>Serializable</label>
+      </node>
+    </inheritancegraph>
+    <collaborationgraph>
+      <node id="2">
+        <label>Comparable&lt; Node &gt;</label>
+      </node>
+      <node id="1">
+        <label>com.valarmorghulis.music.HuffmanCoding.Node</label>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+        <childnode refid="3" relation="public-inheritance">
+        </childnode>
+        <childnode refid="4" relation="usage">
+          <edgelabel>left</edgelabel>
+          <edgelabel>right</edgelabel>
+        </childnode>
+      </node>
+      <node id="4">
+        <label>com.valarmorghulis.music.HuffmanCoding.Node</label>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+        <childnode refid="3" relation="public-inheritance">
+        </childnode>
+        <childnode refid="4" relation="usage">
+          <edgelabel>left</edgelabel>
+          <edgelabel>right</edgelabel>
+        </childnode>
+      </node>
+      <node id="3">
+        <label>Serializable</label>
+      </node>
+    </collaborationgraph>
+    <location file="music-app/src/main/java/com/valarmorghulis/music/HuffmanCoding.java" line="22" column="20" bodyfile="music-app/src/main/java/com/valarmorghulis/music/HuffmanCoding.java" bodystart="22" bodyend="78"/>
+    <listofallmembers>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_huffman_coding_1_1_node_1abd347991197dc2a01016963f560a6af3" prot="package" virt="non-virtual"><scope>com::valarmorghulis::music::HuffmanCoding::Node</scope><name>ch</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_huffman_coding_1_1_node_1ae82f01be31b11c0d77f20a3bd2ec7f09" prot="public" virt="non-virtual"><scope>com::valarmorghulis::music::HuffmanCoding::Node</scope><name>compareTo</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_huffman_coding_1_1_node_1a027fda153ad2443d8791714e4fecb238" prot="package" virt="non-virtual"><scope>com::valarmorghulis::music::HuffmanCoding::Node</scope><name>freq</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_huffman_coding_1_1_node_1af0e1dc33e25038997ed65c4f37ac5920" prot="public" virt="non-virtual"><scope>com::valarmorghulis::music::HuffmanCoding::Node</scope><name>isLeaf</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_huffman_coding_1_1_node_1aae63a8b583b8de8fc5e2b4b8435c0ee3" prot="package" virt="non-virtual"><scope>com::valarmorghulis::music::HuffmanCoding::Node</scope><name>left</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_huffman_coding_1_1_node_1a0c37b1266aa0ce3fbfa966908312d335" prot="package" virt="non-virtual"><scope>com::valarmorghulis::music::HuffmanCoding::Node</scope><name>Node</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_huffman_coding_1_1_node_1ac3ec2ca2217cb135c05d6c9448e41f94" prot="package" virt="non-virtual"><scope>com::valarmorghulis::music::HuffmanCoding::Node</scope><name>Node</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_huffman_coding_1_1_node_1a5d6ecc8229af0e31291166d208d30ced" prot="package" virt="non-virtual"><scope>com::valarmorghulis::music::HuffmanCoding::Node</scope><name>right</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_huffman_coding_1_1_node_1a1d0a41b94a0ec2e5be051af909ea1136" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::HuffmanCoding::Node</scope><name>serialVersionUID</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

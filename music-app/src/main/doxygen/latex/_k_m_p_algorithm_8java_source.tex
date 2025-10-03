@@ -1,0 +1,74 @@
+\doxysection{KMPAlgorithm.\+java}
+\hypertarget{_k_m_p_algorithm_8java_source}{}\label{_k_m_p_algorithm_8java_source}\index{music-\/app/src/main/java/com/valarmorghulis/music/KMPAlgorithm.java@{music-\/app/src/main/java/com/valarmorghulis/music/KMPAlgorithm.java}}
+\mbox{\hyperlink{_k_m_p_algorithm_8java}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\Hypertarget{_k_m_p_algorithm_8java_source_l00001}00001\ \textcolor{keyword}{package\ }com.valarmorghulis.music;}
+\DoxyCodeLine{\Hypertarget{_k_m_p_algorithm_8java_source_l00002}00002\ }
+\DoxyCodeLine{\Hypertarget{_k_m_p_algorithm_8java_source_l00003}00003\ \textcolor{keyword}{import}\ java.util.ArrayList;}
+\DoxyCodeLine{\Hypertarget{_k_m_p_algorithm_8java_source_l00004}00004\ \textcolor{keyword}{import}\ java.util.List;}
+\DoxyCodeLine{\Hypertarget{_k_m_p_algorithm_8java_source_l00005}00005\ }
+\DoxyCodeLine{\Hypertarget{_k_m_p_algorithm_8java_source_l00013}\mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_k_m_p_algorithm}{00013}}\ \textcolor{keyword}{public}\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_k_m_p_algorithm}{KMPAlgorithm}}\ \{}
+\DoxyCodeLine{\Hypertarget{_k_m_p_algorithm_8java_source_l00014}00014\ }
+\DoxyCodeLine{\Hypertarget{_k_m_p_algorithm_8java_source_l00024}00024\ \ \ \ \ \textcolor{keyword}{private}\ \textcolor{keywordtype}{int}[]\ computeLPSArray(String\ pattern)\ \{}
+\DoxyCodeLine{\Hypertarget{_k_m_p_algorithm_8java_source_l00025}00025\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ length\ =\ 0;\ \textcolor{comment}{//\ Length\ of\ the\ previous\ longest\ prefix\ suffix}}
+\DoxyCodeLine{\Hypertarget{_k_m_p_algorithm_8java_source_l00026}00026\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ i\ =\ 1;\ \textcolor{comment}{//\ Current\ position\ in\ the\ pattern}}
+\DoxyCodeLine{\Hypertarget{_k_m_p_algorithm_8java_source_l00027}00027\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ M\ =\ pattern.length();}
+\DoxyCodeLine{\Hypertarget{_k_m_p_algorithm_8java_source_l00028}00028\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}[]\ lps\ =\ \textcolor{keyword}{new}\ \textcolor{keywordtype}{int}[M];}
+\DoxyCodeLine{\Hypertarget{_k_m_p_algorithm_8java_source_l00029}00029\ \ \ \ \ \ \ \ \ lps[0]\ =\ 0;\ \textcolor{comment}{//\ LPS\ value\ for\ the\ first\ character\ is\ always\ 0}}
+\DoxyCodeLine{\Hypertarget{_k_m_p_algorithm_8java_source_l00030}00030\ }
+\DoxyCodeLine{\Hypertarget{_k_m_p_algorithm_8java_source_l00031}00031\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{while}\ (i\ <\ M)\ \{}
+\DoxyCodeLine{\Hypertarget{_k_m_p_algorithm_8java_source_l00032}00032\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (pattern.charAt(i)\ ==\ pattern.charAt(length))\ \{}
+\DoxyCodeLine{\Hypertarget{_k_m_p_algorithm_8java_source_l00033}00033\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ length++;}
+\DoxyCodeLine{\Hypertarget{_k_m_p_algorithm_8java_source_l00034}00034\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ lps[i]\ =\ length;}
+\DoxyCodeLine{\Hypertarget{_k_m_p_algorithm_8java_source_l00035}00035\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ i++;}
+\DoxyCodeLine{\Hypertarget{_k_m_p_algorithm_8java_source_l00036}00036\ \ \ \ \ \ \ \ \ \ \ \ \ \}\ \textcolor{keywordflow}{else}\ \{}
+\DoxyCodeLine{\Hypertarget{_k_m_p_algorithm_8java_source_l00037}00037\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (length\ !=\ 0)\ \{}
+\DoxyCodeLine{\Hypertarget{_k_m_p_algorithm_8java_source_l00038}00038\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ length\ =\ lps[length\ -\/\ 1];}
+\DoxyCodeLine{\Hypertarget{_k_m_p_algorithm_8java_source_l00039}00039\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ Do\ not\ increment\ i\ here}}
+\DoxyCodeLine{\Hypertarget{_k_m_p_algorithm_8java_source_l00040}00040\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \}\ \textcolor{keywordflow}{else}\ \{}
+\DoxyCodeLine{\Hypertarget{_k_m_p_algorithm_8java_source_l00041}00041\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ lps[i]\ =\ 0;}
+\DoxyCodeLine{\Hypertarget{_k_m_p_algorithm_8java_source_l00042}00042\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ i++;}
+\DoxyCodeLine{\Hypertarget{_k_m_p_algorithm_8java_source_l00043}00043\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_k_m_p_algorithm_8java_source_l00044}00044\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_k_m_p_algorithm_8java_source_l00045}00045\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_k_m_p_algorithm_8java_source_l00046}00046\ }
+\DoxyCodeLine{\Hypertarget{_k_m_p_algorithm_8java_source_l00047}00047\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ lps;}
+\DoxyCodeLine{\Hypertarget{_k_m_p_algorithm_8java_source_l00048}00048\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_k_m_p_algorithm_8java_source_l00049}00049\ }
+\DoxyCodeLine{\Hypertarget{_k_m_p_algorithm_8java_source_l00057}\mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_k_m_p_algorithm_abac187a94ba13977b2280d22b7e7d65f}{00057}}\ \ \ \ \ \textcolor{keyword}{public}\ List<Integer>\ \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_k_m_p_algorithm_abac187a94ba13977b2280d22b7e7d65f}{KMPSearch}}(String\ text,\ String\ pattern)\ \{}
+\DoxyCodeLine{\Hypertarget{_k_m_p_algorithm_8java_source_l00058}00058\ \ \ \ \ \ \ \ \ List<Integer>\ result\ =\ \textcolor{keyword}{new}\ ArrayList<>();}
+\DoxyCodeLine{\Hypertarget{_k_m_p_algorithm_8java_source_l00059}00059\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ N\ =\ text.length();}
+\DoxyCodeLine{\Hypertarget{_k_m_p_algorithm_8java_source_l00060}00060\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ M\ =\ pattern.length();}
+\DoxyCodeLine{\Hypertarget{_k_m_p_algorithm_8java_source_l00061}00061\ }
+\DoxyCodeLine{\Hypertarget{_k_m_p_algorithm_8java_source_l00062}00062\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (M\ ==\ 0)\ \{}
+\DoxyCodeLine{\Hypertarget{_k_m_p_algorithm_8java_source_l00063}00063\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ result;\ \textcolor{comment}{//\ No\ result\ for\ an\ empty\ pattern}}
+\DoxyCodeLine{\Hypertarget{_k_m_p_algorithm_8java_source_l00064}00064\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_k_m_p_algorithm_8java_source_l00065}00065\ }
+\DoxyCodeLine{\Hypertarget{_k_m_p_algorithm_8java_source_l00066}00066\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}[]\ lps\ =\ computeLPSArray(pattern);}
+\DoxyCodeLine{\Hypertarget{_k_m_p_algorithm_8java_source_l00067}00067\ }
+\DoxyCodeLine{\Hypertarget{_k_m_p_algorithm_8java_source_l00068}00068\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ i\ =\ 0;\ \textcolor{comment}{//\ Index\ for\ text}}
+\DoxyCodeLine{\Hypertarget{_k_m_p_algorithm_8java_source_l00069}00069\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ j\ =\ 0;\ \textcolor{comment}{//\ Index\ for\ pattern}}
+\DoxyCodeLine{\Hypertarget{_k_m_p_algorithm_8java_source_l00070}00070\ }
+\DoxyCodeLine{\Hypertarget{_k_m_p_algorithm_8java_source_l00071}00071\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{while}\ (i\ <\ N)\ \{}
+\DoxyCodeLine{\Hypertarget{_k_m_p_algorithm_8java_source_l00072}00072\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (pattern.charAt(j)\ ==\ text.charAt(i))\ \{}
+\DoxyCodeLine{\Hypertarget{_k_m_p_algorithm_8java_source_l00073}00073\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ i++;}
+\DoxyCodeLine{\Hypertarget{_k_m_p_algorithm_8java_source_l00074}00074\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ j++;}
+\DoxyCodeLine{\Hypertarget{_k_m_p_algorithm_8java_source_l00075}00075\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_k_m_p_algorithm_8java_source_l00076}00076\ }
+\DoxyCodeLine{\Hypertarget{_k_m_p_algorithm_8java_source_l00077}00077\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (j\ ==\ M)\ \{}
+\DoxyCodeLine{\Hypertarget{_k_m_p_algorithm_8java_source_l00078}00078\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ result.add(i\ -\/\ j);\ \textcolor{comment}{//\ Add\ the\ starting\ index\ of\ the\ match}}
+\DoxyCodeLine{\Hypertarget{_k_m_p_algorithm_8java_source_l00079}00079\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ j\ =\ lps[j\ -\/\ 1];}
+\DoxyCodeLine{\Hypertarget{_k_m_p_algorithm_8java_source_l00080}00080\ \ \ \ \ \ \ \ \ \ \ \ \ \}\ \textcolor{keywordflow}{else}\ \textcolor{keywordflow}{if}\ (i\ <\ N\ \&\&\ pattern.charAt(j)\ !=\ text.charAt(i))\ \{}
+\DoxyCodeLine{\Hypertarget{_k_m_p_algorithm_8java_source_l00081}00081\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (j\ !=\ 0)\ \{}
+\DoxyCodeLine{\Hypertarget{_k_m_p_algorithm_8java_source_l00082}00082\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ j\ =\ lps[j\ -\/\ 1];}
+\DoxyCodeLine{\Hypertarget{_k_m_p_algorithm_8java_source_l00083}00083\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \}\ \textcolor{keywordflow}{else}\ \{}
+\DoxyCodeLine{\Hypertarget{_k_m_p_algorithm_8java_source_l00084}00084\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ i++;}
+\DoxyCodeLine{\Hypertarget{_k_m_p_algorithm_8java_source_l00085}00085\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_k_m_p_algorithm_8java_source_l00086}00086\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_k_m_p_algorithm_8java_source_l00087}00087\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_k_m_p_algorithm_8java_source_l00088}00088\ }
+\DoxyCodeLine{\Hypertarget{_k_m_p_algorithm_8java_source_l00089}00089\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ result;}
+\DoxyCodeLine{\Hypertarget{_k_m_p_algorithm_8java_source_l00090}00090\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_k_m_p_algorithm_8java_source_l00091}00091\ \}}
+
+\end{DoxyCode}

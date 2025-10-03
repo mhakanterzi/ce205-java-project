@@ -1,0 +1,138 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.12.0" xml:lang="en-US">
+  <compounddef id="classcom_1_1valarmorghulis_1_1music_1_1_hash_table_1_1_entry" kind="class" language="Java" prot="private">
+    <compoundname>com::valarmorghulis::music::HashTable::Entry</compoundname>
+    <basecompoundref prot="public" virt="non-virtual">Serializable</basecompoundref>
+    <templateparamlist>
+      <param>
+        <type>K</type>
+      </param>
+      <param>
+        <type>V</type>
+      </param>
+    </templateparamlist>
+    <sectiondef kind="private-static-attrib">
+      <memberdef kind="variable" id="classcom_1_1valarmorghulis_1_1music_1_1_hash_table_1_1_entry_1aebd0688af456f093c1f62d59d541eef4" prot="private" static="yes" mutable="no">
+        <type>final long</type>
+        <definition>final long com.valarmorghulis.music.HashTable&lt; K, V &gt;.Entry&lt; K, V &gt;.serialVersionUID</definition>
+        <argsstring></argsstring>
+        <name>serialVersionUID</name>
+        <qualifiedname>com.valarmorghulis.music.HashTable.Entry.serialVersionUID</qualifiedname>
+        <initializer>= 1L</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/HashTable.java" line="46" column="35" bodyfile="music-app/src/main/java/com/valarmorghulis/music/HashTable.java" bodystart="46" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="package-attrib">
+      <memberdef kind="variable" id="classcom_1_1valarmorghulis_1_1music_1_1_hash_table_1_1_entry_1a960557149cea2e681f6691f54489c89a" prot="package" static="no" mutable="no">
+        <type>K</type>
+        <definition>K com.valarmorghulis.music.HashTable&lt; K, V &gt;.Entry&lt; K, V &gt;.key</definition>
+        <argsstring></argsstring>
+        <name>key</name>
+        <qualifiedname>com.valarmorghulis.music.HashTable.Entry.key</qualifiedname>
+        <briefdescription>
+<para>The key of the entry. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/HashTable.java" line="51" column="11" bodyfile="music-app/src/main/java/com/valarmorghulis/music/HashTable.java" bodystart="51" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classcom_1_1valarmorghulis_1_1music_1_1_hash_table_1_1_entry_1a288e48005a0e90149dd71cfe8a4960c9" prot="package" static="no" mutable="no">
+        <type>V</type>
+        <definition>V com.valarmorghulis.music.HashTable&lt; K, V &gt;.Entry&lt; K, V &gt;.value</definition>
+        <argsstring></argsstring>
+        <name>value</name>
+        <qualifiedname>com.valarmorghulis.music.HashTable.Entry.value</qualifiedname>
+        <briefdescription>
+<para>The value of the entry. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/HashTable.java" line="56" column="11" bodyfile="music-app/src/main/java/com/valarmorghulis/music/HashTable.java" bodystart="56" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="package-func">
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_hash_table_1_1_entry_1a16aafb082501dd5043f7859b738a76a3" prot="package" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>com.valarmorghulis.music.HashTable&lt; K, V &gt;.Entry&lt; K, V &gt;.Entry</definition>
+        <argsstring>(K key, V value)</argsstring>
+        <name>Entry</name>
+        <qualifiedname>com.valarmorghulis.music.HashTable.Entry.Entry</qualifiedname>
+        <param>
+          <type>K</type>
+          <declname>key</declname>
+        </param>
+        <param>
+          <type>V</type>
+          <declname>value</declname>
+        </param>
+        <briefdescription>
+<para>Constructor for the Entry class. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>key</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The key of the entry. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>value</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The value of the entry. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/HashTable.java" line="64" column="9" bodyfile="music-app/src/main/java/com/valarmorghulis/music/HashTable.java" bodystart="64" bodyend="67"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <inheritancegraph>
+      <node id="1">
+        <label>com.valarmorghulis.music.HashTable&lt; K, V &gt;.Entry&lt; K, V &gt;</label>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>Serializable</label>
+      </node>
+    </inheritancegraph>
+    <collaborationgraph>
+      <node id="1">
+        <label>com.valarmorghulis.music.HashTable&lt; K, V &gt;.Entry&lt; K, V &gt;</label>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>Serializable</label>
+      </node>
+    </collaborationgraph>
+    <location file="music-app/src/main/java/com/valarmorghulis/music/HashTable.java" line="45" column="20" bodyfile="music-app/src/main/java/com/valarmorghulis/music/HashTable.java" bodystart="45" bodyend="68"/>
+    <listofallmembers>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_hash_table_1_1_entry_1a16aafb082501dd5043f7859b738a76a3" prot="package" virt="non-virtual"><scope>com::valarmorghulis::music::HashTable::Entry</scope><name>Entry</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_hash_table_1_1_entry_1a960557149cea2e681f6691f54489c89a" prot="package" virt="non-virtual"><scope>com::valarmorghulis::music::HashTable::Entry</scope><name>key</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_hash_table_1_1_entry_1aebd0688af456f093c1f62d59d541eef4" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::HashTable::Entry</scope><name>serialVersionUID</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_hash_table_1_1_entry_1a288e48005a0e90149dd71cfe8a4960c9" prot="package" virt="non-virtual"><scope>com::valarmorghulis::music::HashTable::Entry</scope><name>value</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

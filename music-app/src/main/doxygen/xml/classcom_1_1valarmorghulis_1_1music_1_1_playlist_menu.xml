@@ -1,0 +1,215 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.12.0" xml:lang="en-US">
+  <compounddef id="classcom_1_1valarmorghulis_1_1music_1_1_playlist_menu" kind="class" language="Java" prot="package">
+    <compoundname>com::valarmorghulis::music::PlaylistMenu</compoundname>
+    <basecompoundref prot="public" virt="non-virtual">JFrame</basecompoundref>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="classcom_1_1valarmorghulis_1_1music_1_1_playlist_menu_1afdc068a5cc82389fce760927a93686f7" prot="private" static="no" mutable="no">
+        <type><ref refid="classcom_1_1valarmorghulis_1_1music_1_1_playlist_manager" kindref="compound">PlaylistManager</ref></type>
+        <definition>PlaylistManager com.valarmorghulis.music.PlaylistMenu.playlistManager</definition>
+        <argsstring></argsstring>
+        <name>playlistManager</name>
+        <qualifiedname>com.valarmorghulis.music.PlaylistMenu.playlistManager</qualifiedname>
+        <briefdescription>
+<para>Instance of <computeroutput><ref refid="classcom_1_1valarmorghulis_1_1music_1_1_playlist_manager" kindref="compound">PlaylistManager</ref></computeroutput> to handle playlist operations. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/PlaylistMenu.java" line="35" column="29" bodyfile="music-app/src/main/java/com/valarmorghulis/music/PlaylistMenu.java" bodystart="35" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classcom_1_1valarmorghulis_1_1music_1_1_playlist_menu_1a279042b50c218e1cd0cf864ab13d208f" prot="private" static="no" mutable="no">
+        <type><ref refid="classcom_1_1valarmorghulis_1_1music_1_1_song_manager" kindref="compound">SongManager</ref></type>
+        <definition>SongManager com.valarmorghulis.music.PlaylistMenu.songManager</definition>
+        <argsstring></argsstring>
+        <name>songManager</name>
+        <qualifiedname>com.valarmorghulis.music.PlaylistMenu.songManager</qualifiedname>
+        <briefdescription>
+<para>Instance of <computeroutput><ref refid="classcom_1_1valarmorghulis_1_1music_1_1_song_manager" kindref="compound">SongManager</ref></computeroutput> to handle song operations. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/PlaylistMenu.java" line="40" column="25" bodyfile="music-app/src/main/java/com/valarmorghulis/music/PlaylistMenu.java" bodystart="40" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classcom_1_1valarmorghulis_1_1music_1_1_playlist_menu_1afc73880fdf510e4ad57aa3f00f38ea3e" prot="private" static="no" mutable="no">
+        <type>JList&lt; <ref refid="classcom_1_1valarmorghulis_1_1music_1_1_playlist" kindref="compound">Playlist</ref> &gt;</type>
+        <definition>JList&lt;Playlist&gt; com.valarmorghulis.music.PlaylistMenu.playlistJList</definition>
+        <argsstring></argsstring>
+        <name>playlistJList</name>
+        <qualifiedname>com.valarmorghulis.music.PlaylistMenu.playlistJList</qualifiedname>
+        <briefdescription>
+<para>JList component to display the list of playlists. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/PlaylistMenu.java" line="45" column="19" bodyfile="music-app/src/main/java/com/valarmorghulis/music/PlaylistMenu.java" bodystart="45" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classcom_1_1valarmorghulis_1_1music_1_1_playlist_menu_1a94446bd6a8c006ee37bdb0b144e1a612" prot="private" static="no" mutable="no">
+        <type>DefaultListModel&lt; <ref refid="classcom_1_1valarmorghulis_1_1music_1_1_playlist" kindref="compound">Playlist</ref> &gt;</type>
+        <definition>DefaultListModel&lt;Playlist&gt; com.valarmorghulis.music.PlaylistMenu.playlistModel</definition>
+        <argsstring></argsstring>
+        <name>playlistModel</name>
+        <qualifiedname>com.valarmorghulis.music.PlaylistMenu.playlistModel</qualifiedname>
+        <briefdescription>
+<para>Model for the JList to manage playlist data. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/PlaylistMenu.java" line="50" column="30" bodyfile="music-app/src/main/java/com/valarmorghulis/music/PlaylistMenu.java" bodystart="50" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_playlist_menu_1ac801bb2c5d9dfd291de51e29bd6a809f" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>com.valarmorghulis.music.PlaylistMenu.PlaylistMenu</definition>
+        <argsstring>(PlaylistManager playlistManager, SongManager songManager)</argsstring>
+        <name>PlaylistMenu</name>
+        <qualifiedname>com.valarmorghulis.music.PlaylistMenu.PlaylistMenu</qualifiedname>
+        <param>
+          <type><ref refid="classcom_1_1valarmorghulis_1_1music_1_1_playlist_manager" kindref="compound">PlaylistManager</ref></type>
+          <declname>playlistManager</declname>
+        </param>
+        <param>
+          <type><ref refid="classcom_1_1valarmorghulis_1_1music_1_1_song_manager" kindref="compound">SongManager</ref></type>
+          <declname>songManager</declname>
+        </param>
+        <briefdescription>
+<para>Constructs the PlaylistMenu with the specified <ref refid="classcom_1_1valarmorghulis_1_1music_1_1_playlist_manager" kindref="compound">PlaylistManager</ref> and <ref refid="classcom_1_1valarmorghulis_1_1music_1_1_song_manager" kindref="compound">SongManager</ref>. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>playlistManager</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The <computeroutput><ref refid="classcom_1_1valarmorghulis_1_1music_1_1_playlist_manager" kindref="compound">PlaylistManager</ref></computeroutput> instance to manage playlists. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>songManager</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The <computeroutput><ref refid="classcom_1_1valarmorghulis_1_1music_1_1_song_manager" kindref="compound">SongManager</ref></computeroutput> instance to manage songs. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/PlaylistMenu.java" line="57" column="12" bodyfile="music-app/src/main/java/com/valarmorghulis/music/PlaylistMenu.java" bodystart="57" bodyend="118"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-func">
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_playlist_menu_1a5222cf9ee1d8f129e8ee1f70e58015fa" prot="private" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void com.valarmorghulis.music.PlaylistMenu.loadPlaylists</definition>
+        <argsstring>()</argsstring>
+        <name>loadPlaylists</name>
+        <qualifiedname>com.valarmorghulis.music.PlaylistMenu.loadPlaylists</qualifiedname>
+        <briefdescription>
+<para>Loads all playlists from the <computeroutput><ref refid="classcom_1_1valarmorghulis_1_1music_1_1_playlist_manager" kindref="compound">PlaylistManager</ref></computeroutput> and populates the JList. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/PlaylistMenu.java" line="123" column="18" bodyfile="music-app/src/main/java/com/valarmorghulis/music/PlaylistMenu.java" bodystart="123" bodyend="127"/>
+      </memberdef>
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_playlist_menu_1a51183c60943d159c5c1499c96109fce8" prot="private" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void com.valarmorghulis.music.PlaylistMenu.createPlaylist</definition>
+        <argsstring>()</argsstring>
+        <name>createPlaylist</name>
+        <qualifiedname>com.valarmorghulis.music.PlaylistMenu.createPlaylist</qualifiedname>
+        <briefdescription>
+<para>Creates a new playlist by prompting the user for a name and selecting songs. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This method prompts the user to enter a new playlist name and select songs to add to the playlist. It then updates the playlist map and refreshes the JList upon successful creation. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/PlaylistMenu.java" line="133" column="18" bodyfile="music-app/src/main/java/com/valarmorghulis/music/PlaylistMenu.java" bodystart="133" bodyend="182"/>
+      </memberdef>
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_playlist_menu_1a4b2f0ca0581d22e61be7a814aeb52773" prot="private" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void com.valarmorghulis.music.PlaylistMenu.editPlaylist</definition>
+        <argsstring>()</argsstring>
+        <name>editPlaylist</name>
+        <qualifiedname>com.valarmorghulis.music.PlaylistMenu.editPlaylist</qualifiedname>
+        <briefdescription>
+<para>Edits the selected playlist by allowing the user to change its name and modify its songs. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This method allows the user to select a playlist from the JList, rename it, and modify the songs within the playlist. It updates the playlist map and refreshes the JList upon successful editing. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/PlaylistMenu.java" line="188" column="18" bodyfile="music-app/src/main/java/com/valarmorghulis/music/PlaylistMenu.java" bodystart="188" bodyend="256"/>
+      </memberdef>
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_playlist_menu_1a826ff25f39854e5830a4d2c217a33522" prot="private" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void com.valarmorghulis.music.PlaylistMenu.deletePlaylist</definition>
+        <argsstring>()</argsstring>
+        <name>deletePlaylist</name>
+        <qualifiedname>com.valarmorghulis.music.PlaylistMenu.deletePlaylist</qualifiedname>
+        <briefdescription>
+<para>Deletes the selected playlist after user confirmation. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This method allows the user to delete a selected playlist from the JList. It prompts for confirmation before removing the playlist from the <computeroutput><ref refid="classcom_1_1valarmorghulis_1_1music_1_1_playlist_manager" kindref="compound">PlaylistManager</ref></computeroutput> and updating the JList. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/PlaylistMenu.java" line="262" column="18" bodyfile="music-app/src/main/java/com/valarmorghulis/music/PlaylistMenu.java" bodystart="262" bodyend="286"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>Provides a graphical user interface for managing user playlists. </para>
+    </briefdescription>
+    <detaileddescription>
+<para>This class extends <computeroutput><ref refid="" kindref="compound">JFrame</ref></computeroutput> and allows users to create new playlists, edit existing ones, and delete playlists. It utilizes <computeroutput><ref refid="classcom_1_1valarmorghulis_1_1music_1_1_playlist_manager" kindref="compound">PlaylistManager</ref></computeroutput> for handling playlist data and <computeroutput><ref refid="classcom_1_1valarmorghulis_1_1music_1_1_song_manager" kindref="compound">SongManager</ref></computeroutput> for managing songs within playlists. </para>
+    </detaileddescription>
+    <inheritancegraph>
+      <node id="1">
+        <label>com.valarmorghulis.music.PlaylistMenu</label>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>JFrame</label>
+      </node>
+    </inheritancegraph>
+    <collaborationgraph>
+      <node id="1">
+        <label>com.valarmorghulis.music.PlaylistMenu</label>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>JFrame</label>
+      </node>
+    </collaborationgraph>
+    <location file="music-app/src/main/java/com/valarmorghulis/music/PlaylistMenu.java" line="31" column="1" bodyfile="music-app/src/main/java/com/valarmorghulis/music/PlaylistMenu.java" bodystart="31" bodyend="287"/>
+    <listofallmembers>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_playlist_menu_1a51183c60943d159c5c1499c96109fce8" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::PlaylistMenu</scope><name>createPlaylist</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_playlist_menu_1a826ff25f39854e5830a4d2c217a33522" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::PlaylistMenu</scope><name>deletePlaylist</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_playlist_menu_1a4b2f0ca0581d22e61be7a814aeb52773" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::PlaylistMenu</scope><name>editPlaylist</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_playlist_menu_1a5222cf9ee1d8f129e8ee1f70e58015fa" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::PlaylistMenu</scope><name>loadPlaylists</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_playlist_menu_1afc73880fdf510e4ad57aa3f00f38ea3e" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::PlaylistMenu</scope><name>playlistJList</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_playlist_menu_1afdc068a5cc82389fce760927a93686f7" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::PlaylistMenu</scope><name>playlistManager</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_playlist_menu_1ac801bb2c5d9dfd291de51e29bd6a809f" prot="public" virt="non-virtual"><scope>com::valarmorghulis::music::PlaylistMenu</scope><name>PlaylistMenu</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_playlist_menu_1a94446bd6a8c006ee37bdb0b144e1a612" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::PlaylistMenu</scope><name>playlistModel</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_playlist_menu_1a279042b50c218e1cd0cf864ab13d208f" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::PlaylistMenu</scope><name>songManager</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

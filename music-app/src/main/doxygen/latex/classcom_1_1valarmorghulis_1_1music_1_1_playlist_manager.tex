@@ -1,0 +1,210 @@
+\doxysection{com.\+valarmorghulis.\+music.\+Playlist\+Manager Class Reference}
+\hypertarget{classcom_1_1valarmorghulis_1_1music_1_1_playlist_manager}{}\label{classcom_1_1valarmorghulis_1_1music_1_1_playlist_manager}\index{com.valarmorghulis.music.PlaylistManager@{com.valarmorghulis.music.PlaylistManager}}
+
+
+Manages user playlists including addition, removal, updating, and retrieval of playlists.  
+
+
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_playlist_manager_a3059fb15a5af7c2882283355bf8715a8}{Playlist\+Manager}} ()
+\begin{DoxyCompactList}\small\item\em Constructs a \doxylink{classcom_1_1valarmorghulis_1_1music_1_1_playlist_manager}{Playlist\+Manager} and initializes the playlist map by loading existing playlists. \end{DoxyCompactList}\item 
+boolean \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_playlist_manager_a49bbf0b15aaf5dce19ba43b2ef04c9a5}{add\+Playlist}} (String playlist\+Name)
+\begin{DoxyCompactList}\small\item\em Adds a new playlist to the playlist map. \end{DoxyCompactList}\item 
+boolean \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_playlist_manager_abc091efeecc52da1762e8934de21edb5}{remove\+Playlist}} (String playlist\+Name)
+\begin{DoxyCompactList}\small\item\em Removes an existing playlist from the playlist map. \end{DoxyCompactList}\item 
+boolean \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_playlist_manager_a9a508f8f332d7bb9508aa76886baf109}{update\+Playlist}} (String old\+Name, \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_playlist}{Playlist}} updated\+Playlist)
+\begin{DoxyCompactList}\small\item\em Updates an existing playlist with new details. \end{DoxyCompactList}\item 
+Collection$<$ \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_playlist}{Playlist}} $>$ \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_playlist_manager_a3026f2696807588487e055852f001dd0}{get\+All\+Playlists}} ()
+\begin{DoxyCompactList}\small\item\em Retrieves all playlists from the playlist map. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Manages user playlists including addition, removal, updating, and retrieval of playlists. 
+
+This class handles the storage and manipulation of user playlists using a Hash\+Map. It supports operations such as adding a new playlist, removing an existing playlist, updating playlist details, and fetching all playlists from persistent storage. 
+
+Definition at line \mbox{\hyperlink{_playlist_manager_8java_source_l00017}{17}} of file \mbox{\hyperlink{_playlist_manager_8java_source}{Playlist\+Manager.\+java}}.
+
+
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{classcom_1_1valarmorghulis_1_1music_1_1_playlist_manager_a3059fb15a5af7c2882283355bf8715a8}\index{com.valarmorghulis.music.PlaylistManager@{com.valarmorghulis.music.PlaylistManager}!PlaylistManager@{PlaylistManager}}
+\index{PlaylistManager@{PlaylistManager}!com.valarmorghulis.music.PlaylistManager@{com.valarmorghulis.music.PlaylistManager}}
+\doxysubsubsection{\texorpdfstring{PlaylistManager()}{PlaylistManager()}}
+{\footnotesize\ttfamily \label{classcom_1_1valarmorghulis_1_1music_1_1_playlist_manager_a3059fb15a5af7c2882283355bf8715a8} 
+com.\+valarmorghulis.\+music.\+Playlist\+Manager.\+Playlist\+Manager (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Constructs a \doxylink{classcom_1_1valarmorghulis_1_1music_1_1_playlist_manager}{Playlist\+Manager} and initializes the playlist map by loading existing playlists. 
+
+
+
+Definition at line \mbox{\hyperlink{_playlist_manager_8java_source_l00031}{31}} of file \mbox{\hyperlink{_playlist_manager_8java_source}{Playlist\+Manager.\+java}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00031\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00032\ \ \ \ \ \ \ \ \ playlistMap\ =\ loadPlaylists();}
+\DoxyCodeLine{00033\ \ \ \ \ \}}
+
+\end{DoxyCode}
+
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classcom_1_1valarmorghulis_1_1music_1_1_playlist_manager_a49bbf0b15aaf5dce19ba43b2ef04c9a5}\index{com.valarmorghulis.music.PlaylistManager@{com.valarmorghulis.music.PlaylistManager}!addPlaylist@{addPlaylist}}
+\index{addPlaylist@{addPlaylist}!com.valarmorghulis.music.PlaylistManager@{com.valarmorghulis.music.PlaylistManager}}
+\doxysubsubsection{\texorpdfstring{addPlaylist()}{addPlaylist()}}
+{\footnotesize\ttfamily \label{classcom_1_1valarmorghulis_1_1music_1_1_playlist_manager_a49bbf0b15aaf5dce19ba43b2ef04c9a5} 
+boolean com.\+valarmorghulis.\+music.\+Playlist\+Manager.\+add\+Playlist (\begin{DoxyParamCaption}\item[{String}]{playlist\+Name}{}\end{DoxyParamCaption})}
+
+
+
+Adds a new playlist to the playlist map. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em playlist\+Name} & The name of the playlist to be added. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+{\ttfamily true} if the playlist was added successfully; {\ttfamily false} otherwise. 
+\end{DoxyReturn}
+
+
+Definition at line \mbox{\hyperlink{_playlist_manager_8java_source_l00064}{64}} of file \mbox{\hyperlink{_playlist_manager_8java_source}{Playlist\+Manager.\+java}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00064\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00065\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (playlistName\ ==\ \textcolor{keyword}{null}\ ||\ playlistName.trim().isEmpty()\ ||\ playlistMap.containsKey(playlistName.trim().toLowerCase()))\ \{}
+\DoxyCodeLine{00066\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \textcolor{keyword}{false};}
+\DoxyCodeLine{00067\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00068\ \ \ \ \ \ \ \ \ Playlist\ newPlaylist\ =\ \textcolor{keyword}{new}\ Playlist(playlistName.trim());}
+\DoxyCodeLine{00069\ \ \ \ \ \ \ \ \ playlistMap.put(newPlaylist.getName().toLowerCase(),\ newPlaylist);}
+\DoxyCodeLine{00070\ \ \ \ \ \ \ \ \ savePlaylists();}
+\DoxyCodeLine{00071\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \textcolor{keyword}{true};}
+\DoxyCodeLine{00072\ \ \ \ \ \}}
+
+\end{DoxyCode}
+
+
+References \mbox{\hyperlink{_playlist_8java_source_l00042}{com.\+valarmorghulis.\+music.\+Playlist.\+get\+Name()}}.
+
+\Hypertarget{classcom_1_1valarmorghulis_1_1music_1_1_playlist_manager_a3026f2696807588487e055852f001dd0}\index{com.valarmorghulis.music.PlaylistManager@{com.valarmorghulis.music.PlaylistManager}!getAllPlaylists@{getAllPlaylists}}
+\index{getAllPlaylists@{getAllPlaylists}!com.valarmorghulis.music.PlaylistManager@{com.valarmorghulis.music.PlaylistManager}}
+\doxysubsubsection{\texorpdfstring{getAllPlaylists()}{getAllPlaylists()}}
+{\footnotesize\ttfamily \label{classcom_1_1valarmorghulis_1_1music_1_1_playlist_manager_a3026f2696807588487e055852f001dd0} 
+Collection$<$ \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_playlist}{Playlist}} $>$ com.\+valarmorghulis.\+music.\+Playlist\+Manager.\+get\+All\+Playlists (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Retrieves all playlists from the playlist map. 
+
+\begin{DoxyReturn}{Returns}
+A {\ttfamily Collection} of {\ttfamily \doxylink{classcom_1_1valarmorghulis_1_1music_1_1_playlist}{Playlist}} objects representing all playlists. 
+\end{DoxyReturn}
+
+
+Definition at line \mbox{\hyperlink{_playlist_manager_8java_source_l00119}{119}} of file \mbox{\hyperlink{_playlist_manager_8java_source}{Playlist\+Manager.\+java}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00119\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00120\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ playlistMap.values();}
+\DoxyCodeLine{00121\ \ \ \ \ \}}
+
+\end{DoxyCode}
+\Hypertarget{classcom_1_1valarmorghulis_1_1music_1_1_playlist_manager_abc091efeecc52da1762e8934de21edb5}\index{com.valarmorghulis.music.PlaylistManager@{com.valarmorghulis.music.PlaylistManager}!removePlaylist@{removePlaylist}}
+\index{removePlaylist@{removePlaylist}!com.valarmorghulis.music.PlaylistManager@{com.valarmorghulis.music.PlaylistManager}}
+\doxysubsubsection{\texorpdfstring{removePlaylist()}{removePlaylist()}}
+{\footnotesize\ttfamily \label{classcom_1_1valarmorghulis_1_1music_1_1_playlist_manager_abc091efeecc52da1762e8934de21edb5} 
+boolean com.\+valarmorghulis.\+music.\+Playlist\+Manager.\+remove\+Playlist (\begin{DoxyParamCaption}\item[{String}]{playlist\+Name}{}\end{DoxyParamCaption})}
+
+
+
+Removes an existing playlist from the playlist map. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em playlist\+Name} & The name of the playlist to be removed. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+{\ttfamily true} if the playlist was removed successfully; {\ttfamily false} otherwise. 
+\end{DoxyReturn}
+
+
+Definition at line \mbox{\hyperlink{_playlist_manager_8java_source_l00079}{79}} of file \mbox{\hyperlink{_playlist_manager_8java_source}{Playlist\+Manager.\+java}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00079\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00080\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (playlistMap.containsKey(playlistName.trim().toLowerCase()))\ \{}
+\DoxyCodeLine{00081\ \ \ \ \ \ \ \ \ \ \ \ \ playlistMap.remove(playlistName.trim().toLowerCase());}
+\DoxyCodeLine{00082\ \ \ \ \ \ \ \ \ \ \ \ \ savePlaylists();}
+\DoxyCodeLine{00083\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \textcolor{keyword}{true};}
+\DoxyCodeLine{00084\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00085\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \textcolor{keyword}{false};}
+\DoxyCodeLine{00086\ \ \ \ \ \}}
+
+\end{DoxyCode}
+\Hypertarget{classcom_1_1valarmorghulis_1_1music_1_1_playlist_manager_a9a508f8f332d7bb9508aa76886baf109}\index{com.valarmorghulis.music.PlaylistManager@{com.valarmorghulis.music.PlaylistManager}!updatePlaylist@{updatePlaylist}}
+\index{updatePlaylist@{updatePlaylist}!com.valarmorghulis.music.PlaylistManager@{com.valarmorghulis.music.PlaylistManager}}
+\doxysubsubsection{\texorpdfstring{updatePlaylist()}{updatePlaylist()}}
+{\footnotesize\ttfamily \label{classcom_1_1valarmorghulis_1_1music_1_1_playlist_manager_a9a508f8f332d7bb9508aa76886baf109} 
+boolean com.\+valarmorghulis.\+music.\+Playlist\+Manager.\+update\+Playlist (\begin{DoxyParamCaption}\item[{String}]{old\+Name}{, }\item[{\mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_playlist}{Playlist}}}]{updated\+Playlist}{}\end{DoxyParamCaption})}
+
+
+
+Updates an existing playlist with new details. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em old\+Name} & The current name of the playlist to be updated. \\
+\hline
+{\em updated\+Playlist} & The {\ttfamily \doxylink{classcom_1_1valarmorghulis_1_1music_1_1_playlist}{Playlist}} object containing updated playlist information. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+{\ttfamily true} if the playlist was updated successfully; {\ttfamily false} otherwise. 
+\end{DoxyReturn}
+
+
+Definition at line \mbox{\hyperlink{_playlist_manager_8java_source_l00094}{94}} of file \mbox{\hyperlink{_playlist_manager_8java_source}{Playlist\+Manager.\+java}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00094\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00095\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (oldName\ ==\ \textcolor{keyword}{null}\ ||\ updatedPlaylist\ ==\ \textcolor{keyword}{null})\ \{}
+\DoxyCodeLine{00096\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \textcolor{keyword}{false};}
+\DoxyCodeLine{00097\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00098\ \ \ \ \ \ \ \ \ String\ oldKey\ =\ oldName.trim().toLowerCase();}
+\DoxyCodeLine{00099\ \ \ \ \ \ \ \ \ String\ newKey\ =\ updatedPlaylist.getName().trim().toLowerCase();}
+\DoxyCodeLine{00100\ }
+\DoxyCodeLine{00101\ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ Eğer\ yeni\ isim\ farklıysa\ ve\ yeni\ isim\ zaten\ varsa}}
+\DoxyCodeLine{00102\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (!oldKey.equals(newKey)\ \&\&\ playlistMap.containsKey(newKey))\ \{}
+\DoxyCodeLine{00103\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \textcolor{keyword}{false};}
+\DoxyCodeLine{00104\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00105\ }
+\DoxyCodeLine{00106\ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ Eski\ playlist'i\ kaldır}}
+\DoxyCodeLine{00107\ \ \ \ \ \ \ \ \ playlistMap.remove(oldKey);}
+\DoxyCodeLine{00108\ }
+\DoxyCodeLine{00109\ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ Yeni\ playlist'i\ ekle}}
+\DoxyCodeLine{00110\ \ \ \ \ \ \ \ \ playlistMap.put(newKey,\ updatedPlaylist);}
+\DoxyCodeLine{00111\ \ \ \ \ \ \ \ \ savePlaylists();}
+\DoxyCodeLine{00112\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \textcolor{keyword}{true};}
+\DoxyCodeLine{00113\ \ \ \ \ \}}
+
+\end{DoxyCode}
+
+
+References \mbox{\hyperlink{_playlist_8java_source_l00042}{com.\+valarmorghulis.\+music.\+Playlist.\+get\+Name()}}.
+
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+music-\/app/src/main/java/com/valarmorghulis/music/\mbox{\hyperlink{_playlist_manager_8java}{Playlist\+Manager.\+java}}\end{DoxyCompactItemize}

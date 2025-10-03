@@ -1,0 +1,206 @@
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"><html xmlns="http://www.w3.org/1999/xhtml" lang="en"><head><meta http-equiv="Content-Type" content="text/html;charset=UTF-8"/><link rel="stylesheet" href="../jacoco-resources/report.css" type="text/css"/><link rel="shortcut icon" href="../jacoco-resources/report.gif" type="image/gif"/><title>SongManager.java</title><link rel="stylesheet" href="../jacoco-resources/prettify.css" type="text/css"/><script type="text/javascript" src="../jacoco-resources/prettify.js"></script></head><body onload="window['PR_TAB_WIDTH']=4;prettyPrint()"><div class="breadcrumb" id="breadcrumb"><span class="info"><a href="../jacoco-sessions.html" class="el_session">Sessions</a></span><a href="../index.html" class="el_report">music-app</a> &gt; <a href="index.source.html" class="el_package">com.valarmorghulis.music</a> &gt; <span class="el_source">SongManager.java</span></div><h1>SongManager.java</h1><pre class="source lang-java linenums">/**
+ * @file SongManager.java
+ * @brief This file contains the SongManager class responsible for managing songs within the application.
+ * @details The SongManager class provides functionalities to add, remove, update, and play songs. It handles the persistence of song data by serializing and deserializing data to and from a binary file. Additionally, it incorporates compression and decompression of song names using the {@link CompressionManager} and implements the KMP algorithm for efficient search operations.
+ */
+package com.valarmorghulis.music;
+
+import java.io.*;
+import java.util.Collection;
+
+public class SongManager {
+    /**
+     * @brief The file path where song information is stored.
+     */
+    private static final String SONG_FILE = &quot;Songs.bin&quot;;
+    
+    /**
+     * @brief HashTable to store songs with song name as the key.
+     */
+    private HashTable&lt;String, Song&gt; songTable;
+    
+    /**
+     * @brief The size of the hash table used for storing songs.
+     */
+<span class="fc" id="L25">    private int tableSize = 100; // Hash tablosu boyutu</span>
+    
+    /**
+     * @brief Instance of {@link CompressionManager} to handle text compression and decompression.
+     */
+    private CompressionManager compressionManager;
+
+    /**
+     * @brief Constructs the SongManager and initializes the song table by loading existing songs.
+     */
+<span class="fc" id="L35">    public SongManager() {</span>
+<span class="fc" id="L36">        compressionManager = new CompressionManager();</span>
+<span class="fc" id="L37">        songTable = loadSongs();</span>
+<span class="fc" id="L38">    }</span>
+
+    /**
+     * @brief Loads songs from the persistent storage into the hash table.
+     * @return A {@link HashTable} containing all loaded songs.
+     */
+    @SuppressWarnings(&quot;unchecked&quot;)
+    private HashTable&lt;String, Song&gt; loadSongs() {
+<span class="fc" id="L46">        HashTable&lt;String, Song&gt; table = new HashTable&lt;&gt;(tableSize);</span>
+<span class="nc" id="L47">        try (ObjectInputStream ois = new ObjectInputStream(new FileInputStream(SONG_FILE))) {</span>
+<span class="nc" id="L48">            Object obj = ois.readObject();</span>
+            // Java 16 Type Pattern yerine klasik instanceof kullanımı:
+<span class="nc bnc" id="L50" title="All 2 branches missed.">            if (obj instanceof HashTable&lt;?, ?&gt;) {</span>
+<span class="nc" id="L51">                table = (HashTable&lt;String, Song&gt;) obj;</span>
+            }
+<span class="fc" id="L53">        } catch (FileNotFoundException e) {</span>
+            // Dosya yoksa, boş bir tablo oluştur
+<span class="fc" id="L55">            table = new HashTable&lt;&gt;(tableSize);</span>
+<span class="nc" id="L56">        } catch (IOException | ClassNotFoundException e) {</span>
+<span class="nc" id="L57">            e.printStackTrace();</span>
+<span class="nc" id="L58">            table = new HashTable&lt;&gt;(tableSize);</span>
+<span class="pc" id="L59">        }</span>
+<span class="fc" id="L60">        return table;</span>
+    }
+
+    /**
+     * @brief Saves the current state of songs to the persistent storage.
+     */
+    private void saveSongs() {
+<span class="fc" id="L67">        try (ObjectOutputStream oos = new ObjectOutputStream(new FileOutputStream(SONG_FILE))) {</span>
+<span class="fc" id="L68">            oos.writeObject(songTable);</span>
+<span class="nc" id="L69">        } catch (IOException e) {</span>
+<span class="nc" id="L70">            e.printStackTrace();</span>
+<span class="fc" id="L71">        }</span>
+<span class="fc" id="L72">    }</span>
+
+    /**
+     * @brief Adds a new song to the song table.
+     * @param song The {@link Song} object to be added.
+     * @return {@code true} if the song was added successfully; {@code false} if the song already exists.
+     */
+    public boolean addSong(Song song) {
+<span class="fc bfc" id="L80" title="All 2 branches covered.">        if (songTable.get(song.getSongName().toLowerCase()) != null) {</span>
+<span class="fc" id="L81">            return false; // Şarkı zaten var</span>
+        }
+<span class="fc" id="L83">        songTable.put(song.getSongName().toLowerCase(), song);</span>
+<span class="fc" id="L84">        saveSongs();</span>
+<span class="fc" id="L85">        return true;</span>
+    }
+
+    /**
+     * @brief Removes an existing song from the song table.
+     * @param songName The name of the song to be removed.
+     * @return {@code true} if the song was removed successfully; {@code false} otherwise.
+     */
+    public boolean removeSong(String songName) {
+<span class="fc bfc" id="L94" title="All 2 branches covered.">        if (songTable.remove(songName.toLowerCase())) {</span>
+<span class="fc" id="L95">            saveSongs();</span>
+<span class="fc" id="L96">            return true;</span>
+        }
+<span class="fc" id="L98">        return false;</span>
+    }
+
+    /**
+     * @brief Updates the details of an existing song.
+     * @param oldSongName The current name of the song to be updated.
+     * @param updatedSong The {@link Song} object containing updated information.
+     * @return {@code true} if the song was updated successfully; {@code false} if a song with the new name already exists.
+     */
+    public boolean updateSong(String oldSongName, Song updatedSong) {
+<span class="pc bpc" id="L108" title="1 of 4 branches missed.">        if (!oldSongName.equalsIgnoreCase(updatedSong.getSongName()) &amp;&amp; songTable.get(updatedSong.getSongName().toLowerCase()) != null) {</span>
+<span class="fc" id="L109">            return false; // Yeni isimde bir şarkı zaten var</span>
+        }
+<span class="fc" id="L111">        songTable.remove(oldSongName.toLowerCase());</span>
+<span class="fc" id="L112">        songTable.put(updatedSong.getSongName().toLowerCase(), updatedSong);</span>
+<span class="fc" id="L113">        saveSongs();</span>
+<span class="fc" id="L114">        return true;</span>
+    }
+
+    /**
+     * @brief Plays the specified song by incrementing its play count.
+     * @param songName The name of the song to be played.
+     * @return {@code true} if the song exists and was played successfully; {@code false} otherwise.
+     */
+    public boolean playSong(String songName) {
+<span class="fc" id="L123">        Song song = songTable.get(songName.toLowerCase());</span>
+<span class="fc bfc" id="L124" title="All 2 branches covered.">        if (song != null) {</span>
+<span class="fc" id="L125">            song.incrementPlayCount();</span>
+<span class="fc" id="L126">            saveSongs();</span>
+<span class="fc" id="L127">            return true;</span>
+        }
+<span class="fc" id="L129">        return false;</span>
+    }
+
+    /**
+     * @brief Retrieves all songs from the song table.
+     * @return A {@link Collection} of {@link Song} objects representing all songs.
+     */
+    public Collection&lt;Song&gt; getAllSongs() {
+<span class="fc" id="L137">        return songTable.values();</span>
+    }
+
+    /**
+     * @brief Compresses the song name using Huffman coding.
+     * @param songName The name of the song to be compressed.
+     * @return A byte array representing the compressed song name.
+     * @throws IOException If an I/O error occurs during compression.
+     */
+    public byte[] compressSongName(String songName) throws IOException {
+<span class="fc" id="L147">        return compressionManager.compressText(songName);</span>
+    }
+
+    /**
+     * @brief Decompresses the song name using Huffman coding.
+     * @param compressedData The byte array representing the compressed song name.
+     * @return The decompressed song name as a {@link String}.
+     * @throws IOException If an I/O error occurs during decompression.
+     */
+    public String decompressSongName(byte[] compressedData) throws IOException {
+<span class="fc" id="L157">        return compressionManager.decompressText(compressedData);</span>
+    }
+
+    /**
+     * @brief Saves songs with compressed song names to the persistent storage.
+     * @details This method compresses the song names using {@link CompressionManager#compressText(String)} and saves the compressed data to the song file.
+     */
+    public void saveCompressedSongs() {
+<span class="fc" id="L165">        try (ObjectOutputStream oos = new ObjectOutputStream(new FileOutputStream(SONG_FILE))) {</span>
+            // Şarkı isimlerini sıkıştır
+<span class="fc" id="L167">            HashTable&lt;String, byte[]&gt; compressedTable = new HashTable&lt;&gt;(tableSize);</span>
+<span class="fc bfc" id="L168" title="All 2 branches covered.">            for (Song song : songTable.values()) {</span>
+<span class="fc" id="L169">                byte[] compressedName = compressionManager.compressText(song.getSongName());</span>
+<span class="fc" id="L170">                compressedTable.put(song.getSongName().toLowerCase(), compressedName);</span>
+<span class="fc" id="L171">            }</span>
+<span class="fc" id="L172">            oos.writeObject(compressedTable);</span>
+<span class="nc" id="L173">        } catch (IOException e) {</span>
+<span class="nc" id="L174">            e.printStackTrace();</span>
+<span class="fc" id="L175">        }</span>
+<span class="fc" id="L176">    }</span>
+
+    /**
+     * @brief Loads songs with decompressed song names from the persistent storage.
+     * @details This method reads compressed song names from the song file, decompresses them using {@link CompressionManager#decompressText(byte[])}, and updates the song table accordingly.
+     */
+    public void loadCompressedSongs() {
+<span class="fc" id="L183">        try (ObjectInputStream ois = new ObjectInputStream(new FileInputStream(SONG_FILE))) {</span>
+<span class="fc" id="L184">            Object obj = ois.readObject();</span>
+            // Java 16 'Type Pattern' yerine klasik instanceof kullanımı
+<span class="pc bpc" id="L186" title="1 of 2 branches missed.">            if (obj instanceof HashTable&lt;?, ?&gt;) {</span>
+<span class="fc" id="L187">                HashTable&lt;String, byte[]&gt; compressedTable = (HashTable&lt;String, byte[]&gt;) obj;</span>
+<span class="fc bfc" id="L188" title="All 2 branches covered.">                for (String key : compressedTable.keys()) {</span>
+<span class="fc" id="L189">                    byte[] compressedName = compressedTable.get(key);</span>
+<span class="fc" id="L190">                    String decompressedName = compressionManager.decompressText(compressedName);</span>
+<span class="fc" id="L191">                    Song song = songTable.get(key);</span>
+<span class="pc bpc" id="L192" title="1 of 2 branches missed.">                    if (song != null) {</span>
+<span class="fc" id="L193">                        song.setSongName(decompressedName);</span>
+                    }
+<span class="fc" id="L195">                }</span>
+            }
+<span class="nc" id="L197">        } catch (FileNotFoundException e) {</span>
+            // Dosya yoksa, boş bir tablo oluştur
+<span class="nc" id="L199">            songTable = new HashTable&lt;&gt;(tableSize);</span>
+<span class="nc" id="L200">        } catch (IOException | ClassNotFoundException e) {</span>
+<span class="nc" id="L201">            e.printStackTrace();</span>
+<span class="nc" id="L202">            songTable = new HashTable&lt;&gt;(tableSize);</span>
+<span class="pc" id="L203">        }</span>
+<span class="fc" id="L204">    }</span>
+}
+</pre><div class="footer"><span class="right">Created with <a href="http://www.jacoco.org/jacoco">JaCoCo</a> 0.8.7.202105040129</span></div></body></html>

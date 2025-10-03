@@ -1,0 +1,277 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.12.0" xml:lang="en-US">
+  <compounddef id="classcom_1_1valarmorghulis_1_1music_1_1_song_manager_g_u_i" kind="class" language="Java" prot="package">
+    <compoundname>com::valarmorghulis::music::SongManagerGUI</compoundname>
+    <basecompoundref prot="public" virt="non-virtual">JFrame</basecompoundref>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="classcom_1_1valarmorghulis_1_1music_1_1_song_manager_g_u_i_1ab8eda05d1c627a9ab3567652ea7bae2f" prot="private" static="no" mutable="no">
+        <type><ref refid="classcom_1_1valarmorghulis_1_1music_1_1_song_manager" kindref="compound">SongManager</ref></type>
+        <definition>SongManager com.valarmorghulis.music.SongManagerGUI.songManager</definition>
+        <argsstring></argsstring>
+        <name>songManager</name>
+        <qualifiedname>com.valarmorghulis.music.SongManagerGUI.songManager</qualifiedname>
+        <briefdescription>
+<para>Instance of <computeroutput><ref refid="classcom_1_1valarmorghulis_1_1music_1_1_song_manager" kindref="compound">SongManager</ref></computeroutput> to handle song-related operations. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/SongManagerGUI.java" line="26" column="25" bodyfile="music-app/src/main/java/com/valarmorghulis/music/SongManagerGUI.java" bodystart="26" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classcom_1_1valarmorghulis_1_1music_1_1_song_manager_g_u_i_1a408f716de73760f6a70a1863bab5ea00" prot="private" static="no" mutable="no">
+        <type><ref refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager" kindref="compound">ArtistManager</ref></type>
+        <definition>ArtistManager com.valarmorghulis.music.SongManagerGUI.artistManager</definition>
+        <argsstring></argsstring>
+        <name>artistManager</name>
+        <qualifiedname>com.valarmorghulis.music.SongManagerGUI.artistManager</qualifiedname>
+        <briefdescription>
+<para>Instance of <computeroutput><ref refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager" kindref="compound">ArtistManager</ref></computeroutput> to handle artist-related operations. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/SongManagerGUI.java" line="31" column="27" bodyfile="music-app/src/main/java/com/valarmorghulis/music/SongManagerGUI.java" bodystart="31" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classcom_1_1valarmorghulis_1_1music_1_1_song_manager_g_u_i_1a3eea23fbf5fa5b7c026127c7ad772ed3" prot="private" static="no" mutable="no">
+        <type><ref refid="classcom_1_1valarmorghulis_1_1music_1_1_genre_manager" kindref="compound">GenreManager</ref></type>
+        <definition>GenreManager com.valarmorghulis.music.SongManagerGUI.genreManager</definition>
+        <argsstring></argsstring>
+        <name>genreManager</name>
+        <qualifiedname>com.valarmorghulis.music.SongManagerGUI.genreManager</qualifiedname>
+        <briefdescription>
+<para>Instance of <computeroutput><ref refid="classcom_1_1valarmorghulis_1_1music_1_1_genre_manager" kindref="compound">GenreManager</ref></computeroutput> to handle genre-related operations. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/SongManagerGUI.java" line="36" column="26" bodyfile="music-app/src/main/java/com/valarmorghulis/music/SongManagerGUI.java" bodystart="36" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classcom_1_1valarmorghulis_1_1music_1_1_song_manager_g_u_i_1acb8574d5b7200d8577979f4683a12eb7" prot="private" static="no" mutable="no">
+        <type>JList&lt; <ref refid="classcom_1_1valarmorghulis_1_1music_1_1_song" kindref="compound">Song</ref> &gt;</type>
+        <definition>JList&lt;Song&gt; com.valarmorghulis.music.SongManagerGUI.songJList</definition>
+        <argsstring></argsstring>
+        <name>songJList</name>
+        <qualifiedname>com.valarmorghulis.music.SongManagerGUI.songJList</qualifiedname>
+        <briefdescription>
+<para>JList component to display the list of songs. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/SongManagerGUI.java" line="41" column="19" bodyfile="music-app/src/main/java/com/valarmorghulis/music/SongManagerGUI.java" bodystart="41" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classcom_1_1valarmorghulis_1_1music_1_1_song_manager_g_u_i_1a3e2e459af904465c679494852d68b2b4" prot="private" static="no" mutable="no">
+        <type>DefaultListModel&lt; <ref refid="classcom_1_1valarmorghulis_1_1music_1_1_song" kindref="compound">Song</ref> &gt;</type>
+        <definition>DefaultListModel&lt;Song&gt; com.valarmorghulis.music.SongManagerGUI.listModel</definition>
+        <argsstring></argsstring>
+        <name>listModel</name>
+        <qualifiedname>com.valarmorghulis.music.SongManagerGUI.listModel</qualifiedname>
+        <briefdescription>
+<para>Model for the JList to manage song data. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/SongManagerGUI.java" line="46" column="30" bodyfile="music-app/src/main/java/com/valarmorghulis/music/SongManagerGUI.java" bodystart="46" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_song_manager_g_u_i_1a43df14f3acad6b825d164e5b5c41fe27" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>com.valarmorghulis.music.SongManagerGUI.SongManagerGUI</definition>
+        <argsstring>(SongManager songManager, ArtistManager artistManager, GenreManager genreManager)</argsstring>
+        <name>SongManagerGUI</name>
+        <qualifiedname>com.valarmorghulis.music.SongManagerGUI.SongManagerGUI</qualifiedname>
+        <param>
+          <type><ref refid="classcom_1_1valarmorghulis_1_1music_1_1_song_manager" kindref="compound">SongManager</ref></type>
+          <declname>songManager</declname>
+        </param>
+        <param>
+          <type><ref refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager" kindref="compound">ArtistManager</ref></type>
+          <declname>artistManager</declname>
+        </param>
+        <param>
+          <type><ref refid="classcom_1_1valarmorghulis_1_1music_1_1_genre_manager" kindref="compound">GenreManager</ref></type>
+          <declname>genreManager</declname>
+        </param>
+        <briefdescription>
+<para>Constructs the SongManagerGUI with the specified <ref refid="classcom_1_1valarmorghulis_1_1music_1_1_song_manager" kindref="compound">SongManager</ref>, <ref refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager" kindref="compound">ArtistManager</ref>, and <ref refid="classcom_1_1valarmorghulis_1_1music_1_1_genre_manager" kindref="compound">GenreManager</ref>. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>songManager</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The <computeroutput><ref refid="classcom_1_1valarmorghulis_1_1music_1_1_song_manager" kindref="compound">SongManager</ref></computeroutput> instance to manage songs. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>artistManager</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The <computeroutput><ref refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager" kindref="compound">ArtistManager</ref></computeroutput> instance to manage artists. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>genreManager</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The <computeroutput><ref refid="classcom_1_1valarmorghulis_1_1music_1_1_genre_manager" kindref="compound">GenreManager</ref></computeroutput> instance to manage genres. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/SongManagerGUI.java" line="54" column="12" bodyfile="music-app/src/main/java/com/valarmorghulis/music/SongManagerGUI.java" bodystart="54" bodyend="140"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-func">
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_song_manager_g_u_i_1aa564544ed5c6f5f1324e0b7dc29a9b70" prot="private" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void com.valarmorghulis.music.SongManagerGUI.loadSongs</definition>
+        <argsstring>()</argsstring>
+        <name>loadSongs</name>
+        <qualifiedname>com.valarmorghulis.music.SongManagerGUI.loadSongs</qualifiedname>
+        <briefdescription>
+<para>Loads all songs from the <computeroutput><ref refid="classcom_1_1valarmorghulis_1_1music_1_1_song_manager" kindref="compound">SongManager</ref></computeroutput> and populates the JList. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/SongManagerGUI.java" line="145" column="18" bodyfile="music-app/src/main/java/com/valarmorghulis/music/SongManagerGUI.java" bodystart="145" bodyend="151"/>
+      </memberdef>
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_song_manager_g_u_i_1a280744a5992b765b222631e46a2f5580" prot="private" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void com.valarmorghulis.music.SongManagerGUI.addSong</definition>
+        <argsstring>()</argsstring>
+        <name>addSong</name>
+        <qualifiedname>com.valarmorghulis.music.SongManagerGUI.addSong</qualifiedname>
+        <briefdescription>
+<para>Adds a new song by prompting the user for song details. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This method retrieves available artists and genres from <computeroutput><ref refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager" kindref="compound">ArtistManager</ref></computeroutput> and <computeroutput><ref refid="classcom_1_1valarmorghulis_1_1music_1_1_genre_manager" kindref="compound">GenreManager</ref></computeroutput>. It prompts the user to enter the song name and select an artist and genre. Upon successful addition, the song list is updated. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/SongManagerGUI.java" line="157" column="18" bodyfile="music-app/src/main/java/com/valarmorghulis/music/SongManagerGUI.java" bodystart="157" bodyend="205"/>
+      </memberdef>
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_song_manager_g_u_i_1a502f6a47961491b5d37509c3ce71eff8" prot="private" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void com.valarmorghulis.music.SongManagerGUI.editSong</definition>
+        <argsstring>()</argsstring>
+        <name>editSong</name>
+        <qualifiedname>com.valarmorghulis.music.SongManagerGUI.editSong</qualifiedname>
+        <briefdescription>
+<para>Edits the selected song by allowing the user to modify its details. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This method retrieves the selected song from the JList and prompts the user to edit the song name, artist, and genre. It ensures that all fields are filled and updates the song in the <computeroutput><ref refid="classcom_1_1valarmorghulis_1_1music_1_1_song_manager" kindref="compound">SongManager</ref></computeroutput>. Upon successful update, the song list is refreshed. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/SongManagerGUI.java" line="211" column="18" bodyfile="music-app/src/main/java/com/valarmorghulis/music/SongManagerGUI.java" bodystart="211" bodyend="258"/>
+      </memberdef>
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_song_manager_g_u_i_1a649f78e50cd4c62ec5c06d1294e9c967" prot="private" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void com.valarmorghulis.music.SongManagerGUI.deleteSong</definition>
+        <argsstring>()</argsstring>
+        <name>deleteSong</name>
+        <qualifiedname>com.valarmorghulis.music.SongManagerGUI.deleteSong</qualifiedname>
+        <briefdescription>
+<para>Deletes the selected song after user confirmation. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This method retrieves the selected song from the JList and prompts the user for confirmation before deleting it using <computeroutput><ref refid="classcom_1_1valarmorghulis_1_1music_1_1_song_manager_1a62c4c0882e0e9bb3a77f124b9d6b423f" kindref="member">SongManager#removeSong(String)</ref></computeroutput>. Upon successful deletion, the song list is updated. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/SongManagerGUI.java" line="264" column="18" bodyfile="music-app/src/main/java/com/valarmorghulis/music/SongManagerGUI.java" bodystart="264" bodyend="280"/>
+      </memberdef>
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_song_manager_g_u_i_1a1dec88f4528bf7d43414fba16ca3b78e" prot="private" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void com.valarmorghulis.music.SongManagerGUI.compressSongName</definition>
+        <argsstring>()</argsstring>
+        <name>compressSongName</name>
+        <qualifiedname>com.valarmorghulis.music.SongManagerGUI.compressSongName</qualifiedname>
+        <briefdescription>
+<para>Compresses the name of the selected song. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This method retrieves the selected song from the JList and compresses its name using <computeroutput><ref refid="classcom_1_1valarmorghulis_1_1music_1_1_song_manager_1a24a4c17f6fe1728dae8876ecc5b0caf3" kindref="member">SongManager#compressSongName(String)</ref></computeroutput>. It displays the size of the compressed data upon successful compression. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/SongManagerGUI.java" line="286" column="18" bodyfile="music-app/src/main/java/com/valarmorghulis/music/SongManagerGUI.java" bodystart="286" bodyend="300"/>
+      </memberdef>
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_song_manager_g_u_i_1aa416920aea0a7fe2b7b3f9ca126931dc" prot="private" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void com.valarmorghulis.music.SongManagerGUI.decompressSongName</definition>
+        <argsstring>()</argsstring>
+        <name>decompressSongName</name>
+        <qualifiedname>com.valarmorghulis.music.SongManagerGUI.decompressSongName</qualifiedname>
+        <briefdescription>
+<para>Decompresses the name of the selected song. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This method retrieves the selected song from the JList, compresses its name, and then decompresses it using <computeroutput><ref refid="classcom_1_1valarmorghulis_1_1music_1_1_song_manager_1ab51695c402186333e0dcca1aad38a86a" kindref="member">SongManager#decompressSongName(byte[])</ref></computeroutput>. It displays the decompressed song name to the user. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/SongManagerGUI.java" line="306" column="18" bodyfile="music-app/src/main/java/com/valarmorghulis/music/SongManagerGUI.java" bodystart="306" bodyend="321"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>Provides a graphical user interface for managing songs. </para>
+    </briefdescription>
+    <detaileddescription>
+<para>This class extends <computeroutput><ref refid="" kindref="compound">JFrame</ref></computeroutput> and allows users to add new songs, edit existing ones, delete songs, compress song names, decompress song names, and refresh the song list. It utilizes <computeroutput><ref refid="classcom_1_1valarmorghulis_1_1music_1_1_song_manager" kindref="compound">SongManager</ref></computeroutput> to handle song data and interacts with <computeroutput><ref refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager" kindref="compound">ArtistManager</ref></computeroutput> and <computeroutput><ref refid="classcom_1_1valarmorghulis_1_1music_1_1_genre_manager" kindref="compound">GenreManager</ref></computeroutput> to manage related artist and genre information. </para>
+    </detaileddescription>
+    <inheritancegraph>
+      <node id="1">
+        <label>com.valarmorghulis.music.SongManagerGUI</label>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>JFrame</label>
+      </node>
+    </inheritancegraph>
+    <collaborationgraph>
+      <node id="1">
+        <label>com.valarmorghulis.music.SongManagerGUI</label>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>JFrame</label>
+      </node>
+    </collaborationgraph>
+    <location file="music-app/src/main/java/com/valarmorghulis/music/SongManagerGUI.java" line="22" column="1" bodyfile="music-app/src/main/java/com/valarmorghulis/music/SongManagerGUI.java" bodystart="22" bodyend="322"/>
+    <listofallmembers>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_song_manager_g_u_i_1a280744a5992b765b222631e46a2f5580" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::SongManagerGUI</scope><name>addSong</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_song_manager_g_u_i_1a408f716de73760f6a70a1863bab5ea00" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::SongManagerGUI</scope><name>artistManager</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_song_manager_g_u_i_1a1dec88f4528bf7d43414fba16ca3b78e" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::SongManagerGUI</scope><name>compressSongName</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_song_manager_g_u_i_1aa416920aea0a7fe2b7b3f9ca126931dc" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::SongManagerGUI</scope><name>decompressSongName</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_song_manager_g_u_i_1a649f78e50cd4c62ec5c06d1294e9c967" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::SongManagerGUI</scope><name>deleteSong</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_song_manager_g_u_i_1a502f6a47961491b5d37509c3ce71eff8" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::SongManagerGUI</scope><name>editSong</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_song_manager_g_u_i_1a3eea23fbf5fa5b7c026127c7ad772ed3" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::SongManagerGUI</scope><name>genreManager</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_song_manager_g_u_i_1a3e2e459af904465c679494852d68b2b4" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::SongManagerGUI</scope><name>listModel</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_song_manager_g_u_i_1aa564544ed5c6f5f1324e0b7dc29a9b70" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::SongManagerGUI</scope><name>loadSongs</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_song_manager_g_u_i_1acb8574d5b7200d8577979f4683a12eb7" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::SongManagerGUI</scope><name>songJList</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_song_manager_g_u_i_1ab8eda05d1c627a9ab3567652ea7bae2f" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::SongManagerGUI</scope><name>songManager</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_song_manager_g_u_i_1a43df14f3acad6b825d164e5b5c41fe27" prot="public" virt="non-virtual"><scope>com::valarmorghulis::music::SongManagerGUI</scope><name>SongManagerGUI</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

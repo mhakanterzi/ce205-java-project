@@ -1,0 +1,275 @@
+\doxysection{Song\+Manager\+GUI.\+java}
+\hypertarget{_song_manager_g_u_i_8java_source}{}\label{_song_manager_g_u_i_8java_source}\index{music-\/app/src/main/java/com/valarmorghulis/music/SongManagerGUI.java@{music-\/app/src/main/java/com/valarmorghulis/music/SongManagerGUI.java}}
+\mbox{\hyperlink{_song_manager_g_u_i_8java}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00001}00001\ }
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00006}00006\ \textcolor{keyword}{package\ }com.valarmorghulis.music;}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00007}00007\ }
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00008}00008\ \textcolor{keyword}{import}\ java.awt.BorderLayout;}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00009}00009\ \textcolor{keyword}{import}\ java.awt.GridLayout;}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00010}00010\ \textcolor{keyword}{import}\ java.io.IOException;}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00011}00011\ \textcolor{keyword}{import}\ java.util.Collection;}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00012}00012\ }
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00013}00013\ \textcolor{keyword}{import}\ javax.swing.*;}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00014}00014\ \textcolor{keyword}{import}\ java.awt.Color;}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00015}00015\ \textcolor{keyword}{import}\ java.awt.Font;}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00016}00016\ }
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00022}00022\ \textcolor{keyword}{class\ }SongManagerGUI\ \textcolor{keyword}{extends}\ JFrame\ \{}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00026}00026\ \ \ \ \ \textcolor{keyword}{private}\ SongManager\ songManager;}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00027}00027\ \ \ \ \ }
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00031}00031\ \ \ \ \ \textcolor{keyword}{private}\ ArtistManager\ artistManager;}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00032}00032\ \ \ \ \ }
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00036}00036\ \ \ \ \ \textcolor{keyword}{private}\ GenreManager\ genreManager;}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00037}00037\ }
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00041}00041\ \ \ \ \ \textcolor{keyword}{private}\ JList<Song>\ songJList;}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00042}00042\ \ \ \ \ }
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00046}00046\ \ \ \ \ \textcolor{keyword}{private}\ DefaultListModel<Song>\ listModel;}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00047}00047\ }
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00054}00054\ \ \ \ \ \textcolor{keyword}{public}\ SongManagerGUI(SongManager\ songManager,\ ArtistManager\ artistManager,\ GenreManager\ genreManager)\ \{}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00055}00055\ \ \ \ \ \ \ \ \ getContentPane().setBackground(\textcolor{keyword}{new}\ Color(216,\ 191,\ 216));}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00056}00056\ \ \ \ \ \ \ \ \ this.songManager\ =\ songManager;}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00057}00057\ \ \ \ \ \ \ \ \ this.artistManager\ =\ artistManager;}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00058}00058\ \ \ \ \ \ \ \ \ this.genreManager\ =\ genreManager;}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00059}00059\ }
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00060}00060\ \ \ \ \ \ \ \ \ setTitle(\textcolor{stringliteral}{"{}Manage\ Songs"{}});}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00061}00061\ \ \ \ \ \ \ \ \ setSize(698,\ 491);}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00062}00062\ \ \ \ \ \ \ \ \ setDefaultCloseOperation(JFrame.DISPOSE\_ON\_CLOSE);}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00063}00063\ }
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00064}00064\ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ Liste\ Modeli\ ve\ JList}}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00065}00065\ \ \ \ \ \ \ \ \ listModel\ =\ \textcolor{keyword}{new}\ DefaultListModel<>();}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00066}00066\ \ \ \ \ \ \ \ \ songJList\ =\ \textcolor{keyword}{new}\ JList<>(listModel);}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00067}00067\ \ \ \ \ \ \ \ \ songJList.setForeground(Color.WHITE);}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00068}00068\ \ \ \ \ \ \ \ \ songJList.setBackground(Color.BLACK);}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00069}00069\ \ \ \ \ \ \ \ \ songJList.setSelectionMode(ListSelectionModel.SINGLE\_SELECTION);}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00070}00070\ \ \ \ \ \ \ \ \ loadSongs();}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00071}00071\ \ \ \ \ \ \ \ \ getContentPane().setLayout(\textcolor{keyword}{null});}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00072}00072\ }
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00073}00073\ \ \ \ \ \ \ \ \ JScrollPane\ scrollPane\ =\ \textcolor{keyword}{new}\ JScrollPane(songJList);}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00074}00074\ \ \ \ \ \ \ \ \ scrollPane.setBounds(10,\ 11,\ 184,\ 430);}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00075}00075\ \ \ \ \ \ \ \ \ getContentPane().add(scrollPane);}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00076}00076\ }
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00077}00077\ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ Sağ\ panel:\ Şarkı\ işlemleri}}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00078}00078\ \ \ \ \ \ \ \ \ JPanel\ buttonPanel\ =\ \textcolor{keyword}{new}\ JPanel();}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00079}00079\ \ \ \ \ \ \ \ \ buttonPanel.setBackground(Color.BLACK);}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00080}00080\ \ \ \ \ \ \ \ \ buttonPanel.setBounds(204,\ 0,\ 580,\ 452);}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00081}00081\ }
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00082}00082\ \ \ \ \ \ \ \ \ JButton\ addButton\ =\ \textcolor{keyword}{new}\ JButton(\textcolor{stringliteral}{"{}Add\ Song"{}});}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00083}00083\ \ \ \ \ \ \ \ \ addButton.setFont(\textcolor{keyword}{new}\ Font(\textcolor{stringliteral}{"{}Bookman\ Old\ Style"{}},\ Font.BOLD,\ 14));}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00084}00084\ \ \ \ \ \ \ \ \ addButton.setBorderPainted(\textcolor{keyword}{false});}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00085}00085\ \ \ \ \ \ \ \ \ addButton.setBackground(\textcolor{keyword}{new}\ Color(216,\ 191,\ 216));}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00086}00086\ \ \ \ \ \ \ \ \ addButton.setBounds(10,\ 300,\ 109,\ 64);}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00087}00087\ \ \ \ \ \ \ \ \ addButton.addActionListener(e\ -\/>\ addSong());}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00088}00088\ }
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00089}00089\ \ \ \ \ \ \ \ \ JButton\ editButton\ =\ \textcolor{keyword}{new}\ JButton(\textcolor{stringliteral}{"{}Edit\ Song"{}});}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00090}00090\ \ \ \ \ \ \ \ \ editButton.setFont(\textcolor{keyword}{new}\ Font(\textcolor{stringliteral}{"{}Bookman\ Old\ Style"{}},\ Font.BOLD,\ 14));}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00091}00091\ \ \ \ \ \ \ \ \ editButton.setBorderPainted(\textcolor{keyword}{false});}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00092}00092\ \ \ \ \ \ \ \ \ editButton.setBackground(\textcolor{keyword}{new}\ Color(216,\ 191,\ 216));}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00093}00093\ \ \ \ \ \ \ \ \ editButton.setBounds(10,\ 377,\ 109,\ 64);}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00094}00094\ \ \ \ \ \ \ \ \ editButton.addActionListener(e\ -\/>\ editSong());}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00095}00095\ }
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00096}00096\ \ \ \ \ \ \ \ \ JButton\ deleteButton\ =\ \textcolor{keyword}{new}\ JButton(\textcolor{stringliteral}{"{}Delete\ Song"{}});}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00097}00097\ \ \ \ \ \ \ \ \ deleteButton.setFont(\textcolor{keyword}{new}\ Font(\textcolor{stringliteral}{"{}Bookman\ Old\ Style"{}},\ Font.BOLD,\ 14));}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00098}00098\ \ \ \ \ \ \ \ \ deleteButton.setBorderPainted(\textcolor{keyword}{false});}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00099}00099\ \ \ \ \ \ \ \ \ deleteButton.setBackground(\textcolor{keyword}{new}\ Color(216,\ 191,\ 216));}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00100}00100\ \ \ \ \ \ \ \ \ deleteButton.setBounds(129,\ 300,\ 128,\ 64);}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00101}00101\ \ \ \ \ \ \ \ \ deleteButton.addActionListener(e\ -\/>\ deleteSong());}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00102}00102\ }
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00103}00103\ \ \ \ \ \ \ \ \ JButton\ compressButton\ =\ \textcolor{keyword}{new}\ JButton(\textcolor{stringliteral}{"{}Compress\ Song\ Name"{}});}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00104}00104\ \ \ \ \ \ \ \ \ compressButton.setFont(\textcolor{keyword}{new}\ Font(\textcolor{stringliteral}{"{}Bookman\ Old\ Style"{}},\ Font.BOLD,\ 14));}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00105}00105\ \ \ \ \ \ \ \ \ compressButton.setBorderPainted(\textcolor{keyword}{false});}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00106}00106\ \ \ \ \ \ \ \ \ compressButton.setBackground(\textcolor{keyword}{new}\ Color(216,\ 191,\ 216));}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00107}00107\ \ \ \ \ \ \ \ \ compressButton.setBounds(267,\ 300,\ 201,\ 64);}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00108}00108\ \ \ \ \ \ \ \ \ compressButton.addActionListener(e\ -\/>\ compressSongName());}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00109}00109\ }
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00110}00110\ \ \ \ \ \ \ \ \ JButton\ decompressButton\ =\ \textcolor{keyword}{new}\ JButton(\textcolor{stringliteral}{"{}Decompress\ Song\ Name"{}});}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00111}00111\ \ \ \ \ \ \ \ \ decompressButton.setFont(\textcolor{keyword}{new}\ Font(\textcolor{stringliteral}{"{}Bookman\ Old\ Style"{}},\ Font.BOLD,\ 14));}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00112}00112\ \ \ \ \ \ \ \ \ decompressButton.setBorderPainted(\textcolor{keyword}{false});}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00113}00113\ \ \ \ \ \ \ \ \ decompressButton.setBackground(\textcolor{keyword}{new}\ Color(216,\ 191,\ 216));}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00114}00114\ \ \ \ \ \ \ \ \ decompressButton.setBounds(267,\ 377,\ 201,\ 64);}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00115}00115\ \ \ \ \ \ \ \ \ decompressButton.addActionListener(e\ -\/>\ decompressSongName());}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00116}00116\ }
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00117}00117\ \ \ \ \ \ \ \ \ JButton\ refreshButton\ =\ \textcolor{keyword}{new}\ JButton(\textcolor{stringliteral}{"{}Refresh\ List"{}});}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00118}00118\ \ \ \ \ \ \ \ \ refreshButton.setFont(\textcolor{keyword}{new}\ Font(\textcolor{stringliteral}{"{}Bookman\ Old\ Style"{}},\ Font.BOLD,\ 14));}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00119}00119\ \ \ \ \ \ \ \ \ refreshButton.setBorderPainted(\textcolor{keyword}{false});}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00120}00120\ \ \ \ \ \ \ \ \ refreshButton.setBackground(\textcolor{keyword}{new}\ Color(216,\ 191,\ 216));}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00121}00121\ \ \ \ \ \ \ \ \ refreshButton.setBounds(129,\ 377,\ 128,\ 64);}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00122}00122\ \ \ \ \ \ \ \ \ refreshButton.addActionListener(e\ -\/>\ loadSongs());}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00123}00123\ \ \ \ \ \ \ \ \ buttonPanel.setLayout(\textcolor{keyword}{null});}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00124}00124\ }
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00125}00125\ \ \ \ \ \ \ \ \ buttonPanel.add(addButton);}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00126}00126\ \ \ \ \ \ \ \ \ buttonPanel.add(editButton);}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00127}00127\ \ \ \ \ \ \ \ \ buttonPanel.add(deleteButton);}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00128}00128\ \ \ \ \ \ \ \ \ buttonPanel.add(compressButton);}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00129}00129\ \ \ \ \ \ \ \ \ buttonPanel.add(decompressButton);}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00130}00130\ \ \ \ \ \ \ \ \ buttonPanel.add(refreshButton);}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00131}00131\ }
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00132}00132\ \ \ \ \ \ \ \ \ getContentPane().add(buttonPanel);}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00133}00133\ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00134}00134\ \ \ \ \ \ \ \ \ JLabel\ lblNewLabel\ =\ \textcolor{keyword}{new}\ JLabel();}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00135}00135\ \ \ \ \ \ \ \ \ lblNewLabel.setIcon(\textcolor{keyword}{new}\ ImageIcon(getClass().getResource(\textcolor{stringliteral}{"{}/assets/songs.png"{}})));}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00136}00136\ \ \ \ \ \ \ \ \ lblNewLabel.setBounds(36,\ 0,\ 520,\ 300);}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00137}00137\ \ \ \ \ \ \ \ \ buttonPanel.add(lblNewLabel);}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00138}00138\ }
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00139}00139\ \ \ \ \ \ \ \ \ setVisible(\textcolor{keyword}{true});}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00140}00140\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00141}00141\ }
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00145}00145\ \ \ \ \ \textcolor{keyword}{private}\ \textcolor{keywordtype}{void}\ loadSongs()\ \{}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00146}00146\ \ \ \ \ \ \ \ \ Collection<Song>\ songs\ =\ songManager.getAllSongs();}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00147}00147\ \ \ \ \ \ \ \ \ listModel.clear();}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00148}00148\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{for}\ (Song\ song\ :\ songs)\ \{}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00149}00149\ \ \ \ \ \ \ \ \ \ \ \ \ listModel.addElement(song);}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00150}00150\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00151}00151\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00152}00152\ }
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00157}00157\ \ \ \ \ \textcolor{keyword}{private}\ \textcolor{keywordtype}{void}\ addSong()\ \{}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00158}00158\ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ Sanatçı\ ve\ Tür\ Listelerini\ Al}}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00159}00159\ \ \ \ \ \ \ \ \ Collection<Artist>\ artists\ =\ artistManager.getAllArtists();}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00160}00160\ \ \ \ \ \ \ \ \ Collection<Genre>\ genres\ =\ genreManager.getAllGenres();}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00161}00161\ }
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00162}00162\ \ \ \ \ \ \ \ \ String[]\ artistArray\ =\ artists.stream().map(\mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_artist_aa482d33795c4a0794ac7b16a40ae97c0}{Artist::getArtistName}}).toArray(String[]::new);}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00163}00163\ \ \ \ \ \ \ \ \ String[]\ genreArray\ =\ genres.stream().map(Genre::getGenreName).toArray(String[]::new);}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00164}00164\ }
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00165}00165\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (artistArray.length\ ==\ 0)\ \{}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00166}00166\ \ \ \ \ \ \ \ \ \ \ \ \ JOptionPane.showMessageDialog(\textcolor{keyword}{this},\ \textcolor{stringliteral}{"{}No\ artists\ available.\ Please\ add\ artists\ first."{}});}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00167}00167\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return};}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00168}00168\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00169}00169\ }
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00170}00170\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (genreArray.length\ ==\ 0)\ \{}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00171}00171\ \ \ \ \ \ \ \ \ \ \ \ \ JOptionPane.showMessageDialog(\textcolor{keyword}{this},\ \textcolor{stringliteral}{"{}No\ genres\ available.\ Please\ add\ genres\ first."{}});}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00172}00172\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return};}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00173}00173\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00174}00174\ }
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00175}00175\ \ \ \ \ \ \ \ \ JComboBox<String>\ artistCombo\ =\ \textcolor{keyword}{new}\ JComboBox<>(artistArray);}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00176}00176\ \ \ \ \ \ \ \ \ JComboBox<String>\ genreCombo\ =\ \textcolor{keyword}{new}\ JComboBox<>(genreArray);}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00177}00177\ }
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00178}00178\ \ \ \ \ \ \ \ \ JTextField\ nameField\ =\ \textcolor{keyword}{new}\ JTextField();}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00179}00179\ }
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00180}00180\ \ \ \ \ \ \ \ \ Object[]\ message\ =\ \{}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00181}00181\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{stringliteral}{"{}Song\ Name:"{}},\ nameField,}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00182}00182\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{stringliteral}{"{}Select\ Artist:"{}},\ artistCombo,}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00183}00183\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{stringliteral}{"{}Select\ Genre:"{}},\ genreCombo}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00184}00184\ \ \ \ \ \ \ \ \ \};}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00185}00185\ }
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00186}00186\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ option\ =\ JOptionPane.showConfirmDialog(\textcolor{keyword}{this},\ message,\ \textcolor{stringliteral}{"{}Add\ New\ Song"{}},\ JOptionPane.OK\_CANCEL\_OPTION);}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00187}00187\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (option\ ==\ JOptionPane.OK\_OPTION)\ \{}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00188}00188\ \ \ \ \ \ \ \ \ \ \ \ \ String\ name\ =\ nameField.getText().trim();}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00189}00189\ \ \ \ \ \ \ \ \ \ \ \ \ String\ artist\ =\ (String)\ artistCombo.getSelectedItem();}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00190}00190\ \ \ \ \ \ \ \ \ \ \ \ \ String\ genre\ =\ (String)\ genreCombo.getSelectedItem();}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00191}00191\ }
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00192}00192\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (name.isEmpty()\ ||\ artist\ ==\ \textcolor{keyword}{null}\ ||\ genre\ ==\ \textcolor{keyword}{null})\ \{}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00193}00193\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ JOptionPane.showMessageDialog(\textcolor{keyword}{this},\ \textcolor{stringliteral}{"{}All\ fields\ must\ be\ filled."{}});}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00194}00194\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return};}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00195}00195\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00196}00196\ }
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00197}00197\ \ \ \ \ \ \ \ \ \ \ \ \ Song\ newSong\ =\ \textcolor{keyword}{new}\ Song(name,\ artist,\ genre);}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00198}00198\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (songManager.addSong(newSong))\ \{}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00199}00199\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ listModel.addElement(newSong);}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00200}00200\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ JOptionPane.showMessageDialog(\textcolor{keyword}{this},\ \textcolor{stringliteral}{"{}Song\ added\ successfully."{}});}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00201}00201\ \ \ \ \ \ \ \ \ \ \ \ \ \}\ \textcolor{keywordflow}{else}\ \{}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00202}00202\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ JOptionPane.showMessageDialog(\textcolor{keyword}{this},\ \textcolor{stringliteral}{"{}Song\ already\ exists."{}});}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00203}00203\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00204}00204\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00205}00205\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00206}00206\ }
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00211}00211\ \ \ \ \ \textcolor{keyword}{private}\ \textcolor{keywordtype}{void}\ editSong()\ \{}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00212}00212\ \ \ \ \ \ \ \ \ Song\ selectedSong\ =\ songJList.getSelectedValue();}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00213}00213\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (selectedSong\ ==\ \textcolor{keyword}{null})\ \{}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00214}00214\ \ \ \ \ \ \ \ \ \ \ \ \ JOptionPane.showMessageDialog(\textcolor{keyword}{this},\ \textcolor{stringliteral}{"{}Please\ select\ a\ song\ to\ edit."{}});}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00215}00215\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return};}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00216}00216\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00217}00217\ }
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00218}00218\ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ Sanatçı\ ve\ Tür\ Listelerini\ Al}}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00219}00219\ \ \ \ \ \ \ \ \ Collection<Artist>\ artists\ =\ artistManager.getAllArtists();}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00220}00220\ \ \ \ \ \ \ \ \ Collection<Genre>\ genres\ =\ genreManager.getAllGenres();}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00221}00221\ }
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00222}00222\ \ \ \ \ \ \ \ \ String[]\ artistArray\ =\ artists.stream().map(\mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_artist_aa482d33795c4a0794ac7b16a40ae97c0}{Artist::getArtistName}}).toArray(String[]::new);}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00223}00223\ \ \ \ \ \ \ \ \ String[]\ genreArray\ =\ genres.stream().map(Genre::getGenreName).toArray(String[]::new);}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00224}00224\ }
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00225}00225\ \ \ \ \ \ \ \ \ JComboBox<String>\ artistCombo\ =\ \textcolor{keyword}{new}\ JComboBox<>(artistArray);}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00226}00226\ \ \ \ \ \ \ \ \ artistCombo.setSelectedItem(selectedSong.getArtistName());}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00227}00227\ }
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00228}00228\ \ \ \ \ \ \ \ \ JComboBox<String>\ genreCombo\ =\ \textcolor{keyword}{new}\ JComboBox<>(genreArray);}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00229}00229\ \ \ \ \ \ \ \ \ genreCombo.setSelectedItem(selectedSong.getGenreName());}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00230}00230\ }
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00231}00231\ \ \ \ \ \ \ \ \ JTextField\ nameField\ =\ \textcolor{keyword}{new}\ JTextField(selectedSong.getSongName());}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00232}00232\ }
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00233}00233\ \ \ \ \ \ \ \ \ Object[]\ message\ =\ \{}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00234}00234\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{stringliteral}{"{}Song\ Name:"{}},\ nameField,}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00235}00235\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{stringliteral}{"{}Select\ Artist:"{}},\ artistCombo,}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00236}00236\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{stringliteral}{"{}Select\ Genre:"{}},\ genreCombo}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00237}00237\ \ \ \ \ \ \ \ \ \};}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00238}00238\ }
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00239}00239\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ option\ =\ JOptionPane.showConfirmDialog(\textcolor{keyword}{this},\ message,\ \textcolor{stringliteral}{"{}Edit\ Song"{}},\ JOptionPane.OK\_CANCEL\_OPTION);}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00240}00240\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (option\ ==\ JOptionPane.OK\_OPTION)\ \{}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00241}00241\ \ \ \ \ \ \ \ \ \ \ \ \ String\ newName\ =\ nameField.getText().trim();}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00242}00242\ \ \ \ \ \ \ \ \ \ \ \ \ String\ newArtist\ =\ (String)\ artistCombo.getSelectedItem();}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00243}00243\ \ \ \ \ \ \ \ \ \ \ \ \ String\ newGenre\ =\ (String)\ genreCombo.getSelectedItem();}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00244}00244\ }
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00245}00245\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (newName.isEmpty()\ ||\ newArtist\ ==\ \textcolor{keyword}{null}\ ||\ newGenre\ ==\ \textcolor{keyword}{null})\ \{}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00246}00246\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ JOptionPane.showMessageDialog(\textcolor{keyword}{this},\ \textcolor{stringliteral}{"{}All\ fields\ must\ be\ filled."{}});}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00247}00247\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return};}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00248}00248\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00249}00249\ }
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00250}00250\ \ \ \ \ \ \ \ \ \ \ \ \ Song\ updatedSong\ =\ \textcolor{keyword}{new}\ Song(newName,\ newArtist,\ newGenre);}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00251}00251\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (songManager.updateSong(selectedSong.getSongName(),\ updatedSong))\ \{}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00252}00252\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ listModel.setElementAt(updatedSong,\ songJList.getSelectedIndex());}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00253}00253\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ JOptionPane.showMessageDialog(\textcolor{keyword}{this},\ \textcolor{stringliteral}{"{}Song\ updated\ successfully."{}});}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00254}00254\ \ \ \ \ \ \ \ \ \ \ \ \ \}\ \textcolor{keywordflow}{else}\ \{}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00255}00255\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ JOptionPane.showMessageDialog(\textcolor{keyword}{this},\ \textcolor{stringliteral}{"{}Failed\ to\ update\ song.\ A\ song\ with\ the\ new\ name\ might\ already\ exist."{}});}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00256}00256\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00257}00257\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00258}00258\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00259}00259\ }
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00264}00264\ \ \ \ \ \textcolor{keyword}{private}\ \textcolor{keywordtype}{void}\ deleteSong()\ \{}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00265}00265\ \ \ \ \ \ \ \ \ Song\ selectedSong\ =\ songJList.getSelectedValue();}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00266}00266\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (selectedSong\ ==\ \textcolor{keyword}{null})\ \{}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00267}00267\ \ \ \ \ \ \ \ \ \ \ \ \ JOptionPane.showMessageDialog(\textcolor{keyword}{this},\ \textcolor{stringliteral}{"{}Please\ select\ a\ song\ to\ delete."{}});}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00268}00268\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return};}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00269}00269\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00270}00270\ }
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00271}00271\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ confirmation\ =\ JOptionPane.showConfirmDialog(\textcolor{keyword}{this},\ \textcolor{stringliteral}{"{}Are\ you\ sure\ you\ want\ to\ delete\ the\ song:\ "{}}\ +\ selectedSong.getSongName()\ +\ \textcolor{stringliteral}{"{}?"{}},\ \textcolor{stringliteral}{"{}Confirm\ Delete"{}},\ JOptionPane.YES\_NO\_OPTION);}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00272}00272\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (confirmation\ ==\ JOptionPane.YES\_OPTION)\ \{}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00273}00273\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (songManager.removeSong(selectedSong.getSongName()))\ \{}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00274}00274\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ listModel.removeElement(selectedSong);}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00275}00275\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ JOptionPane.showMessageDialog(\textcolor{keyword}{this},\ \textcolor{stringliteral}{"{}Song\ deleted\ successfully."{}});}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00276}00276\ \ \ \ \ \ \ \ \ \ \ \ \ \}\ \textcolor{keywordflow}{else}\ \{}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00277}00277\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ JOptionPane.showMessageDialog(\textcolor{keyword}{this},\ \textcolor{stringliteral}{"{}Failed\ to\ delete\ song."{}});}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00278}00278\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00279}00279\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00280}00280\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00281}00281\ }
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00286}00286\ \ \ \ \ \textcolor{keyword}{private}\ \textcolor{keywordtype}{void}\ compressSongName()\ \{}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00287}00287\ \ \ \ \ \ \ \ \ Song\ selectedSong\ =\ songJList.getSelectedValue();}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00288}00288\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (selectedSong\ ==\ \textcolor{keyword}{null})\ \{}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00289}00289\ \ \ \ \ \ \ \ \ \ \ \ \ JOptionPane.showMessageDialog(\textcolor{keyword}{this},\ \textcolor{stringliteral}{"{}Please\ select\ a\ song\ to\ compress\ its\ name."{}});}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00290}00290\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return};}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00291}00291\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00292}00292\ }
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00293}00293\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{try}\ \{}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00294}00294\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{byte}[]\ compressedData\ =\ songManager.compressSongName(selectedSong.getSongName());}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00295}00295\ \ \ \ \ \ \ \ \ \ \ \ \ JOptionPane.showMessageDialog(\textcolor{keyword}{this},\ \textcolor{stringliteral}{"{}Song\ name\ compressed\ successfully.\(\backslash\)nCompressed\ Data\ Size:\ "{}}\ +\ compressedData.length\ +\ \textcolor{stringliteral}{"{}\ bytes."{}});}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00296}00296\ \ \ \ \ \ \ \ \ \}\ \textcolor{keywordflow}{catch}\ (IOException\ e)\ \{}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00297}00297\ \ \ \ \ \ \ \ \ \ \ \ \ JOptionPane.showMessageDialog(\textcolor{keyword}{this},\ \textcolor{stringliteral}{"{}Failed\ to\ compress\ song\ name."{}});}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00298}00298\ \ \ \ \ \ \ \ \ \ \ \ \ e.printStackTrace();}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00299}00299\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00300}00300\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00301}00301\ }
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00306}00306\ \ \ \ \ \textcolor{keyword}{private}\ \textcolor{keywordtype}{void}\ decompressSongName()\ \{}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00307}00307\ \ \ \ \ \ \ \ \ Song\ selectedSong\ =\ songJList.getSelectedValue();}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00308}00308\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (selectedSong\ ==\ \textcolor{keyword}{null})\ \{}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00309}00309\ \ \ \ \ \ \ \ \ \ \ \ \ JOptionPane.showMessageDialog(\textcolor{keyword}{this},\ \textcolor{stringliteral}{"{}Please\ select\ a\ song\ to\ decompress\ its\ name."{}});}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00310}00310\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return};}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00311}00311\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00312}00312\ }
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00313}00313\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{try}\ \{}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00314}00314\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{byte}[]\ compressedData\ =\ songManager.compressSongName(selectedSong.getSongName());}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00315}00315\ \ \ \ \ \ \ \ \ \ \ \ \ String\ decompressedName\ =\ songManager.decompressSongName(compressedData);}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00316}00316\ \ \ \ \ \ \ \ \ \ \ \ \ JOptionPane.showMessageDialog(\textcolor{keyword}{this},\ \textcolor{stringliteral}{"{}Decompressed\ Song\ Name:\ "{}}\ +\ decompressedName);}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00317}00317\ \ \ \ \ \ \ \ \ \}\ \textcolor{keywordflow}{catch}\ (IOException\ e)\ \{}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00318}00318\ \ \ \ \ \ \ \ \ \ \ \ \ JOptionPane.showMessageDialog(\textcolor{keyword}{this},\ \textcolor{stringliteral}{"{}Failed\ to\ decompress\ song\ name."{}});}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00319}00319\ \ \ \ \ \ \ \ \ \ \ \ \ e.printStackTrace();}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00320}00320\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00321}00321\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_song_manager_g_u_i_8java_source_l00322}00322\ \}}
+
+\end{DoxyCode}

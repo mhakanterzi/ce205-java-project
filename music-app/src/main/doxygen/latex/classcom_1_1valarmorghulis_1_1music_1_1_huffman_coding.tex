@@ -1,0 +1,177 @@
+\doxysection{com.\+valarmorghulis.\+music.\+Huffman\+Coding Class Reference}
+\hypertarget{classcom_1_1valarmorghulis_1_1music_1_1_huffman_coding}{}\label{classcom_1_1valarmorghulis_1_1music_1_1_huffman_coding}\index{com.valarmorghulis.music.HuffmanCoding@{com.valarmorghulis.music.HuffmanCoding}}
+
+
+Implements Huffman coding for data compression and decompression.  
+
+
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+byte\mbox{[}$\,$\mbox{]} \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_huffman_coding_a5d2d41c80876b24bbd62ec109f5a4800}{compress}} (String data)  throws IOException 
+\begin{DoxyCompactList}\small\item\em Compresses the given string into a byte array using Huffman coding. \end{DoxyCompactList}\item 
+String \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_huffman_coding_a5aa82e3ce2ad7a955a40e983a0d6e6c1}{decompress}} (byte\mbox{[}$\,$\mbox{]} compressed\+Data)  throws IOException 
+\begin{DoxyCompactList}\small\item\em Decompresses the given byte array back into a string using Huffman coding. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Implements Huffman coding for data compression and decompression. 
+
+This class provides methods to compress and decompress data using the Huffman coding algorithm. It builds a Huffman tree based on character frequencies and generates Huffman codes for efficient encoding. 
+
+Definition at line \mbox{\hyperlink{_huffman_coding_8java_source_l00013}{13}} of file \mbox{\hyperlink{_huffman_coding_8java_source}{Huffman\+Coding.\+java}}.
+
+
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classcom_1_1valarmorghulis_1_1music_1_1_huffman_coding_a5d2d41c80876b24bbd62ec109f5a4800}\index{com.valarmorghulis.music.HuffmanCoding@{com.valarmorghulis.music.HuffmanCoding}!compress@{compress}}
+\index{compress@{compress}!com.valarmorghulis.music.HuffmanCoding@{com.valarmorghulis.music.HuffmanCoding}}
+\doxysubsubsection{\texorpdfstring{compress()}{compress()}}
+{\footnotesize\ttfamily \label{classcom_1_1valarmorghulis_1_1music_1_1_huffman_coding_a5d2d41c80876b24bbd62ec109f5a4800} 
+byte\mbox{[}$\,$\mbox{]} com.\+valarmorghulis.\+music.\+Huffman\+Coding.\+compress (\begin{DoxyParamCaption}\item[{String}]{data}{}\end{DoxyParamCaption}) throws IOException}
+
+
+
+Compresses the given string into a byte array using Huffman coding. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em data} & The string to compress. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+The compressed data as a byte array. 
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em IOException} & If an I/O error occurs. \\
+\hline
+\end{DoxyExceptions}
+
+
+Definition at line \mbox{\hyperlink{_huffman_coding_8java_source_l00095}{95}} of file \mbox{\hyperlink{_huffman_coding_8java_source}{Huffman\+Coding.\+java}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00095\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00096\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (data\ ==\ \textcolor{keyword}{null}\ ||\ data.isEmpty())\ \{}
+\DoxyCodeLine{00097\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \textcolor{keyword}{new}\ \textcolor{keywordtype}{byte}[0];}
+\DoxyCodeLine{00098\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00099\ }
+\DoxyCodeLine{00100\ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ 1.\ Build\ frequency\ map}}
+\DoxyCodeLine{00101\ \ \ \ \ \ \ \ \ Map<Character,\ Integer>\ freqMap\ =\ buildFrequencyMap(data);}
+\DoxyCodeLine{00102\ }
+\DoxyCodeLine{00103\ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ 2.\ Build\ Huffman\ tree}}
+\DoxyCodeLine{00104\ \ \ \ \ \ \ \ \ buildHuffmanTree(freqMap);}
+\DoxyCodeLine{00105\ }
+\DoxyCodeLine{00106\ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ 3.\ Generate\ Huffman\ codes}}
+\DoxyCodeLine{00107\ \ \ \ \ \ \ \ \ buildHuffmanCodes();}
+\DoxyCodeLine{00108\ }
+\DoxyCodeLine{00109\ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ 4.\ Encode\ the\ data}}
+\DoxyCodeLine{00110\ \ \ \ \ \ \ \ \ StringBuilder\ encodedData\ =\ \textcolor{keyword}{new}\ StringBuilder();}
+\DoxyCodeLine{00111\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{for}\ (\textcolor{keywordtype}{char}\ ch\ :\ data.toCharArray())\ \{}
+\DoxyCodeLine{00112\ \ \ \ \ \ \ \ \ \ \ \ \ encodedData.append(huffmanCodes.get(ch));}
+\DoxyCodeLine{00113\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00114\ }
+\DoxyCodeLine{00115\ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ 5.\ Write\ compressed\ data}}
+\DoxyCodeLine{00116\ \ \ \ \ \ \ \ \ ByteArrayOutputStream\ baos\ =\ \textcolor{keyword}{new}\ ByteArrayOutputStream();}
+\DoxyCodeLine{00117\ \ \ \ \ \ \ \ \ DataOutputStream\ dos\ =\ \textcolor{keyword}{new}\ DataOutputStream(baos);}
+\DoxyCodeLine{00118\ }
+\DoxyCodeLine{00119\ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ Write\ frequency\ map}}
+\DoxyCodeLine{00120\ \ \ \ \ \ \ \ \ dos.writeInt(freqMap.size());}
+\DoxyCodeLine{00121\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{for}\ (Map.Entry<Character,\ Integer>\ entry\ :\ freqMap.entrySet())\ \{}
+\DoxyCodeLine{00122\ \ \ \ \ \ \ \ \ \ \ \ \ dos.writeChar(entry.getKey());}
+\DoxyCodeLine{00123\ \ \ \ \ \ \ \ \ \ \ \ \ dos.writeInt(entry.getValue());}
+\DoxyCodeLine{00124\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00125\ }
+\DoxyCodeLine{00126\ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ Write\ the\ length\ of\ encoded\ data}}
+\DoxyCodeLine{00127\ \ \ \ \ \ \ \ \ dos.writeInt(encodedData.length());}
+\DoxyCodeLine{00128\ }
+\DoxyCodeLine{00129\ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ Write\ encoded\ data\ as\ bytes}}
+\DoxyCodeLine{00130\ \ \ \ \ \ \ \ \ writeBitStringAsBytes(encodedData.toString(),\ dos);}
+\DoxyCodeLine{00131\ }
+\DoxyCodeLine{00132\ \ \ \ \ \ \ \ \ dos.flush();}
+\DoxyCodeLine{00133\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ baos.toByteArray();}
+\DoxyCodeLine{00134\ \ \ \ \ \}}
+
+\end{DoxyCode}
+\Hypertarget{classcom_1_1valarmorghulis_1_1music_1_1_huffman_coding_a5aa82e3ce2ad7a955a40e983a0d6e6c1}\index{com.valarmorghulis.music.HuffmanCoding@{com.valarmorghulis.music.HuffmanCoding}!decompress@{decompress}}
+\index{decompress@{decompress}!com.valarmorghulis.music.HuffmanCoding@{com.valarmorghulis.music.HuffmanCoding}}
+\doxysubsubsection{\texorpdfstring{decompress()}{decompress()}}
+{\footnotesize\ttfamily \label{classcom_1_1valarmorghulis_1_1music_1_1_huffman_coding_a5aa82e3ce2ad7a955a40e983a0d6e6c1} 
+String com.\+valarmorghulis.\+music.\+Huffman\+Coding.\+decompress (\begin{DoxyParamCaption}\item[{byte\mbox{[}$\,$\mbox{]}}]{compressed\+Data}{}\end{DoxyParamCaption}) throws IOException}
+
+
+
+Decompresses the given byte array back into a string using Huffman coding. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em compressed\+Data} & The compressed data as a byte array. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+The decompressed string. 
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em IOException} & If an I/O error occurs. \\
+\hline
+\end{DoxyExceptions}
+
+
+Definition at line \mbox{\hyperlink{_huffman_coding_8java_source_l00142}{142}} of file \mbox{\hyperlink{_huffman_coding_8java_source}{Huffman\+Coding.\+java}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00142\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00143\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (compressedData\ ==\ \textcolor{keyword}{null}\ ||\ compressedData.length\ ==\ 0)\ \{}
+\DoxyCodeLine{00144\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \textcolor{stringliteral}{"{}"{}};}
+\DoxyCodeLine{00145\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00146\ }
+\DoxyCodeLine{00147\ \ \ \ \ \ \ \ \ ByteArrayInputStream\ bais\ =\ \textcolor{keyword}{new}\ ByteArrayInputStream(compressedData);}
+\DoxyCodeLine{00148\ \ \ \ \ \ \ \ \ DataInputStream\ dis\ =\ \textcolor{keyword}{new}\ DataInputStream(bais);}
+\DoxyCodeLine{00149\ }
+\DoxyCodeLine{00150\ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ Read\ frequency\ map}}
+\DoxyCodeLine{00151\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ distinctCharCount\ =\ dis.readInt();}
+\DoxyCodeLine{00152\ \ \ \ \ \ \ \ \ Map<Character,\ Integer>\ freqMap\ =\ \textcolor{keyword}{new}\ HashMap<>();}
+\DoxyCodeLine{00153\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{for}\ (\textcolor{keywordtype}{int}\ i\ =\ 0;\ i\ <\ distinctCharCount;\ i++)\ \{}
+\DoxyCodeLine{00154\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{char}\ c\ =\ dis.readChar();}
+\DoxyCodeLine{00155\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ freq\ =\ dis.readInt();}
+\DoxyCodeLine{00156\ \ \ \ \ \ \ \ \ \ \ \ \ freqMap.put(c,\ freq);}
+\DoxyCodeLine{00157\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00158\ }
+\DoxyCodeLine{00159\ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ Rebuild\ Huffman\ tree\ and\ codes}}
+\DoxyCodeLine{00160\ \ \ \ \ \ \ \ \ buildHuffmanTree(freqMap);}
+\DoxyCodeLine{00161\ \ \ \ \ \ \ \ \ buildHuffmanCodes();}
+\DoxyCodeLine{00162\ }
+\DoxyCodeLine{00163\ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ Read\ encoded\ data\ length}}
+\DoxyCodeLine{00164\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ encodedLength\ =\ dis.readInt();}
+\DoxyCodeLine{00165\ }
+\DoxyCodeLine{00166\ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ Read\ the\ bit\ string}}
+\DoxyCodeLine{00167\ \ \ \ \ \ \ \ \ StringBuilder\ allBits\ =\ readRemainingAsBitString(dis);}
+\DoxyCodeLine{00168\ }
+\DoxyCodeLine{00169\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (encodedLength\ <\ allBits.length())\ \{}
+\DoxyCodeLine{00170\ \ \ \ \ \ \ \ \ \ \ \ \ allBits.setLength(encodedLength);}
+\DoxyCodeLine{00171\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00172\ }
+\DoxyCodeLine{00173\ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ Decode\ the\ bit\ string}}
+\DoxyCodeLine{00174\ \ \ \ \ \ \ \ \ StringBuilder\ decodedData\ =\ \textcolor{keyword}{new}\ StringBuilder();}
+\DoxyCodeLine{00175\ \ \ \ \ \ \ \ \ StringBuilder\ currentCode\ =\ \textcolor{keyword}{new}\ StringBuilder();}
+\DoxyCodeLine{00176\ }
+\DoxyCodeLine{00177\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{for}\ (\textcolor{keywordtype}{int}\ i\ =\ 0;\ i\ <\ allBits.length();\ i++)\ \{}
+\DoxyCodeLine{00178\ \ \ \ \ \ \ \ \ \ \ \ \ currentCode.append(allBits.charAt(i));}
+\DoxyCodeLine{00179\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (reverseCodes.containsKey(currentCode.toString()))\ \{}
+\DoxyCodeLine{00180\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ decodedData.append(reverseCodes.get(currentCode.toString()));}
+\DoxyCodeLine{00181\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ currentCode.setLength(0);}
+\DoxyCodeLine{00182\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00183\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00184\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ decodedData.toString();}
+\DoxyCodeLine{00185\ \ \ \ \ \}}
+
+\end{DoxyCode}
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+music-\/app/src/main/java/com/valarmorghulis/music/\mbox{\hyperlink{_huffman_coding_8java}{Huffman\+Coding.\+java}}\end{DoxyCompactItemize}

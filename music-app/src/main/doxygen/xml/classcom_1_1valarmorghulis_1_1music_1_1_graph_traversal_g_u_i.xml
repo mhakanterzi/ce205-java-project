@@ -1,0 +1,186 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.12.0" xml:lang="en-US">
+  <compounddef id="classcom_1_1valarmorghulis_1_1music_1_1_graph_traversal_g_u_i" kind="class" language="Java" prot="package">
+    <compoundname>com::valarmorghulis::music::GraphTraversalGUI</compoundname>
+    <basecompoundref prot="public" virt="non-virtual">JFrame</basecompoundref>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="classcom_1_1valarmorghulis_1_1music_1_1_graph_traversal_g_u_i_1a7bab2b12c2e1dac91ddfb0d4d00d20c6" prot="private" static="no" mutable="no">
+        <type><ref refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager" kindref="compound">ArtistManager</ref></type>
+        <definition>ArtistManager com.valarmorghulis.music.GraphTraversalGUI.artistManager</definition>
+        <argsstring></argsstring>
+        <name>artistManager</name>
+        <qualifiedname>com.valarmorghulis.music.GraphTraversalGUI.artistManager</qualifiedname>
+        <briefdescription>
+<para>Instance of <ref refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager" kindref="compound">ArtistManager</ref> to handle artist data operations. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/GraphTraversalGUI.java" line="27" column="27" bodyfile="music-app/src/main/java/com/valarmorghulis/music/GraphTraversalGUI.java" bodystart="27" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classcom_1_1valarmorghulis_1_1music_1_1_graph_traversal_g_u_i_1a60d3e95adae9689ab9d4b9cd0e70ffd3" prot="private" static="no" mutable="no">
+        <type><ref refid="classcom_1_1valarmorghulis_1_1music_1_1_graph_traversal" kindref="compound">GraphTraversal</ref></type>
+        <definition>GraphTraversal com.valarmorghulis.music.GraphTraversalGUI.graphTraversal</definition>
+        <argsstring></argsstring>
+        <name>graphTraversal</name>
+        <qualifiedname>com.valarmorghulis.music.GraphTraversalGUI.graphTraversal</qualifiedname>
+        <briefdescription>
+<para>Instance of <ref refid="classcom_1_1valarmorghulis_1_1music_1_1_graph_traversal" kindref="compound">GraphTraversal</ref> to perform BFS and DFS algorithms. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/GraphTraversalGUI.java" line="32" column="28" bodyfile="music-app/src/main/java/com/valarmorghulis/music/GraphTraversalGUI.java" bodystart="32" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classcom_1_1valarmorghulis_1_1music_1_1_graph_traversal_g_u_i_1ad5e986c99df39964d64bd8c82e91b965" prot="private" static="no" mutable="no">
+        <type>JTextField</type>
+        <definition>JTextField com.valarmorghulis.music.GraphTraversalGUI.startArtistField</definition>
+        <argsstring></argsstring>
+        <name>startArtistField</name>
+        <qualifiedname>com.valarmorghulis.music.GraphTraversalGUI.startArtistField</qualifiedname>
+        <briefdescription>
+<para>Text field for entering the start artist&apos;s name. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/GraphTraversalGUI.java" line="37" column="24" bodyfile="music-app/src/main/java/com/valarmorghulis/music/GraphTraversalGUI.java" bodystart="37" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classcom_1_1valarmorghulis_1_1music_1_1_graph_traversal_g_u_i_1a9397da3aeedf18146c9d100bc9e268db" prot="private" static="no" mutable="no">
+        <type>JTextField</type>
+        <definition>JTextField com.valarmorghulis.music.GraphTraversalGUI.targetArtistField</definition>
+        <argsstring></argsstring>
+        <name>targetArtistField</name>
+        <qualifiedname>com.valarmorghulis.music.GraphTraversalGUI.targetArtistField</qualifiedname>
+        <briefdescription>
+<para>Text field for entering the target artist&apos;s name. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/GraphTraversalGUI.java" line="42" column="24" bodyfile="music-app/src/main/java/com/valarmorghulis/music/GraphTraversalGUI.java" bodystart="42" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classcom_1_1valarmorghulis_1_1music_1_1_graph_traversal_g_u_i_1ab2c0d3ccbb2ba7016daf01da64e1e4f0" prot="private" static="no" mutable="no">
+        <type>JTextArea</type>
+        <definition>JTextArea com.valarmorghulis.music.GraphTraversalGUI.resultArea</definition>
+        <argsstring></argsstring>
+        <name>resultArea</name>
+        <qualifiedname>com.valarmorghulis.music.GraphTraversalGUI.resultArea</qualifiedname>
+        <briefdescription>
+<para>Text area to display the results of the graph traversal. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/GraphTraversalGUI.java" line="47" column="23" bodyfile="music-app/src/main/java/com/valarmorghulis/music/GraphTraversalGUI.java" bodystart="47" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_graph_traversal_g_u_i_1aab1d87e6504b8e67ef17249979711045" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>com.valarmorghulis.music.GraphTraversalGUI.GraphTraversalGUI</definition>
+        <argsstring>(ArtistManager artistManager)</argsstring>
+        <name>GraphTraversalGUI</name>
+        <qualifiedname>com.valarmorghulis.music.GraphTraversalGUI.GraphTraversalGUI</qualifiedname>
+        <param>
+          <type><ref refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager" kindref="compound">ArtistManager</ref></type>
+          <declname>artistManager</declname>
+        </param>
+        <briefdescription>
+<para>Constructs the GraphTraversalGUI with the specified <ref refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager" kindref="compound">ArtistManager</ref>. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>artistManager</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The <ref refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager" kindref="compound">ArtistManager</ref> instance to manage artist data. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/GraphTraversalGUI.java" line="53" column="12" bodyfile="music-app/src/main/java/com/valarmorghulis/music/GraphTraversalGUI.java" bodystart="53" bodyend="123"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-func">
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_graph_traversal_g_u_i_1aac4d07e3b9e708ae2148330e25fb25c9" prot="private" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void com.valarmorghulis.music.GraphTraversalGUI.findPathBFS</definition>
+        <argsstring>()</argsstring>
+        <name>findPathBFS</name>
+        <qualifiedname>com.valarmorghulis.music.GraphTraversalGUI.findPathBFS</qualifiedname>
+        <briefdescription>
+<para>Finds the path between two artists using the Breadth-First Search (BFS) algorithm. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This method retrieves the start and target artist names from the input fields, validates them, and uses the <computeroutput><ref refid="classcom_1_1valarmorghulis_1_1music_1_1_graph_traversal_1acebd9df9c79603badcb85245f9c75bf5" kindref="member">GraphTraversal#bfs(String, String)</ref></computeroutput> method to find the path. The result is displayed in the result area. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/GraphTraversalGUI.java" line="129" column="18" bodyfile="music-app/src/main/java/com/valarmorghulis/music/GraphTraversalGUI.java" bodystart="129" bodyend="149"/>
+      </memberdef>
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_graph_traversal_g_u_i_1af2103e291cda7111adb753293309ecf4" prot="private" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void com.valarmorghulis.music.GraphTraversalGUI.findPathDFS</definition>
+        <argsstring>()</argsstring>
+        <name>findPathDFS</name>
+        <qualifiedname>com.valarmorghulis.music.GraphTraversalGUI.findPathDFS</qualifiedname>
+        <briefdescription>
+<para>Finds the path between two artists using the Depth-First Search (DFS) algorithm. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This method retrieves the start and target artist names from the input fields, validates them, and uses the <computeroutput><ref refid="classcom_1_1valarmorghulis_1_1music_1_1_graph_traversal_1aed79f18685f5740a1428fad0b699fa27" kindref="member">GraphTraversal#dfs(String, String)</ref></computeroutput> method to find the path. The result is displayed in the result area. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/GraphTraversalGUI.java" line="155" column="18" bodyfile="music-app/src/main/java/com/valarmorghulis/music/GraphTraversalGUI.java" bodystart="155" bodyend="175"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>Provides a graphical user interface for finding artist relationships using BFS and DFS algorithms. </para>
+    </briefdescription>
+    <detaileddescription>
+<para>This class extends <computeroutput><ref refid="" kindref="compound">JFrame</ref></computeroutput> and allows users to input start and target artists to find the relationship path between them. It utilizes <computeroutput><ref refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager" kindref="compound">ArtistManager</ref></computeroutput> for managing artist data and <computeroutput><ref refid="classcom_1_1valarmorghulis_1_1music_1_1_graph_traversal" kindref="compound">GraphTraversal</ref></computeroutput> for performing graph traversal algorithms. </para>
+    </detaileddescription>
+    <inheritancegraph>
+      <node id="1">
+        <label>com.valarmorghulis.music.GraphTraversalGUI</label>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>JFrame</label>
+      </node>
+    </inheritancegraph>
+    <collaborationgraph>
+      <node id="1">
+        <label>com.valarmorghulis.music.GraphTraversalGUI</label>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>JFrame</label>
+      </node>
+    </collaborationgraph>
+    <location file="music-app/src/main/java/com/valarmorghulis/music/GraphTraversalGUI.java" line="23" column="1" bodyfile="music-app/src/main/java/com/valarmorghulis/music/GraphTraversalGUI.java" bodystart="23" bodyend="176"/>
+    <listofallmembers>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_graph_traversal_g_u_i_1a7bab2b12c2e1dac91ddfb0d4d00d20c6" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::GraphTraversalGUI</scope><name>artistManager</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_graph_traversal_g_u_i_1aac4d07e3b9e708ae2148330e25fb25c9" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::GraphTraversalGUI</scope><name>findPathBFS</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_graph_traversal_g_u_i_1af2103e291cda7111adb753293309ecf4" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::GraphTraversalGUI</scope><name>findPathDFS</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_graph_traversal_g_u_i_1a60d3e95adae9689ab9d4b9cd0e70ffd3" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::GraphTraversalGUI</scope><name>graphTraversal</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_graph_traversal_g_u_i_1aab1d87e6504b8e67ef17249979711045" prot="public" virt="non-virtual"><scope>com::valarmorghulis::music::GraphTraversalGUI</scope><name>GraphTraversalGUI</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_graph_traversal_g_u_i_1ab2c0d3ccbb2ba7016daf01da64e1e4f0" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::GraphTraversalGUI</scope><name>resultArea</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_graph_traversal_g_u_i_1ad5e986c99df39964d64bd8c82e91b965" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::GraphTraversalGUI</scope><name>startArtistField</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_graph_traversal_g_u_i_1a9397da3aeedf18146c9d100bc9e268db" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::GraphTraversalGUI</scope><name>targetArtistField</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

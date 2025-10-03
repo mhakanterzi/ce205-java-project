@@ -1,0 +1,510 @@
+\doxysection{com.\+valarmorghulis.\+music.\+Song Class Reference}
+\hypertarget{classcom_1_1valarmorghulis_1_1music_1_1_song}{}\label{classcom_1_1valarmorghulis_1_1music_1_1_song}\index{com.valarmorghulis.music.Song@{com.valarmorghulis.music.Song}}
+
+
+Represents a song with details such as name, artist, genre, album, and play count.  
+
+
+Inheritance diagram for com.\+valarmorghulis.\+music.\+Song\+:\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[height=2.000000cm]{classcom_1_1valarmorghulis_1_1music_1_1_song}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_song_a56330021df91ee80250ee155f389f421}{Song}} (String song\+Name, String artist\+Name, String genre\+Name, String album\+Name)
+\begin{DoxyCompactList}\small\item\em Constructor for the \doxylink{classcom_1_1valarmorghulis_1_1music_1_1_song}{Song} class. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_song_a12ef86e85fd8cc4e71781f600301d52b}{Song}} (String song\+Name, String artist\+Name, String genre\+Name)
+\begin{DoxyCompactList}\small\item\em Constructor for the \doxylink{classcom_1_1valarmorghulis_1_1music_1_1_song}{Song} class without specifying the album. \end{DoxyCompactList}\item 
+String \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_song_a89b32e679680864e36ba52b5619a4f26}{get\+Song\+Name}} ()
+\begin{DoxyCompactList}\small\item\em Retrieves the name of the song. \end{DoxyCompactList}\item 
+String \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_song_ac22ace1f4f8c5afa5c3347e52ae1a37f}{get\+Artist\+Name}} ()
+\begin{DoxyCompactList}\small\item\em Retrieves the name of the artist. \end{DoxyCompactList}\item 
+String \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_song_aca33934c83ad146cdfa64c34f62cc338}{get\+Genre\+Name}} ()
+\begin{DoxyCompactList}\small\item\em Retrieves the genre of the song. \end{DoxyCompactList}\item 
+String \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_song_a36dbd7e28fd90ae42ef6ec1c5a4c6e01}{get\+Album\+Name}} ()
+\begin{DoxyCompactList}\small\item\em Retrieves the album of the song. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_song_a2c118da39dd6cf42c72b147cb02f15ff}{get\+Play\+Count}} ()
+\begin{DoxyCompactList}\small\item\em Retrieves the play count of the song. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_song_af0f6d111eab0d3a977e9922942dea8c4}{set\+Song\+Name}} (String song\+Name)
+\begin{DoxyCompactList}\small\item\em Sets the name of the song. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_song_adfbfb75378d9c4e3cbe40f2424d6210b}{set\+Artist\+Name}} (String artist\+Name)
+\begin{DoxyCompactList}\small\item\em Sets the name of the artist. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_song_aa925d07486dd96046f954150e3b35a51}{set\+Genre\+Name}} (String genre\+Name)
+\begin{DoxyCompactList}\small\item\em Sets the genre of the song. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_song_a3c5f246d215b21655e1a2a786544449e}{set\+Album\+Name}} (String album\+Name)
+\begin{DoxyCompactList}\small\item\em Sets the album name of the song. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_song_a7fb475d82ac730b3ffd67654621a49c2}{increment\+Play\+Count}} ()
+\begin{DoxyCompactList}\small\item\em Increments the play count of the song by one. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_song_a4ae3cf8fbfbc9ce25c98c4175d5147d3}{set\+Play\+Count}} (int play\+Count)
+\begin{DoxyCompactList}\small\item\em Sets the play count of the song. \end{DoxyCompactList}\item 
+String \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_song_aedf8acbd7a595b88b4fe98d21ff409cf}{to\+String}} ()
+\begin{DoxyCompactList}\small\item\em Returns a string representation of the song. \end{DoxyCompactList}\item 
+boolean \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_song_a52bc4be189102b453fbb2b8f28baa266}{equals}} (Object o)
+\begin{DoxyCompactList}\small\item\em Checks if two songs are equal based on their name. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_song_a58a788b7b56f47e116aeae574b97fe3c}{hash\+Code}} ()
+\begin{DoxyCompactList}\small\item\em Generates the hash code for the song based on its name. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Represents a song with details such as name, artist, genre, album, and play count. 
+
+This class manages song attributes and provides methods to access and modify them. It also supports play count tracking and comparison based on the song name. 
+
+Definition at line \mbox{\hyperlink{_song_8java_source_l00012}{12}} of file \mbox{\hyperlink{_song_8java_source}{Song.\+java}}.
+
+
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{classcom_1_1valarmorghulis_1_1music_1_1_song_a56330021df91ee80250ee155f389f421}\index{com.valarmorghulis.music.Song@{com.valarmorghulis.music.Song}!Song@{Song}}
+\index{Song@{Song}!com.valarmorghulis.music.Song@{com.valarmorghulis.music.Song}}
+\doxysubsubsection{\texorpdfstring{Song()}{Song()}\hspace{0.1cm}{\footnotesize\ttfamily [1/2]}}
+{\footnotesize\ttfamily \label{classcom_1_1valarmorghulis_1_1music_1_1_song_a56330021df91ee80250ee155f389f421} 
+com.\+valarmorghulis.\+music.\+Song.\+Song (\begin{DoxyParamCaption}\item[{String}]{song\+Name}{, }\item[{String}]{artist\+Name}{, }\item[{String}]{genre\+Name}{, }\item[{String}]{album\+Name}{}\end{DoxyParamCaption})}
+
+
+
+Constructor for the \doxylink{classcom_1_1valarmorghulis_1_1music_1_1_song}{Song} class. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em song\+Name} & The name of the song. \\
+\hline
+{\em artist\+Name} & The name of the artist. \\
+\hline
+{\em genre\+Name} & The genre of the song. \\
+\hline
+{\em album\+Name} & The album of the song. \\
+\hline
+\end{DoxyParams}
+
+
+Definition at line \mbox{\hyperlink{_song_8java_source_l00048}{48}} of file \mbox{\hyperlink{_song_8java_source}{Song.\+java}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00048\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00049\ \ \ \ \ \ \ \ \ this.songName\ =\ songName;}
+\DoxyCodeLine{00050\ \ \ \ \ \ \ \ \ this.artistName\ =\ artistName;}
+\DoxyCodeLine{00051\ \ \ \ \ \ \ \ \ this.genreName\ =\ genreName;}
+\DoxyCodeLine{00052\ \ \ \ \ \ \ \ \ this.albumName\ =\ albumName;}
+\DoxyCodeLine{00053\ \ \ \ \ \ \ \ \ this.playCount\ =\ 0;\ \textcolor{comment}{//\ Initial\ play\ count\ is\ 0}}
+\DoxyCodeLine{00054\ \ \ \ \ \}}
+
+\end{DoxyCode}
+
+
+Referenced by \mbox{\hyperlink{_song_8java_source_l00184}{com.\+valarmorghulis.\+music.\+Song.\+equals()}}.
+
+\Hypertarget{classcom_1_1valarmorghulis_1_1music_1_1_song_a12ef86e85fd8cc4e71781f600301d52b}\index{com.valarmorghulis.music.Song@{com.valarmorghulis.music.Song}!Song@{Song}}
+\index{Song@{Song}!com.valarmorghulis.music.Song@{com.valarmorghulis.music.Song}}
+\doxysubsubsection{\texorpdfstring{Song()}{Song()}\hspace{0.1cm}{\footnotesize\ttfamily [2/2]}}
+{\footnotesize\ttfamily \label{classcom_1_1valarmorghulis_1_1music_1_1_song_a12ef86e85fd8cc4e71781f600301d52b} 
+com.\+valarmorghulis.\+music.\+Song.\+Song (\begin{DoxyParamCaption}\item[{String}]{song\+Name}{, }\item[{String}]{artist\+Name}{, }\item[{String}]{genre\+Name}{}\end{DoxyParamCaption})}
+
+
+
+Constructor for the \doxylink{classcom_1_1valarmorghulis_1_1music_1_1_song}{Song} class without specifying the album. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em song\+Name} & The name of the song. \\
+\hline
+{\em artist\+Name} & The name of the artist. \\
+\hline
+{\em genre\+Name} & The genre of the song. \\
+\hline
+\end{DoxyParams}
+
+
+Definition at line \mbox{\hyperlink{_song_8java_source_l00063}{63}} of file \mbox{\hyperlink{_song_8java_source}{Song.\+java}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00063\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00064\ \ \ \ \ \ \ \ \ this.songName\ =\ songName;}
+\DoxyCodeLine{00065\ \ \ \ \ \ \ \ \ this.artistName\ =\ artistName;}
+\DoxyCodeLine{00066\ \ \ \ \ \ \ \ \ this.genreName\ =\ genreName;}
+\DoxyCodeLine{00067\ \ \ \ \ \ \ \ \ this.playCount\ =\ 0;\ \textcolor{comment}{//\ Initial\ play\ count\ is\ 0}}
+\DoxyCodeLine{00068\ \ \ \ \ \}}
+
+\end{DoxyCode}
+
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classcom_1_1valarmorghulis_1_1music_1_1_song_a52bc4be189102b453fbb2b8f28baa266}\index{com.valarmorghulis.music.Song@{com.valarmorghulis.music.Song}!equals@{equals}}
+\index{equals@{equals}!com.valarmorghulis.music.Song@{com.valarmorghulis.music.Song}}
+\doxysubsubsection{\texorpdfstring{equals()}{equals()}}
+{\footnotesize\ttfamily \label{classcom_1_1valarmorghulis_1_1music_1_1_song_a52bc4be189102b453fbb2b8f28baa266} 
+boolean com.\+valarmorghulis.\+music.\+Song.\+equals (\begin{DoxyParamCaption}\item[{Object}]{o}{}\end{DoxyParamCaption})}
+
+
+
+Checks if two songs are equal based on their name. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em o} & The object to compare. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+True if the songs have the same name, false otherwise. 
+\end{DoxyReturn}
+
+
+Definition at line \mbox{\hyperlink{_song_8java_source_l00184}{184}} of file \mbox{\hyperlink{_song_8java_source}{Song.\+java}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00184\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00185\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (\textcolor{keyword}{this}\ ==\ o)\ \textcolor{keywordflow}{return}\ \textcolor{keyword}{true};}
+\DoxyCodeLine{00186\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (o\ ==\ \textcolor{keyword}{null}\ ||\ getClass()\ !=\ o.getClass())\ \textcolor{keywordflow}{return}\ \textcolor{keyword}{false};}
+\DoxyCodeLine{00187\ }
+\DoxyCodeLine{00188\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_song_a56330021df91ee80250ee155f389f421}{Song}}\ song\ =\ (\mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_song_a56330021df91ee80250ee155f389f421}{Song}})\ o;}
+\DoxyCodeLine{00189\ }
+\DoxyCodeLine{00190\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ songName.equalsIgnoreCase(song.songName);}
+\DoxyCodeLine{00191\ \ \ \ \ \}}
+
+\end{DoxyCode}
+
+
+References \mbox{\hyperlink{_song_8java_source_l00048}{com.\+valarmorghulis.\+music.\+Song.\+Song()}}.
+
+\Hypertarget{classcom_1_1valarmorghulis_1_1music_1_1_song_a36dbd7e28fd90ae42ef6ec1c5a4c6e01}\index{com.valarmorghulis.music.Song@{com.valarmorghulis.music.Song}!getAlbumName@{getAlbumName}}
+\index{getAlbumName@{getAlbumName}!com.valarmorghulis.music.Song@{com.valarmorghulis.music.Song}}
+\doxysubsubsection{\texorpdfstring{getAlbumName()}{getAlbumName()}}
+{\footnotesize\ttfamily \label{classcom_1_1valarmorghulis_1_1music_1_1_song_a36dbd7e28fd90ae42ef6ec1c5a4c6e01} 
+String com.\+valarmorghulis.\+music.\+Song.\+get\+Album\+Name (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Retrieves the album of the song. 
+
+\begin{DoxyReturn}{Returns}
+The album name. 
+\end{DoxyReturn}
+
+
+Definition at line \mbox{\hyperlink{_song_8java_source_l00102}{102}} of file \mbox{\hyperlink{_song_8java_source}{Song.\+java}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00102\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00103\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ albumName;}
+\DoxyCodeLine{00104\ \ \ \ \ \}}
+
+\end{DoxyCode}
+\Hypertarget{classcom_1_1valarmorghulis_1_1music_1_1_song_ac22ace1f4f8c5afa5c3347e52ae1a37f}\index{com.valarmorghulis.music.Song@{com.valarmorghulis.music.Song}!getArtistName@{getArtistName}}
+\index{getArtistName@{getArtistName}!com.valarmorghulis.music.Song@{com.valarmorghulis.music.Song}}
+\doxysubsubsection{\texorpdfstring{getArtistName()}{getArtistName()}}
+{\footnotesize\ttfamily \label{classcom_1_1valarmorghulis_1_1music_1_1_song_ac22ace1f4f8c5afa5c3347e52ae1a37f} 
+String com.\+valarmorghulis.\+music.\+Song.\+get\+Artist\+Name (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Retrieves the name of the artist. 
+
+\begin{DoxyReturn}{Returns}
+The name of the artist. 
+\end{DoxyReturn}
+
+
+Definition at line \mbox{\hyperlink{_song_8java_source_l00084}{84}} of file \mbox{\hyperlink{_song_8java_source}{Song.\+java}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00084\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00085\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ artistName;}
+\DoxyCodeLine{00086\ \ \ \ \ \}}
+
+\end{DoxyCode}
+\Hypertarget{classcom_1_1valarmorghulis_1_1music_1_1_song_aca33934c83ad146cdfa64c34f62cc338}\index{com.valarmorghulis.music.Song@{com.valarmorghulis.music.Song}!getGenreName@{getGenreName}}
+\index{getGenreName@{getGenreName}!com.valarmorghulis.music.Song@{com.valarmorghulis.music.Song}}
+\doxysubsubsection{\texorpdfstring{getGenreName()}{getGenreName()}}
+{\footnotesize\ttfamily \label{classcom_1_1valarmorghulis_1_1music_1_1_song_aca33934c83ad146cdfa64c34f62cc338} 
+String com.\+valarmorghulis.\+music.\+Song.\+get\+Genre\+Name (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Retrieves the genre of the song. 
+
+\begin{DoxyReturn}{Returns}
+The genre of the song. 
+\end{DoxyReturn}
+
+
+Definition at line \mbox{\hyperlink{_song_8java_source_l00093}{93}} of file \mbox{\hyperlink{_song_8java_source}{Song.\+java}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00093\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00094\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ genreName;}
+\DoxyCodeLine{00095\ \ \ \ \ \}}
+
+\end{DoxyCode}
+\Hypertarget{classcom_1_1valarmorghulis_1_1music_1_1_song_a2c118da39dd6cf42c72b147cb02f15ff}\index{com.valarmorghulis.music.Song@{com.valarmorghulis.music.Song}!getPlayCount@{getPlayCount}}
+\index{getPlayCount@{getPlayCount}!com.valarmorghulis.music.Song@{com.valarmorghulis.music.Song}}
+\doxysubsubsection{\texorpdfstring{getPlayCount()}{getPlayCount()}}
+{\footnotesize\ttfamily \label{classcom_1_1valarmorghulis_1_1music_1_1_song_a2c118da39dd6cf42c72b147cb02f15ff} 
+int com.\+valarmorghulis.\+music.\+Song.\+get\+Play\+Count (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Retrieves the play count of the song. 
+
+\begin{DoxyReturn}{Returns}
+The number of times the song has been played. 
+\end{DoxyReturn}
+
+
+Definition at line \mbox{\hyperlink{_song_8java_source_l00111}{111}} of file \mbox{\hyperlink{_song_8java_source}{Song.\+java}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00111\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00112\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ playCount;}
+\DoxyCodeLine{00113\ \ \ \ \ \}}
+
+\end{DoxyCode}
+\Hypertarget{classcom_1_1valarmorghulis_1_1music_1_1_song_a89b32e679680864e36ba52b5619a4f26}\index{com.valarmorghulis.music.Song@{com.valarmorghulis.music.Song}!getSongName@{getSongName}}
+\index{getSongName@{getSongName}!com.valarmorghulis.music.Song@{com.valarmorghulis.music.Song}}
+\doxysubsubsection{\texorpdfstring{getSongName()}{getSongName()}}
+{\footnotesize\ttfamily \label{classcom_1_1valarmorghulis_1_1music_1_1_song_a89b32e679680864e36ba52b5619a4f26} 
+String com.\+valarmorghulis.\+music.\+Song.\+get\+Song\+Name (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Retrieves the name of the song. 
+
+\begin{DoxyReturn}{Returns}
+The name of the song. 
+\end{DoxyReturn}
+
+
+Definition at line \mbox{\hyperlink{_song_8java_source_l00075}{75}} of file \mbox{\hyperlink{_song_8java_source}{Song.\+java}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00075\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00076\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ songName;}
+\DoxyCodeLine{00077\ \ \ \ \ \}}
+
+\end{DoxyCode}
+
+
+Referenced by \mbox{\hyperlink{_song_manager_8java_source_l00079}{com.\+valarmorghulis.\+music.\+Song\+Manager.\+add\+Song()}}, and \mbox{\hyperlink{_song_manager_8java_source_l00107}{com.\+valarmorghulis.\+music.\+Song\+Manager.\+update\+Song()}}.
+
+\Hypertarget{classcom_1_1valarmorghulis_1_1music_1_1_song_a58a788b7b56f47e116aeae574b97fe3c}\index{com.valarmorghulis.music.Song@{com.valarmorghulis.music.Song}!hashCode@{hashCode}}
+\index{hashCode@{hashCode}!com.valarmorghulis.music.Song@{com.valarmorghulis.music.Song}}
+\doxysubsubsection{\texorpdfstring{hashCode()}{hashCode()}}
+{\footnotesize\ttfamily \label{classcom_1_1valarmorghulis_1_1music_1_1_song_a58a788b7b56f47e116aeae574b97fe3c} 
+int com.\+valarmorghulis.\+music.\+Song.\+hash\+Code (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Generates the hash code for the song based on its name. 
+
+\begin{DoxyReturn}{Returns}
+The hash code of the song. 
+\end{DoxyReturn}
+
+
+Definition at line \mbox{\hyperlink{_song_8java_source_l00199}{199}} of file \mbox{\hyperlink{_song_8java_source}{Song.\+java}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00199\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00200\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ songName.toLowerCase().hashCode();}
+\DoxyCodeLine{00201\ \ \ \ \ \}}
+
+\end{DoxyCode}
+\Hypertarget{classcom_1_1valarmorghulis_1_1music_1_1_song_a7fb475d82ac730b3ffd67654621a49c2}\index{com.valarmorghulis.music.Song@{com.valarmorghulis.music.Song}!incrementPlayCount@{incrementPlayCount}}
+\index{incrementPlayCount@{incrementPlayCount}!com.valarmorghulis.music.Song@{com.valarmorghulis.music.Song}}
+\doxysubsubsection{\texorpdfstring{incrementPlayCount()}{incrementPlayCount()}}
+{\footnotesize\ttfamily \label{classcom_1_1valarmorghulis_1_1music_1_1_song_a7fb475d82ac730b3ffd67654621a49c2} 
+void com.\+valarmorghulis.\+music.\+Song.\+increment\+Play\+Count (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Increments the play count of the song by one. 
+
+
+
+Definition at line \mbox{\hyperlink{_song_8java_source_l00154}{154}} of file \mbox{\hyperlink{_song_8java_source}{Song.\+java}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00154\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00155\ \ \ \ \ \ \ \ \ this.playCount++;}
+\DoxyCodeLine{00156\ \ \ \ \ \}}
+
+\end{DoxyCode}
+
+
+Referenced by \mbox{\hyperlink{_song_manager_8java_source_l00122}{com.\+valarmorghulis.\+music.\+Song\+Manager.\+play\+Song()}}.
+
+\Hypertarget{classcom_1_1valarmorghulis_1_1music_1_1_song_a3c5f246d215b21655e1a2a786544449e}\index{com.valarmorghulis.music.Song@{com.valarmorghulis.music.Song}!setAlbumName@{setAlbumName}}
+\index{setAlbumName@{setAlbumName}!com.valarmorghulis.music.Song@{com.valarmorghulis.music.Song}}
+\doxysubsubsection{\texorpdfstring{setAlbumName()}{setAlbumName()}}
+{\footnotesize\ttfamily \label{classcom_1_1valarmorghulis_1_1music_1_1_song_a3c5f246d215b21655e1a2a786544449e} 
+void com.\+valarmorghulis.\+music.\+Song.\+set\+Album\+Name (\begin{DoxyParamCaption}\item[{String}]{album\+Name}{}\end{DoxyParamCaption})}
+
+
+
+Sets the album name of the song. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em album\+Name} & The new album name. \\
+\hline
+\end{DoxyParams}
+
+
+Definition at line \mbox{\hyperlink{_song_8java_source_l00147}{147}} of file \mbox{\hyperlink{_song_8java_source}{Song.\+java}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00147\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00148\ \ \ \ \ \ \ \ \ this.albumName\ =\ albumName;}
+\DoxyCodeLine{00149\ \ \ \ \ \}}
+
+\end{DoxyCode}
+\Hypertarget{classcom_1_1valarmorghulis_1_1music_1_1_song_adfbfb75378d9c4e3cbe40f2424d6210b}\index{com.valarmorghulis.music.Song@{com.valarmorghulis.music.Song}!setArtistName@{setArtistName}}
+\index{setArtistName@{setArtistName}!com.valarmorghulis.music.Song@{com.valarmorghulis.music.Song}}
+\doxysubsubsection{\texorpdfstring{setArtistName()}{setArtistName()}}
+{\footnotesize\ttfamily \label{classcom_1_1valarmorghulis_1_1music_1_1_song_adfbfb75378d9c4e3cbe40f2424d6210b} 
+void com.\+valarmorghulis.\+music.\+Song.\+set\+Artist\+Name (\begin{DoxyParamCaption}\item[{String}]{artist\+Name}{}\end{DoxyParamCaption})}
+
+
+
+Sets the name of the artist. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em artist\+Name} & The new name of the artist. \\
+\hline
+\end{DoxyParams}
+
+
+Definition at line \mbox{\hyperlink{_song_8java_source_l00129}{129}} of file \mbox{\hyperlink{_song_8java_source}{Song.\+java}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00129\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00130\ \ \ \ \ \ \ \ \ this.artistName\ =\ artistName;}
+\DoxyCodeLine{00131\ \ \ \ \ \}}
+
+\end{DoxyCode}
+\Hypertarget{classcom_1_1valarmorghulis_1_1music_1_1_song_aa925d07486dd96046f954150e3b35a51}\index{com.valarmorghulis.music.Song@{com.valarmorghulis.music.Song}!setGenreName@{setGenreName}}
+\index{setGenreName@{setGenreName}!com.valarmorghulis.music.Song@{com.valarmorghulis.music.Song}}
+\doxysubsubsection{\texorpdfstring{setGenreName()}{setGenreName()}}
+{\footnotesize\ttfamily \label{classcom_1_1valarmorghulis_1_1music_1_1_song_aa925d07486dd96046f954150e3b35a51} 
+void com.\+valarmorghulis.\+music.\+Song.\+set\+Genre\+Name (\begin{DoxyParamCaption}\item[{String}]{genre\+Name}{}\end{DoxyParamCaption})}
+
+
+
+Sets the genre of the song. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em genre\+Name} & The new genre of the song. \\
+\hline
+\end{DoxyParams}
+
+
+Definition at line \mbox{\hyperlink{_song_8java_source_l00138}{138}} of file \mbox{\hyperlink{_song_8java_source}{Song.\+java}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00138\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00139\ \ \ \ \ \ \ \ \ this.genreName\ =\ genreName;}
+\DoxyCodeLine{00140\ \ \ \ \ \}}
+
+\end{DoxyCode}
+\Hypertarget{classcom_1_1valarmorghulis_1_1music_1_1_song_a4ae3cf8fbfbc9ce25c98c4175d5147d3}\index{com.valarmorghulis.music.Song@{com.valarmorghulis.music.Song}!setPlayCount@{setPlayCount}}
+\index{setPlayCount@{setPlayCount}!com.valarmorghulis.music.Song@{com.valarmorghulis.music.Song}}
+\doxysubsubsection{\texorpdfstring{setPlayCount()}{setPlayCount()}}
+{\footnotesize\ttfamily \label{classcom_1_1valarmorghulis_1_1music_1_1_song_a4ae3cf8fbfbc9ce25c98c4175d5147d3} 
+void com.\+valarmorghulis.\+music.\+Song.\+set\+Play\+Count (\begin{DoxyParamCaption}\item[{int}]{play\+Count}{}\end{DoxyParamCaption})}
+
+
+
+Sets the play count of the song. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em play\+Count} & The new play count. \\
+\hline
+\end{DoxyParams}
+
+
+Definition at line \mbox{\hyperlink{_song_8java_source_l00163}{163}} of file \mbox{\hyperlink{_song_8java_source}{Song.\+java}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00163\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00164\ \ \ \ \ \ \ \ \ this.playCount\ =\ playCount;}
+\DoxyCodeLine{00165\ \ \ \ \ \}}
+
+\end{DoxyCode}
+\Hypertarget{classcom_1_1valarmorghulis_1_1music_1_1_song_af0f6d111eab0d3a977e9922942dea8c4}\index{com.valarmorghulis.music.Song@{com.valarmorghulis.music.Song}!setSongName@{setSongName}}
+\index{setSongName@{setSongName}!com.valarmorghulis.music.Song@{com.valarmorghulis.music.Song}}
+\doxysubsubsection{\texorpdfstring{setSongName()}{setSongName()}}
+{\footnotesize\ttfamily \label{classcom_1_1valarmorghulis_1_1music_1_1_song_af0f6d111eab0d3a977e9922942dea8c4} 
+void com.\+valarmorghulis.\+music.\+Song.\+set\+Song\+Name (\begin{DoxyParamCaption}\item[{String}]{song\+Name}{}\end{DoxyParamCaption})}
+
+
+
+Sets the name of the song. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em song\+Name} & The new name of the song. \\
+\hline
+\end{DoxyParams}
+
+
+Definition at line \mbox{\hyperlink{_song_8java_source_l00120}{120}} of file \mbox{\hyperlink{_song_8java_source}{Song.\+java}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00120\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00121\ \ \ \ \ \ \ \ \ this.songName\ =\ songName;}
+\DoxyCodeLine{00122\ \ \ \ \ \}}
+
+\end{DoxyCode}
+
+
+Referenced by \mbox{\hyperlink{_song_manager_8java_source_l00182}{com.\+valarmorghulis.\+music.\+Song\+Manager.\+load\+Compressed\+Songs()}}.
+
+\Hypertarget{classcom_1_1valarmorghulis_1_1music_1_1_song_aedf8acbd7a595b88b4fe98d21ff409cf}\index{com.valarmorghulis.music.Song@{com.valarmorghulis.music.Song}!toString@{toString}}
+\index{toString@{toString}!com.valarmorghulis.music.Song@{com.valarmorghulis.music.Song}}
+\doxysubsubsection{\texorpdfstring{toString()}{toString()}}
+{\footnotesize\ttfamily \label{classcom_1_1valarmorghulis_1_1music_1_1_song_aedf8acbd7a595b88b4fe98d21ff409cf} 
+String com.\+valarmorghulis.\+music.\+Song.\+to\+String (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Returns a string representation of the song. 
+
+\begin{DoxyReturn}{Returns}
+A formatted string with song details. 
+\end{DoxyReturn}
+
+
+Definition at line \mbox{\hyperlink{_song_8java_source_l00173}{173}} of file \mbox{\hyperlink{_song_8java_source}{Song.\+java}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00173\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00174\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ songName\ +\ \textcolor{stringliteral}{"{}\ by\ "{}}\ +\ artistName\ +\ \textcolor{stringliteral}{"{}\ ["{}}\ +\ albumName\ +\ \textcolor{stringliteral}{"{}]\ -\/\ "{}}\ +\ genreName\ +\ \textcolor{stringliteral}{"{}\ (Plays:\ "{}}\ +\ playCount\ +\ \textcolor{stringliteral}{"{})"{}};}
+\DoxyCodeLine{00175\ \ \ \ \ \}}
+
+\end{DoxyCode}
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+music-\/app/src/main/java/com/valarmorghulis/music/\mbox{\hyperlink{_song_8java}{Song.\+java}}\end{DoxyCompactItemize}

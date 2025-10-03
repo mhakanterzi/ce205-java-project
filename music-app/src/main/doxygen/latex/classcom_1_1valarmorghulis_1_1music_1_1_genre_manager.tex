@@ -1,0 +1,253 @@
+\doxysection{com.\+valarmorghulis.\+music.\+Genre\+Manager Class Reference}
+\hypertarget{classcom_1_1valarmorghulis_1_1music_1_1_genre_manager}{}\label{classcom_1_1valarmorghulis_1_1music_1_1_genre_manager}\index{com.valarmorghulis.music.GenreManager@{com.valarmorghulis.music.GenreManager}}
+
+
+Manages music genres including addition, removal, update, and retrieval of genres.  
+
+
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_genre_manager_ae55ddeec21fbbbb3f97dcef49ebfeec1}{Genre\+Manager}} ()
+\begin{DoxyCompactList}\small\item\em Constructs a \doxylink{classcom_1_1valarmorghulis_1_1music_1_1_genre_manager}{Genre\+Manager} and initializes the genre table by loading existing genres. \end{DoxyCompactList}\item 
+boolean \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_genre_manager_ade6b60ac4d4f7475862950839cf49871}{add\+Genre}} (String genre\+Name)
+\begin{DoxyCompactList}\small\item\em Adds a new genre to the genre table. \end{DoxyCompactList}\item 
+boolean \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_genre_manager_ac45d8a07ffe77751c0b6cabe68acdd51}{remove\+Genre}} (String genre\+Name)
+\begin{DoxyCompactList}\small\item\em Removes an existing genre from the genre table. \end{DoxyCompactList}\item 
+boolean \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_genre_manager_ab48d5ab588b8ddf48c297a23e0406136}{update\+Genre}} (String old\+Name, String new\+Name)
+\begin{DoxyCompactList}\small\item\em Updates the name of an existing genre. \end{DoxyCompactList}\item 
+Collection$<$ Genre $>$ \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_genre_manager_ac847d0a7c66c5afd92405c6f6e6dca1d}{get\+All\+Genres}} ()
+\begin{DoxyCompactList}\small\item\em Retrieves all genres from the genre table. \end{DoxyCompactList}\item 
+Genre \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_genre_manager_a08afb657e584b29ccb3fac8454968f91}{get\+Genre}} (String genre\+Name)
+\begin{DoxyCompactList}\small\item\em Retrieves a specific genre by its name. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Manages music genres including addition, removal, update, and retrieval of genres. 
+
+This class handles the storage and manipulation of music genres using a hash table. It supports operations such as adding a new genre, removing an existing genre, updating genre names, and fetching genres from persistent storage. 
+
+Definition at line \mbox{\hyperlink{_genre_manager_8java_source_l00016}{16}} of file \mbox{\hyperlink{_genre_manager_8java_source}{Genre\+Manager.\+java}}.
+
+
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{classcom_1_1valarmorghulis_1_1music_1_1_genre_manager_ae55ddeec21fbbbb3f97dcef49ebfeec1}\index{com.valarmorghulis.music.GenreManager@{com.valarmorghulis.music.GenreManager}!GenreManager@{GenreManager}}
+\index{GenreManager@{GenreManager}!com.valarmorghulis.music.GenreManager@{com.valarmorghulis.music.GenreManager}}
+\doxysubsubsection{\texorpdfstring{GenreManager()}{GenreManager()}}
+{\footnotesize\ttfamily \label{classcom_1_1valarmorghulis_1_1music_1_1_genre_manager_ae55ddeec21fbbbb3f97dcef49ebfeec1} 
+com.\+valarmorghulis.\+music.\+Genre\+Manager.\+Genre\+Manager (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Constructs a \doxylink{classcom_1_1valarmorghulis_1_1music_1_1_genre_manager}{Genre\+Manager} and initializes the genre table by loading existing genres. 
+
+
+
+Definition at line \mbox{\hyperlink{_genre_manager_8java_source_l00035}{35}} of file \mbox{\hyperlink{_genre_manager_8java_source}{Genre\+Manager.\+java}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00035\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00036\ \ \ \ \ \ \ \ \ genreTable\ =\ loadGenres();}
+\DoxyCodeLine{00037\ \ \ \ \ \}}
+
+\end{DoxyCode}
+
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classcom_1_1valarmorghulis_1_1music_1_1_genre_manager_ade6b60ac4d4f7475862950839cf49871}\index{com.valarmorghulis.music.GenreManager@{com.valarmorghulis.music.GenreManager}!addGenre@{addGenre}}
+\index{addGenre@{addGenre}!com.valarmorghulis.music.GenreManager@{com.valarmorghulis.music.GenreManager}}
+\doxysubsubsection{\texorpdfstring{addGenre()}{addGenre()}}
+{\footnotesize\ttfamily \label{classcom_1_1valarmorghulis_1_1music_1_1_genre_manager_ade6b60ac4d4f7475862950839cf49871} 
+boolean com.\+valarmorghulis.\+music.\+Genre\+Manager.\+add\+Genre (\begin{DoxyParamCaption}\item[{String}]{genre\+Name}{}\end{DoxyParamCaption})}
+
+
+
+Adds a new genre to the genre table. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em genre\+Name} & The name of the genre to be added. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+{\ttfamily true} if the genre was added successfully; {\ttfamily false} otherwise. 
+\end{DoxyReturn}
+
+
+Definition at line \mbox{\hyperlink{_genre_manager_8java_source_l00078}{78}} of file \mbox{\hyperlink{_genre_manager_8java_source}{Genre\+Manager.\+java}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00078\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00079\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (genreName\ ==\ \textcolor{keyword}{null}\ ||\ genreName.trim().isEmpty()\ ||\ genreTable.\mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_hash_table_a77c0de6adb803c49ab2f5965ad462f96}{get}}(genreName.trim().toLowerCase())\ !=\ \textcolor{keyword}{null})\ \{}
+\DoxyCodeLine{00080\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \textcolor{keyword}{false};}
+\DoxyCodeLine{00081\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00082\ \ \ \ \ \ \ \ \ Genre\ newGenre\ =\ \textcolor{keyword}{new}\ Genre(genreName.trim());}
+\DoxyCodeLine{00083\ \ \ \ \ \ \ \ \ genreTable.\mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_hash_table_a1dffd5f8847fc809c3d8509cee99fed0}{put}}(newGenre.getGenreName().toLowerCase(),\ newGenre);}
+\DoxyCodeLine{00084\ \ \ \ \ \ \ \ \ saveGenres();}
+\DoxyCodeLine{00085\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \textcolor{keyword}{true};}
+\DoxyCodeLine{00086\ \ \ \ \ \}}
+
+\end{DoxyCode}
+
+
+References \mbox{\hyperlink{_hash_table_8java_source_l00123}{com.\+valarmorghulis.\+music.\+Hash\+Table$<$ K, V $>$.\+get()}}, and \mbox{\hyperlink{_hash_table_8java_source_l00100}{com.\+valarmorghulis.\+music.\+Hash\+Table$<$ K, V $>$.\+put()}}.
+
+\Hypertarget{classcom_1_1valarmorghulis_1_1music_1_1_genre_manager_ac847d0a7c66c5afd92405c6f6e6dca1d}\index{com.valarmorghulis.music.GenreManager@{com.valarmorghulis.music.GenreManager}!getAllGenres@{getAllGenres}}
+\index{getAllGenres@{getAllGenres}!com.valarmorghulis.music.GenreManager@{com.valarmorghulis.music.GenreManager}}
+\doxysubsubsection{\texorpdfstring{getAllGenres()}{getAllGenres()}}
+{\footnotesize\ttfamily \label{classcom_1_1valarmorghulis_1_1music_1_1_genre_manager_ac847d0a7c66c5afd92405c6f6e6dca1d} 
+Collection$<$ Genre $>$ com.\+valarmorghulis.\+music.\+Genre\+Manager.\+get\+All\+Genres (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Retrieves all genres from the genre table. 
+
+\begin{DoxyReturn}{Returns}
+A {\ttfamily Collection} of {\ttfamily Genre} objects representing all genres. 
+\end{DoxyReturn}
+
+
+Definition at line \mbox{\hyperlink{_genre_manager_8java_source_l00133}{133}} of file \mbox{\hyperlink{_genre_manager_8java_source}{Genre\+Manager.\+java}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00133\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00134\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ genreTable.\mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_hash_table_adeca40c03d74b51c19ff51d1a61825dd}{values}}();}
+\DoxyCodeLine{00135\ \ \ \ \ \}}
+
+\end{DoxyCode}
+
+
+References \mbox{\hyperlink{_hash_table_8java_source_l00196}{com.\+valarmorghulis.\+music.\+Hash\+Table$<$ K, V $>$.\+values()}}.
+
+\Hypertarget{classcom_1_1valarmorghulis_1_1music_1_1_genre_manager_a08afb657e584b29ccb3fac8454968f91}\index{com.valarmorghulis.music.GenreManager@{com.valarmorghulis.music.GenreManager}!getGenre@{getGenre}}
+\index{getGenre@{getGenre}!com.valarmorghulis.music.GenreManager@{com.valarmorghulis.music.GenreManager}}
+\doxysubsubsection{\texorpdfstring{getGenre()}{getGenre()}}
+{\footnotesize\ttfamily \label{classcom_1_1valarmorghulis_1_1music_1_1_genre_manager_a08afb657e584b29ccb3fac8454968f91} 
+Genre com.\+valarmorghulis.\+music.\+Genre\+Manager.\+get\+Genre (\begin{DoxyParamCaption}\item[{String}]{genre\+Name}{}\end{DoxyParamCaption})}
+
+
+
+Retrieves a specific genre by its name. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em genre\+Name} & The name of the genre to retrieve. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+The {\ttfamily Genre} object if found; {\ttfamily null} otherwise. 
+\end{DoxyReturn}
+
+
+Definition at line \mbox{\hyperlink{_genre_manager_8java_source_l00142}{142}} of file \mbox{\hyperlink{_genre_manager_8java_source}{Genre\+Manager.\+java}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00142\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00143\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ genreTable.\mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_hash_table_a77c0de6adb803c49ab2f5965ad462f96}{get}}(genreName.trim().toLowerCase());}
+\DoxyCodeLine{00144\ \ \ \ \ \}}
+
+\end{DoxyCode}
+
+
+References \mbox{\hyperlink{_hash_table_8java_source_l00123}{com.\+valarmorghulis.\+music.\+Hash\+Table$<$ K, V $>$.\+get()}}.
+
+\Hypertarget{classcom_1_1valarmorghulis_1_1music_1_1_genre_manager_ac45d8a07ffe77751c0b6cabe68acdd51}\index{com.valarmorghulis.music.GenreManager@{com.valarmorghulis.music.GenreManager}!removeGenre@{removeGenre}}
+\index{removeGenre@{removeGenre}!com.valarmorghulis.music.GenreManager@{com.valarmorghulis.music.GenreManager}}
+\doxysubsubsection{\texorpdfstring{removeGenre()}{removeGenre()}}
+{\footnotesize\ttfamily \label{classcom_1_1valarmorghulis_1_1music_1_1_genre_manager_ac45d8a07ffe77751c0b6cabe68acdd51} 
+boolean com.\+valarmorghulis.\+music.\+Genre\+Manager.\+remove\+Genre (\begin{DoxyParamCaption}\item[{String}]{genre\+Name}{}\end{DoxyParamCaption})}
+
+
+
+Removes an existing genre from the genre table. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em genre\+Name} & The name of the genre to be removed. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+{\ttfamily true} if the genre was removed successfully; {\ttfamily false} otherwise. 
+\end{DoxyReturn}
+
+
+Definition at line \mbox{\hyperlink{_genre_manager_8java_source_l00093}{93}} of file \mbox{\hyperlink{_genre_manager_8java_source}{Genre\+Manager.\+java}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00093\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00094\ \ \ \ \ \ \ \ \ Genre\ genre\ =\ genreTable.\mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_hash_table_a77c0de6adb803c49ab2f5965ad462f96}{get}}(genreName.trim().toLowerCase());}
+\DoxyCodeLine{00095\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (genre\ !=\ \textcolor{keyword}{null})\ \{}
+\DoxyCodeLine{00096\ \ \ \ \ \ \ \ \ \ \ \ \ genreTable.\mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_hash_table_a9a4cedb8519f3f2543082e6081ab1bb2}{remove}}(genreName.trim().toLowerCase());}
+\DoxyCodeLine{00097\ \ \ \ \ \ \ \ \ \ \ \ \ saveGenres();}
+\DoxyCodeLine{00098\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \textcolor{keyword}{true};}
+\DoxyCodeLine{00099\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00100\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \textcolor{keyword}{false};}
+\DoxyCodeLine{00101\ \ \ \ \ \}}
+
+\end{DoxyCode}
+
+
+References \mbox{\hyperlink{_hash_table_8java_source_l00123}{com.\+valarmorghulis.\+music.\+Hash\+Table$<$ K, V $>$.\+get()}}, and \mbox{\hyperlink{_hash_table_8java_source_l00140}{com.\+valarmorghulis.\+music.\+Hash\+Table$<$ K, V $>$.\+remove()}}.
+
+\Hypertarget{classcom_1_1valarmorghulis_1_1music_1_1_genre_manager_ab48d5ab588b8ddf48c297a23e0406136}\index{com.valarmorghulis.music.GenreManager@{com.valarmorghulis.music.GenreManager}!updateGenre@{updateGenre}}
+\index{updateGenre@{updateGenre}!com.valarmorghulis.music.GenreManager@{com.valarmorghulis.music.GenreManager}}
+\doxysubsubsection{\texorpdfstring{updateGenre()}{updateGenre()}}
+{\footnotesize\ttfamily \label{classcom_1_1valarmorghulis_1_1music_1_1_genre_manager_ab48d5ab588b8ddf48c297a23e0406136} 
+boolean com.\+valarmorghulis.\+music.\+Genre\+Manager.\+update\+Genre (\begin{DoxyParamCaption}\item[{String}]{old\+Name}{, }\item[{String}]{new\+Name}{}\end{DoxyParamCaption})}
+
+
+
+Updates the name of an existing genre. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em old\+Name} & The current name of the genre. \\
+\hline
+{\em new\+Name} & The new name to be assigned to the genre. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+{\ttfamily true} if the genre was updated successfully; {\ttfamily false} otherwise. 
+\end{DoxyReturn}
+
+
+Definition at line \mbox{\hyperlink{_genre_manager_8java_source_l00109}{109}} of file \mbox{\hyperlink{_genre_manager_8java_source}{Genre\+Manager.\+java}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00109\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00110\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (newName\ ==\ \textcolor{keyword}{null}\ ||\ newName.trim().isEmpty())\ \{}
+\DoxyCodeLine{00111\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \textcolor{keyword}{false};}
+\DoxyCodeLine{00112\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00113\ \ \ \ \ \ \ \ \ oldName\ =\ oldName.trim();}
+\DoxyCodeLine{00114\ \ \ \ \ \ \ \ \ newName\ =\ newName.trim();}
+\DoxyCodeLine{00115\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (!oldName.equalsIgnoreCase(newName)\ \&\&\ genreTable.\mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_hash_table_a77c0de6adb803c49ab2f5965ad462f96}{get}}(newName.toLowerCase())\ !=\ \textcolor{keyword}{null})\ \{}
+\DoxyCodeLine{00116\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \textcolor{keyword}{false};\ \textcolor{comment}{//\ Yeni\ isimde\ bir\ tür\ zaten\ var}}
+\DoxyCodeLine{00117\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00118\ \ \ \ \ \ \ \ \ Genre\ genre\ =\ genreTable.\mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_hash_table_a77c0de6adb803c49ab2f5965ad462f96}{get}}(oldName.toLowerCase());}
+\DoxyCodeLine{00119\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (genre\ !=\ \textcolor{keyword}{null})\ \{}
+\DoxyCodeLine{00120\ \ \ \ \ \ \ \ \ \ \ \ \ genre.setGenreName(newName);}
+\DoxyCodeLine{00121\ \ \ \ \ \ \ \ \ \ \ \ \ genreTable.\mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_hash_table_a9a4cedb8519f3f2543082e6081ab1bb2}{remove}}(oldName.toLowerCase());}
+\DoxyCodeLine{00122\ \ \ \ \ \ \ \ \ \ \ \ \ genreTable.\mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_hash_table_a1dffd5f8847fc809c3d8509cee99fed0}{put}}(newName.toLowerCase(),\ genre);}
+\DoxyCodeLine{00123\ \ \ \ \ \ \ \ \ \ \ \ \ saveGenres();}
+\DoxyCodeLine{00124\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \textcolor{keyword}{true};}
+\DoxyCodeLine{00125\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00126\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \textcolor{keyword}{false};}
+\DoxyCodeLine{00127\ \ \ \ \ \}}
+
+\end{DoxyCode}
+
+
+References \mbox{\hyperlink{_hash_table_8java_source_l00123}{com.\+valarmorghulis.\+music.\+Hash\+Table$<$ K, V $>$.\+get()}}, \mbox{\hyperlink{_hash_table_8java_source_l00100}{com.\+valarmorghulis.\+music.\+Hash\+Table$<$ K, V $>$.\+put()}}, and \mbox{\hyperlink{_hash_table_8java_source_l00140}{com.\+valarmorghulis.\+music.\+Hash\+Table$<$ K, V $>$.\+remove()}}.
+
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+music-\/app/src/main/java/com/valarmorghulis/music/\mbox{\hyperlink{_genre_manager_8java}{Genre\+Manager.\+java}}\end{DoxyCompactItemize}

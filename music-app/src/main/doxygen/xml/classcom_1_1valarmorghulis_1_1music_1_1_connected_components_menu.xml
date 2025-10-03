@@ -1,0 +1,157 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.12.0" xml:lang="en-US">
+  <compounddef id="classcom_1_1valarmorghulis_1_1music_1_1_connected_components_menu" kind="class" language="Java" prot="package">
+    <compoundname>com::valarmorghulis::music::ConnectedComponentsMenu</compoundname>
+    <basecompoundref prot="public" virt="non-virtual">JFrame</basecompoundref>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="classcom_1_1valarmorghulis_1_1music_1_1_connected_components_menu_1ae278381ac29850653d0af2248085fa3c" prot="private" static="no" mutable="no">
+        <type><ref refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager" kindref="compound">ArtistManager</ref></type>
+        <definition>ArtistManager com.valarmorghulis.music.ConnectedComponentsMenu.artistManager</definition>
+        <argsstring></argsstring>
+        <name>artistManager</name>
+        <qualifiedname>com.valarmorghulis.music.ConnectedComponentsMenu.artistManager</qualifiedname>
+        <briefdescription>
+<para>Manages artist-related operations. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/ConnectedComponentsMenu.java" line="24" column="27" bodyfile="music-app/src/main/java/com/valarmorghulis/music/ConnectedComponentsMenu.java" bodystart="24" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classcom_1_1valarmorghulis_1_1music_1_1_connected_components_menu_1ac69ab9b96ca3f247169bfcbe0e040579" prot="private" static="no" mutable="no">
+        <type><ref refid="classcom_1_1valarmorghulis_1_1music_1_1_graph_traversal" kindref="compound">GraphTraversal</ref></type>
+        <definition>GraphTraversal com.valarmorghulis.music.ConnectedComponentsMenu.graphTraversal</definition>
+        <argsstring></argsstring>
+        <name>graphTraversal</name>
+        <qualifiedname>com.valarmorghulis.music.ConnectedComponentsMenu.graphTraversal</qualifiedname>
+        <briefdescription>
+<para>Handles graph traversal operations to find connected components. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/ConnectedComponentsMenu.java" line="29" column="28" bodyfile="music-app/src/main/java/com/valarmorghulis/music/ConnectedComponentsMenu.java" bodystart="29" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classcom_1_1valarmorghulis_1_1music_1_1_connected_components_menu_1a5605b1d35789746f98a3400ce5d9b1d8" prot="private" static="no" mutable="no">
+        <type>JTextArea</type>
+        <definition>JTextArea com.valarmorghulis.music.ConnectedComponentsMenu.resultArea</definition>
+        <argsstring></argsstring>
+        <name>resultArea</name>
+        <qualifiedname>com.valarmorghulis.music.ConnectedComponentsMenu.resultArea</qualifiedname>
+        <briefdescription>
+<para>Text area to display the connected components results. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/ConnectedComponentsMenu.java" line="34" column="23" bodyfile="music-app/src/main/java/com/valarmorghulis/music/ConnectedComponentsMenu.java" bodystart="34" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classcom_1_1valarmorghulis_1_1music_1_1_connected_components_menu_1a3f5ba85268d71fdc0283dfb5f720eecf" prot="private" static="no" mutable="no">
+        <type>JButton</type>
+        <definition>JButton com.valarmorghulis.music.ConnectedComponentsMenu.refreshButton</definition>
+        <argsstring></argsstring>
+        <name>refreshButton</name>
+        <qualifiedname>com.valarmorghulis.music.ConnectedComponentsMenu.refreshButton</qualifiedname>
+        <briefdescription>
+<para>Button to refresh and reload the connected components data. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/ConnectedComponentsMenu.java" line="39" column="21" bodyfile="music-app/src/main/java/com/valarmorghulis/music/ConnectedComponentsMenu.java" bodystart="39" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_connected_components_menu_1a4b3d145c221ecf4f999d99be17ce095c" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>com.valarmorghulis.music.ConnectedComponentsMenu.ConnectedComponentsMenu</definition>
+        <argsstring>(ArtistManager artistManager)</argsstring>
+        <name>ConnectedComponentsMenu</name>
+        <qualifiedname>com.valarmorghulis.music.ConnectedComponentsMenu.ConnectedComponentsMenu</qualifiedname>
+        <param>
+          <type><ref refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager" kindref="compound">ArtistManager</ref></type>
+          <declname>artistManager</declname>
+        </param>
+        <briefdescription>
+<para>Constructor for the ConnectedComponentsMenu class. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>artistManager</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The manager responsible for artist operations.</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+Initializes the GUI components, sets up the layout, and loads the initial connected components data. </para>
+        </detaileddescription>
+        <inbodydescription>
+<para>Initializes the JTextArea for displaying connected components.</para>
+<para>Initializes the Refresh button to reload connected components.</para>
+<para>Panel containing the Refresh button.</para>
+<para>Label to display an image/icon related to connected components.</para>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/ConnectedComponentsMenu.java" line="49" column="12" bodyfile="music-app/src/main/java/com/valarmorghulis/music/ConnectedComponentsMenu.java" bodystart="49" bodyend="103"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-func">
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_connected_components_menu_1af660c58e5fb7db4f6b0d4a6c14457a94" prot="private" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void com.valarmorghulis.music.ConnectedComponentsMenu.loadConnectedComponents</definition>
+        <argsstring>()</argsstring>
+        <name>loadConnectedComponents</name>
+        <qualifiedname>com.valarmorghulis.music.ConnectedComponentsMenu.loadConnectedComponents</qualifiedname>
+        <briefdescription>
+<para>Loads and displays the connected components in the JTextArea. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This method retrieves all connected components using the <ref refid="classcom_1_1valarmorghulis_1_1music_1_1_graph_traversal" kindref="compound">GraphTraversal</ref> class, formats the data, and displays it in the resultArea JTextArea. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/ConnectedComponentsMenu.java" line="112" column="18" bodyfile="music-app/src/main/java/com/valarmorghulis/music/ConnectedComponentsMenu.java" bodystart="112" bodyend="124"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>Provides a graphical user interface to display connected components among artists. </para>
+    </briefdescription>
+    <detaileddescription>
+<para>This class extends JFrame and offers a user interface for viewing connected components within the artist collaboration graph. It utilizes the <ref refid="classcom_1_1valarmorghulis_1_1music_1_1_graph_traversal" kindref="compound">GraphTraversal</ref> class to compute connected components and displays the results in a JTextArea. Users can refresh the displayed data using the provided button. </para>
+    </detaileddescription>
+    <inheritancegraph>
+      <node id="1">
+        <label>com.valarmorghulis.music.ConnectedComponentsMenu</label>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>JFrame</label>
+      </node>
+    </inheritancegraph>
+    <collaborationgraph>
+      <node id="1">
+        <label>com.valarmorghulis.music.ConnectedComponentsMenu</label>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>JFrame</label>
+      </node>
+    </collaborationgraph>
+    <location file="music-app/src/main/java/com/valarmorghulis/music/ConnectedComponentsMenu.java" line="20" column="1" bodyfile="music-app/src/main/java/com/valarmorghulis/music/ConnectedComponentsMenu.java" bodystart="20" bodyend="125"/>
+    <listofallmembers>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_connected_components_menu_1ae278381ac29850653d0af2248085fa3c" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::ConnectedComponentsMenu</scope><name>artistManager</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_connected_components_menu_1a4b3d145c221ecf4f999d99be17ce095c" prot="public" virt="non-virtual"><scope>com::valarmorghulis::music::ConnectedComponentsMenu</scope><name>ConnectedComponentsMenu</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_connected_components_menu_1ac69ab9b96ca3f247169bfcbe0e040579" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::ConnectedComponentsMenu</scope><name>graphTraversal</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_connected_components_menu_1af660c58e5fb7db4f6b0d4a6c14457a94" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::ConnectedComponentsMenu</scope><name>loadConnectedComponents</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_connected_components_menu_1a3f5ba85268d71fdc0283dfb5f720eecf" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::ConnectedComponentsMenu</scope><name>refreshButton</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_connected_components_menu_1a5605b1d35789746f98a3400ce5d9b1d8" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::ConnectedComponentsMenu</scope><name>resultArea</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

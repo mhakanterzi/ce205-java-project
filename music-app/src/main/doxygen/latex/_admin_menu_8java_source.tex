@@ -1,0 +1,186 @@
+\doxysection{Admin\+Menu.\+java}
+\hypertarget{_admin_menu_8java_source}{}\label{_admin_menu_8java_source}\index{music-\/app/src/main/java/com/valarmorghulis/music/AdminMenu.java@{music-\/app/src/main/java/com/valarmorghulis/music/AdminMenu.java}}
+\mbox{\hyperlink{_admin_menu_8java}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00001}\mbox{\hyperlink{namespacecom_1_1valarmorghulis_1_1music}{00001}}\ \textcolor{keyword}{package\ }com.valarmorghulis.music;}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00002}00002\ }
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00003}00003\ \textcolor{keyword}{import}\ java.awt.GridLayout;}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00004}00004\ \textcolor{keyword}{import}\ javax.swing.JButton;}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00005}00005\ \textcolor{keyword}{import}\ javax.swing.JFrame;}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00006}00006\ \textcolor{keyword}{import}\ javax.swing.JOptionPane;}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00007}00007\ \textcolor{keyword}{import}\ javax.swing.JTextField;}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00008}00008\ \textcolor{keyword}{import}\ java.awt.Color;}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00009}00009\ \textcolor{keyword}{import}\ javax.swing.JLabel;}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00010}00010\ \textcolor{keyword}{import}\ javax.swing.ImageIcon;}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00011}00011\ \textcolor{keyword}{import}\ java.awt.Font;}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00012}00012\ }
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00021}00021\ \textcolor{keyword}{class\ }AdminMenu\ \textcolor{keyword}{extends}\ JFrame\ \{}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00025}00025\ \ \ \ \ \textcolor{keyword}{private}\ \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_genre_manager}{GenreManager}}\ genreManager;}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00026}00026\ }
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00030}00030\ \ \ \ \ \textcolor{keyword}{private}\ \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_artist_manager}{ArtistManager}}\ artistManager;}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00031}00031\ }
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00035}00035\ \ \ \ \ \textcolor{keyword}{private}\ \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_song_manager}{SongManager}}\ songManager;}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00036}00036\ }
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00040}00040\ \ \ \ \ \textcolor{keyword}{private}\ \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_playlist_manager}{PlaylistManager}}\ playlistManager;}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00041}00041\ }
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00050}00050\ \ \ \ \ \textcolor{keyword}{public}\ AdminMenu(\mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_genre_manager}{GenreManager}}\ genreManager,\ \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_artist_manager}{ArtistManager}}\ artistManager,\ \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_song_manager}{SongManager}}\ songManager,\ \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_playlist_manager}{PlaylistManager}}\ playlistManager)\ \{}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00051}00051\ \ \ \ \ \ \ \ \ getContentPane().setBackground(Color.BLACK);}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00052}00052\ \ \ \ \ \ \ \ \ this.genreManager\ =\ genreManager;}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00053}00053\ \ \ \ \ \ \ \ \ this.artistManager\ =\ artistManager;}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00054}00054\ \ \ \ \ \ \ \ \ this.songManager\ =\ songManager;}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00055}00055\ \ \ \ \ \ \ \ \ this.playlistManager\ =\ playlistManager;}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00056}00056\ }
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00057}00057\ \ \ \ \ \ \ \ \ setTitle(\textcolor{stringliteral}{"{}Music\ Manager"{}});}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00058}00058\ \ \ \ \ \ \ \ \ setSize(760,\ 550);\ \textcolor{comment}{//\ Increased\ size}}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00059}00059\ \ \ \ \ \ \ \ \ setDefaultCloseOperation(JFrame.EXIT\_ON\_CLOSE);}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00060}00060\ }
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00064}00064\ \ \ \ \ \ \ \ \ JButton\ manageSongsButton\ =\ \textcolor{keyword}{new}\ JButton(\textcolor{stringliteral}{"{}Manage\ Songs"{}});}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00065}00065\ \ \ \ \ \ \ \ \ manageSongsButton.setFont(\textcolor{keyword}{new}\ Font(\textcolor{stringliteral}{"{}Bookman\ Old\ Style"{}},\ Font.BOLD,\ 16));}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00066}00066\ \ \ \ \ \ \ \ \ manageSongsButton.setBackground(\textcolor{keyword}{new}\ Color(216,\ 191,\ 216));}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00067}00067\ \ \ \ \ \ \ \ \ manageSongsButton.setBorderPainted(\textcolor{keyword}{false});}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00068}00068\ \ \ \ \ \ \ \ \ manageSongsButton.setBounds(442,\ 181,\ 282,\ 42);}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00069}00069\ \ \ \ \ \ \ \ \ manageSongsButton.addActionListener(e\ -\/>\ \textcolor{keyword}{new}\ SongManagerGUI(songManager,\ artistManager,\ genreManager));}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00070}00070\ }
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00074}00074\ \ \ \ \ \ \ \ \ JButton\ manageArtistsButton\ =\ \textcolor{keyword}{new}\ JButton(\textcolor{stringliteral}{"{}Manage\ Artists"{}});}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00075}00075\ \ \ \ \ \ \ \ \ manageArtistsButton.setFont(\textcolor{keyword}{new}\ Font(\textcolor{stringliteral}{"{}Bookman\ Old\ Style"{}},\ Font.BOLD,\ 16));}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00076}00076\ \ \ \ \ \ \ \ \ manageArtistsButton.setBackground(\textcolor{keyword}{new}\ Color(216,\ 191,\ 216));}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00077}00077\ \ \ \ \ \ \ \ \ manageArtistsButton.setBorderPainted(\textcolor{keyword}{false});}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00078}00078\ \ \ \ \ \ \ \ \ manageArtistsButton.setBounds(442,\ 287,\ 282,\ 42);}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00079}00079\ \ \ \ \ \ \ \ \ manageArtistsButton.addActionListener(e\ -\/>\ \textcolor{keyword}{new}\ ArtistManagerGUI(artistManager));}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00080}00080\ }
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00084}00084\ \ \ \ \ \ \ \ \ JButton\ manageGenresButton\ =\ \textcolor{keyword}{new}\ JButton(\textcolor{stringliteral}{"{}Manage\ Genres"{}});}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00085}00085\ \ \ \ \ \ \ \ \ manageGenresButton.setFont(\textcolor{keyword}{new}\ Font(\textcolor{stringliteral}{"{}Bookman\ Old\ Style"{}},\ Font.BOLD,\ 16));}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00086}00086\ \ \ \ \ \ \ \ \ manageGenresButton.setBackground(\textcolor{keyword}{new}\ Color(216,\ 191,\ 216));}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00087}00087\ \ \ \ \ \ \ \ \ manageGenresButton.setBorderPainted(\textcolor{keyword}{false});}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00088}00088\ \ \ \ \ \ \ \ \ manageGenresButton.setBounds(442,\ 234,\ 282,\ 42);}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00089}00089\ \ \ \ \ \ \ \ \ manageGenresButton.addActionListener(e\ -\/>\ \textcolor{keyword}{new}\ GenreManagerGUI(genreManager));}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00090}00090\ }
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00094}00094\ \ \ \ \ \ \ \ \ JButton\ managePlaylistsButton\ =\ \textcolor{keyword}{new}\ JButton(\textcolor{stringliteral}{"{}Manage\ Playlists"{}});}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00095}00095\ \ \ \ \ \ \ \ \ managePlaylistsButton.setFont(\textcolor{keyword}{new}\ Font(\textcolor{stringliteral}{"{}Bookman\ Old\ Style"{}},\ Font.BOLD,\ 16));}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00096}00096\ \ \ \ \ \ \ \ \ managePlaylistsButton.setBackground(\textcolor{keyword}{new}\ Color(216,\ 191,\ 216));}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00097}00097\ \ \ \ \ \ \ \ \ managePlaylistsButton.setBorderPainted(\textcolor{keyword}{false});}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00098}00098\ \ \ \ \ \ \ \ \ managePlaylistsButton.setBounds(442,\ 128,\ 282,\ 42);}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00099}00099\ \ \ \ \ \ \ \ \ managePlaylistsButton.addActionListener(e\ -\/>\ \textcolor{keyword}{new}\ PlaylistMenu(playlistManager,\ songManager));}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00100}00100\ }
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00104}00104\ \ \ \ \ \ \ \ \ JButton\ searchMenuButton\ =\ \textcolor{keyword}{new}\ JButton(\textcolor{stringliteral}{"{}Search\ Songs"{}});}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00105}00105\ \ \ \ \ \ \ \ \ searchMenuButton.setFont(\textcolor{keyword}{new}\ Font(\textcolor{stringliteral}{"{}Bookman\ Old\ Style"{}},\ Font.BOLD,\ 16));}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00106}00106\ \ \ \ \ \ \ \ \ searchMenuButton.setBackground(\textcolor{keyword}{new}\ Color(216,\ 191,\ 216));}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00107}00107\ \ \ \ \ \ \ \ \ searchMenuButton.setBorderPainted(\textcolor{keyword}{false});}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00108}00108\ \ \ \ \ \ \ \ \ searchMenuButton.setBounds(442,\ 75,\ 282,\ 42);}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00109}00109\ \ \ \ \ \ \ \ \ searchMenuButton.addActionListener(e\ -\/>\ \textcolor{keyword}{new}\ SearchMenu(songManager,\ playlistManager));}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00110}00110\ }
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00114}00114\ \ \ \ \ \ \ \ \ JButton\ popularSongsButton\ =\ \textcolor{keyword}{new}\ JButton(\textcolor{stringliteral}{"{}Popular\ Songs"{}});}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00115}00115\ \ \ \ \ \ \ \ \ popularSongsButton.setFont(\textcolor{keyword}{new}\ Font(\textcolor{stringliteral}{"{}Bookman\ Old\ Style"{}},\ Font.BOLD,\ 16));}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00116}00116\ \ \ \ \ \ \ \ \ popularSongsButton.setBackground(\textcolor{keyword}{new}\ Color(216,\ 191,\ 216));}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00117}00117\ \ \ \ \ \ \ \ \ popularSongsButton.setBorderPainted(\textcolor{keyword}{false});}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00118}00118\ \ \ \ \ \ \ \ \ popularSongsButton.setBounds(442,\ 22,\ 282,\ 42);}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00119}00119\ \ \ \ \ \ \ \ \ popularSongsButton.addActionListener(e\ -\/>\ \textcolor{keyword}{new}\ PopularSongsMenu(songManager));}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00120}00120\ }
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00124}00124\ \ \ \ \ \ \ \ \ JButton\ relationshipsButton\ =\ \textcolor{keyword}{new}\ JButton(\textcolor{stringliteral}{"{}Manage\ Relationships"{}});}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00125}00125\ \ \ \ \ \ \ \ \ relationshipsButton.setFont(\textcolor{keyword}{new}\ Font(\textcolor{stringliteral}{"{}Bookman\ Old\ Style"{}},\ Font.BOLD,\ 16));}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00126}00126\ \ \ \ \ \ \ \ \ relationshipsButton.setBackground(\textcolor{keyword}{new}\ Color(216,\ 191,\ 216));}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00127}00127\ \ \ \ \ \ \ \ \ relationshipsButton.setBorderPainted(\textcolor{keyword}{false});}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00128}00128\ \ \ \ \ \ \ \ \ relationshipsButton.setBounds(442,\ 340,\ 282,\ 42);}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00129}00129\ \ \ \ \ \ \ \ \ relationshipsButton.addActionListener(e\ -\/>\ \textcolor{keyword}{new}\ RelationshipsManagerGUI(artistManager));}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00130}00130\ }
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00134}00134\ \ \ \ \ \ \ \ \ JButton\ traversalButton\ =\ \textcolor{keyword}{new}\ JButton(\textcolor{stringliteral}{"{}Artist\ Relationships\ "{}});}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00135}00135\ \ \ \ \ \ \ \ \ traversalButton.setFont(\textcolor{keyword}{new}\ Font(\textcolor{stringliteral}{"{}Bookman\ Old\ Style"{}},\ Font.BOLD,\ 16));}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00136}00136\ \ \ \ \ \ \ \ \ traversalButton.setBackground(\textcolor{keyword}{new}\ Color(216,\ 191,\ 216));}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00137}00137\ \ \ \ \ \ \ \ \ traversalButton.setBorderPainted(\textcolor{keyword}{false});}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00138}00138\ \ \ \ \ \ \ \ \ traversalButton.setBounds(442,\ 393,\ 282,\ 42);}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00139}00139\ \ \ \ \ \ \ \ \ traversalButton.addActionListener(e\ -\/>\ \textcolor{keyword}{new}\ GraphTraversalGUI(artistManager));}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00140}00140\ }
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00144}00144\ \ \ \ \ \ \ \ \ JButton\ connectedComponentsButton\ =\ \textcolor{keyword}{new}\ JButton(\textcolor{stringliteral}{"{}Connected\ Components"{}});}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00145}00145\ \ \ \ \ \ \ \ \ connectedComponentsButton.setFont(\textcolor{keyword}{new}\ Font(\textcolor{stringliteral}{"{}Bookman\ Old\ Style"{}},\ Font.BOLD,\ 16));}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00146}00146\ \ \ \ \ \ \ \ \ connectedComponentsButton.setBackground(\textcolor{keyword}{new}\ Color(216,\ 191,\ 216));}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00147}00147\ \ \ \ \ \ \ \ \ connectedComponentsButton.setBorderPainted(\textcolor{keyword}{false});}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00148}00148\ \ \ \ \ \ \ \ \ connectedComponentsButton.setBounds(442,\ 446,\ 282,\ 42);}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00149}00149\ \ \ \ \ \ \ \ \ connectedComponentsButton.addActionListener(e\ -\/>\ \textcolor{keyword}{new}\ ConnectedComponentsMenu(artistManager));}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00150}00150\ }
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00154}00154\ \ \ \ \ \ \ \ \ JButton\ compressionButton\ =\ \textcolor{keyword}{new}\ JButton(\textcolor{stringliteral}{"{}Huffman\ Coding"{}});}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00155}00155\ \ \ \ \ \ \ \ \ compressionButton.addActionListener(e\ -\/>\ \textcolor{keyword}{new}\ HuffmanCodingGUI(songManager));}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00156}00156\ }
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00160}00160\ \ \ \ \ \ \ \ \ JButton\ addArtistButton\ =\ \textcolor{keyword}{new}\ JButton(\textcolor{stringliteral}{"{}Add\ Artist"{}});}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00161}00161\ \ \ \ \ \ \ \ \ addArtistButton.addActionListener(e\ -\/>\ addArtist());}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00162}00162\ }
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00166}00166\ \ \ \ \ \ \ \ \ JButton\ addGenreButton\ =\ \textcolor{keyword}{new}\ JButton(\textcolor{stringliteral}{"{}Add\ Genre"{}});}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00167}00167\ \ \ \ \ \ \ \ \ addGenreButton.addActionListener(e\ -\/>\ addGenre());}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00168}00168\ }
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00172}00172\ \ \ \ \ \ \ \ \ JButton\ exitButton\ =\ \textcolor{keyword}{new}\ JButton(\textcolor{stringliteral}{"{}Exit"{}});}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00173}00173\ \ \ \ \ \ \ \ \ exitButton.setFont(\textcolor{keyword}{new}\ Font(\textcolor{stringliteral}{"{}Bookman\ Old\ Style"{}},\ Font.BOLD,\ 16));}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00174}00174\ \ \ \ \ \ \ \ \ exitButton.setBackground(\textcolor{keyword}{new}\ Color(204,\ 153,\ 153));}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00175}00175\ \ \ \ \ \ \ \ \ exitButton.setBorderPainted(\textcolor{keyword}{false});}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00176}00176\ \ \ \ \ \ \ \ \ exitButton.setBounds(139,\ 450,\ 171,\ 29);}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00177}00177\ \ \ \ \ \ \ \ \ exitButton.addActionListener(e\ -\/>\ System.exit(0));}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00178}00178\ \ \ \ \ \ \ \ \ getContentPane().setLayout(\textcolor{keyword}{null});}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00179}00179\ }
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00180}00180\ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ Adding\ buttons\ to\ the\ content\ pane}}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00181}00181\ \ \ \ \ \ \ \ \ getContentPane().add(manageSongsButton);}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00182}00182\ \ \ \ \ \ \ \ \ getContentPane().add(manageArtistsButton);}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00183}00183\ \ \ \ \ \ \ \ \ getContentPane().add(manageGenresButton);}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00184}00184\ \ \ \ \ \ \ \ \ getContentPane().add(managePlaylistsButton);}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00185}00185\ \ \ \ \ \ \ \ \ getContentPane().add(searchMenuButton);}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00186}00186\ \ \ \ \ \ \ \ \ getContentPane().add(popularSongsButton);}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00187}00187\ \ \ \ \ \ \ \ \ getContentPane().add(relationshipsButton);}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00188}00188\ \ \ \ \ \ \ \ \ getContentPane().add(traversalButton);}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00189}00189\ \ \ \ \ \ \ \ \ getContentPane().add(connectedComponentsButton);}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00190}00190\ \ \ \ \ \ \ \ \ getContentPane().add(exitButton);}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00191}00191\ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00195}00195\ \ \ \ \ \ \ \ \ JLabel\ lblNewLabel\ =\ \textcolor{keyword}{new}\ JLabel();}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00196}00196\ \ \ \ \ \ \ \ \ lblNewLabel.setIcon(\textcolor{keyword}{new}\ ImageIcon(getClass().getResource(\textcolor{stringliteral}{"{}/assets/valar.JPG"{}})));}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00197}00197\ \ \ \ \ \ \ \ \ lblNewLabel.setBounds(10,\ 11,\ 422,\ 439);}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00198}00198\ \ \ \ \ \ \ \ \ getContentPane().add(lblNewLabel);}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00199}00199\ }
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00200}00200\ \ \ \ \ \ \ \ \ setVisible(\textcolor{keyword}{true});}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00201}00201\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00202}00202\ }
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00209}00209\ \ \ \ \ \textcolor{keyword}{private}\ \textcolor{keywordtype}{void}\ addArtist()\ \{}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00210}00210\ \ \ \ \ \ \ \ \ JTextField\ nameField\ =\ \textcolor{keyword}{new}\ JTextField();}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00211}00211\ }
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00212}00212\ \ \ \ \ \ \ \ \ Object[]\ message\ =\ \{}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00213}00213\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{stringliteral}{"{}Artist\ Name:"{}},\ nameField}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00214}00214\ \ \ \ \ \ \ \ \ \};}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00215}00215\ }
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00216}00216\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ option\ =\ JOptionPane.showConfirmDialog(\textcolor{keyword}{this},\ message,\ \textcolor{stringliteral}{"{}Add\ New\ Artist"{}},\ JOptionPane.OK\_CANCEL\_OPTION);}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00217}00217\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (option\ ==\ JOptionPane.OK\_OPTION)\ \{}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00218}00218\ \ \ \ \ \ \ \ \ \ \ \ \ String\ name\ =\ nameField.getText().trim();}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00219}00219\ }
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00220}00220\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (name.isEmpty())\ \{}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00221}00221\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ JOptionPane.showMessageDialog(\textcolor{keyword}{this},\ \textcolor{stringliteral}{"{}Artist\ name\ must\ be\ filled."{}});}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00222}00222\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return};}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00223}00223\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00224}00224\ }
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00225}00225\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (artistManager.\mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_ab79f4c8806bcb5f2518f527c0ec91a42}{addArtist}}(name))\ \{}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00226}00226\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ JOptionPane.showMessageDialog(\textcolor{keyword}{this},\ \textcolor{stringliteral}{"{}Artist\ added\ successfully."{}});}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00227}00227\ \ \ \ \ \ \ \ \ \ \ \ \ \}\ \textcolor{keywordflow}{else}\ \{}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00228}00228\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ JOptionPane.showMessageDialog(\textcolor{keyword}{this},\ \textcolor{stringliteral}{"{}Artist\ already\ exists\ or\ invalid\ name."{}});}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00229}00229\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00230}00230\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00231}00231\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00232}00232\ }
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00239}00239\ \ \ \ \ \textcolor{keyword}{private}\ \textcolor{keywordtype}{void}\ addGenre()\ \{}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00240}00240\ \ \ \ \ \ \ \ \ JTextField\ nameField\ =\ \textcolor{keyword}{new}\ JTextField();}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00241}00241\ }
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00242}00242\ \ \ \ \ \ \ \ \ Object[]\ message\ =\ \{}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00243}00243\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{stringliteral}{"{}Genre\ Name:"{}},\ nameField}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00244}00244\ \ \ \ \ \ \ \ \ \};}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00245}00245\ }
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00246}00246\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ option\ =\ JOptionPane.showConfirmDialog(\textcolor{keyword}{this},\ message,\ \textcolor{stringliteral}{"{}Add\ New\ Genre"{}},\ JOptionPane.OK\_CANCEL\_OPTION);}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00247}00247\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (option\ ==\ JOptionPane.OK\_OPTION)\ \{}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00248}00248\ \ \ \ \ \ \ \ \ \ \ \ \ String\ name\ =\ nameField.getText().trim();}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00249}00249\ }
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00250}00250\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (name.isEmpty())\ \{}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00251}00251\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ JOptionPane.showMessageDialog(\textcolor{keyword}{this},\ \textcolor{stringliteral}{"{}Genre\ name\ must\ be\ filled."{}});}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00252}00252\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return};}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00253}00253\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00254}00254\ }
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00255}00255\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (genreManager.\mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_genre_manager_ade6b60ac4d4f7475862950839cf49871}{addGenre}}(name))\ \{}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00256}00256\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ JOptionPane.showMessageDialog(\textcolor{keyword}{this},\ \textcolor{stringliteral}{"{}Genre\ added\ successfully."{}});}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00257}00257\ \ \ \ \ \ \ \ \ \ \ \ \ \}\ \textcolor{keywordflow}{else}\ \{}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00258}00258\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ JOptionPane.showMessageDialog(\textcolor{keyword}{this},\ \textcolor{stringliteral}{"{}Genre\ already\ exists\ or\ invalid\ name."{}});}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00259}00259\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00260}00260\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00261}00261\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_admin_menu_8java_source_l00262}00262\ \}}
+
+\end{DoxyCode}

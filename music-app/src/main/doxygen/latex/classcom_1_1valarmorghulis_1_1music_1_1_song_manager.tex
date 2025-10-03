@@ -1,0 +1,404 @@
+\doxysection{com.\+valarmorghulis.\+music.\+Song\+Manager Class Reference}
+\hypertarget{classcom_1_1valarmorghulis_1_1music_1_1_song_manager}{}\label{classcom_1_1valarmorghulis_1_1music_1_1_song_manager}\index{com.valarmorghulis.music.SongManager@{com.valarmorghulis.music.SongManager}}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_song_manager_a5beff766a253679d8c3bc4854619d013}{Song\+Manager}} ()
+\begin{DoxyCompactList}\small\item\em Constructs the \doxylink{classcom_1_1valarmorghulis_1_1music_1_1_song_manager}{Song\+Manager} and initializes the song table by loading existing songs. \end{DoxyCompactList}\item 
+boolean \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_song_manager_adb684a6d184d36abad60855198f5c897}{add\+Song}} (\mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_song}{Song}} song)
+\begin{DoxyCompactList}\small\item\em Adds a new song to the song table. \end{DoxyCompactList}\item 
+boolean \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_song_manager_a62c4c0882e0e9bb3a77f124b9d6b423f}{remove\+Song}} (String song\+Name)
+\begin{DoxyCompactList}\small\item\em Removes an existing song from the song table. \end{DoxyCompactList}\item 
+boolean \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_song_manager_a6899cb3f9d1ecf0565f59792db295d64}{update\+Song}} (String old\+Song\+Name, \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_song}{Song}} updated\+Song)
+\begin{DoxyCompactList}\small\item\em Updates the details of an existing song. \end{DoxyCompactList}\item 
+boolean \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_song_manager_ab4a7ffe5f7f457a12459a931f83c2d1f}{play\+Song}} (String song\+Name)
+\begin{DoxyCompactList}\small\item\em Plays the specified song by incrementing its play count. \end{DoxyCompactList}\item 
+Collection$<$ \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_song}{Song}} $>$ \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_song_manager_a8de373ec15e510be3a5808906b7f3aa3}{get\+All\+Songs}} ()
+\begin{DoxyCompactList}\small\item\em Retrieves all songs from the song table. \end{DoxyCompactList}\item 
+byte\mbox{[}$\,$\mbox{]} \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_song_manager_a24a4c17f6fe1728dae8876ecc5b0caf3}{compress\+Song\+Name}} (String song\+Name)  throws IOException 
+\begin{DoxyCompactList}\small\item\em Compresses the song name using Huffman coding. \end{DoxyCompactList}\item 
+String \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_song_manager_ab51695c402186333e0dcca1aad38a86a}{decompress\+Song\+Name}} (byte\mbox{[}$\,$\mbox{]} compressed\+Data)  throws IOException 
+\begin{DoxyCompactList}\small\item\em Decompresses the song name using Huffman coding. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_song_manager_a247c5537ade365644a6f3f3f142ca82a}{save\+Compressed\+Songs}} ()
+\begin{DoxyCompactList}\small\item\em Saves songs with compressed song names to the persistent storage. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_song_manager_af7733bb0af3d320c37ff6b40960503f3}{load\+Compressed\+Songs}} ()
+\begin{DoxyCompactList}\small\item\em Loads songs with decompressed song names from the persistent storage. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+
+
+Definition at line \mbox{\hyperlink{_song_manager_8java_source_l00011}{11}} of file \mbox{\hyperlink{_song_manager_8java_source}{Song\+Manager.\+java}}.
+
+
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{classcom_1_1valarmorghulis_1_1music_1_1_song_manager_a5beff766a253679d8c3bc4854619d013}\index{com.valarmorghulis.music.SongManager@{com.valarmorghulis.music.SongManager}!SongManager@{SongManager}}
+\index{SongManager@{SongManager}!com.valarmorghulis.music.SongManager@{com.valarmorghulis.music.SongManager}}
+\doxysubsubsection{\texorpdfstring{SongManager()}{SongManager()}}
+{\footnotesize\ttfamily \label{classcom_1_1valarmorghulis_1_1music_1_1_song_manager_a5beff766a253679d8c3bc4854619d013} 
+com.\+valarmorghulis.\+music.\+Song\+Manager.\+Song\+Manager (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Constructs the \doxylink{classcom_1_1valarmorghulis_1_1music_1_1_song_manager}{Song\+Manager} and initializes the song table by loading existing songs. 
+
+
+
+Definition at line \mbox{\hyperlink{_song_manager_8java_source_l00035}{35}} of file \mbox{\hyperlink{_song_manager_8java_source}{Song\+Manager.\+java}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00035\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00036\ \ \ \ \ \ \ \ \ compressionManager\ =\ \textcolor{keyword}{new}\ CompressionManager();}
+\DoxyCodeLine{00037\ \ \ \ \ \ \ \ \ songTable\ =\ loadSongs();}
+\DoxyCodeLine{00038\ \ \ \ \ \}}
+
+\end{DoxyCode}
+
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classcom_1_1valarmorghulis_1_1music_1_1_song_manager_adb684a6d184d36abad60855198f5c897}\index{com.valarmorghulis.music.SongManager@{com.valarmorghulis.music.SongManager}!addSong@{addSong}}
+\index{addSong@{addSong}!com.valarmorghulis.music.SongManager@{com.valarmorghulis.music.SongManager}}
+\doxysubsubsection{\texorpdfstring{addSong()}{addSong()}}
+{\footnotesize\ttfamily \label{classcom_1_1valarmorghulis_1_1music_1_1_song_manager_adb684a6d184d36abad60855198f5c897} 
+boolean com.\+valarmorghulis.\+music.\+Song\+Manager.\+add\+Song (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_song}{Song}}}]{song}{}\end{DoxyParamCaption})}
+
+
+
+Adds a new song to the song table. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em song} & The {\ttfamily \doxylink{classcom_1_1valarmorghulis_1_1music_1_1_song}{Song}} object to be added. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+{\ttfamily true} if the song was added successfully; {\ttfamily false} if the song already exists. 
+\end{DoxyReturn}
+
+
+Definition at line \mbox{\hyperlink{_song_manager_8java_source_l00079}{79}} of file \mbox{\hyperlink{_song_manager_8java_source}{Song\+Manager.\+java}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00079\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00080\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (songTable.get(song.getSongName().toLowerCase())\ !=\ \textcolor{keyword}{null})\ \{}
+\DoxyCodeLine{00081\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \textcolor{keyword}{false};\ \textcolor{comment}{//\ Şarkı\ zaten\ var}}
+\DoxyCodeLine{00082\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00083\ \ \ \ \ \ \ \ \ songTable.put(song.getSongName().toLowerCase(),\ song);}
+\DoxyCodeLine{00084\ \ \ \ \ \ \ \ \ saveSongs();}
+\DoxyCodeLine{00085\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \textcolor{keyword}{true};}
+\DoxyCodeLine{00086\ \ \ \ \ \}}
+
+\end{DoxyCode}
+
+
+References \mbox{\hyperlink{_hash_table_8java_source_l00123}{com.\+valarmorghulis.\+music.\+Hash\+Table$<$ K, V $>$.\+get()}}, \mbox{\hyperlink{_song_8java_source_l00075}{com.\+valarmorghulis.\+music.\+Song.\+get\+Song\+Name()}}, and \mbox{\hyperlink{_hash_table_8java_source_l00100}{com.\+valarmorghulis.\+music.\+Hash\+Table$<$ K, V $>$.\+put()}}.
+
+\Hypertarget{classcom_1_1valarmorghulis_1_1music_1_1_song_manager_a24a4c17f6fe1728dae8876ecc5b0caf3}\index{com.valarmorghulis.music.SongManager@{com.valarmorghulis.music.SongManager}!compressSongName@{compressSongName}}
+\index{compressSongName@{compressSongName}!com.valarmorghulis.music.SongManager@{com.valarmorghulis.music.SongManager}}
+\doxysubsubsection{\texorpdfstring{compressSongName()}{compressSongName()}}
+{\footnotesize\ttfamily \label{classcom_1_1valarmorghulis_1_1music_1_1_song_manager_a24a4c17f6fe1728dae8876ecc5b0caf3} 
+byte\mbox{[}$\,$\mbox{]} com.\+valarmorghulis.\+music.\+Song\+Manager.\+compress\+Song\+Name (\begin{DoxyParamCaption}\item[{String}]{song\+Name}{}\end{DoxyParamCaption}) throws IOException}
+
+
+
+Compresses the song name using Huffman coding. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em song\+Name} & The name of the song to be compressed. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+A byte array representing the compressed song name. 
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em IOException} & If an I/O error occurs during compression. \\
+\hline
+\end{DoxyExceptions}
+
+
+Definition at line \mbox{\hyperlink{_song_manager_8java_source_l00146}{146}} of file \mbox{\hyperlink{_song_manager_8java_source}{Song\+Manager.\+java}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00146\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00147\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ compressionManager.\mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_compression_manager_a5c94dcba821ea410f6885a31be95f505}{compressText}}(songName);}
+\DoxyCodeLine{00148\ \ \ \ \ \}}
+
+\end{DoxyCode}
+
+
+References \mbox{\hyperlink{_compression_manager_8java_source_l00030}{com.\+valarmorghulis.\+music.\+Compression\+Manager.\+compress\+Text()}}.
+
+\Hypertarget{classcom_1_1valarmorghulis_1_1music_1_1_song_manager_ab51695c402186333e0dcca1aad38a86a}\index{com.valarmorghulis.music.SongManager@{com.valarmorghulis.music.SongManager}!decompressSongName@{decompressSongName}}
+\index{decompressSongName@{decompressSongName}!com.valarmorghulis.music.SongManager@{com.valarmorghulis.music.SongManager}}
+\doxysubsubsection{\texorpdfstring{decompressSongName()}{decompressSongName()}}
+{\footnotesize\ttfamily \label{classcom_1_1valarmorghulis_1_1music_1_1_song_manager_ab51695c402186333e0dcca1aad38a86a} 
+String com.\+valarmorghulis.\+music.\+Song\+Manager.\+decompress\+Song\+Name (\begin{DoxyParamCaption}\item[{byte\mbox{[}$\,$\mbox{]}}]{compressed\+Data}{}\end{DoxyParamCaption}) throws IOException}
+
+
+
+Decompresses the song name using Huffman coding. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em compressed\+Data} & The byte array representing the compressed song name. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+The decompressed song name as a {\ttfamily \doxylink{}{String}}. 
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em IOException} & If an I/O error occurs during decompression. \\
+\hline
+\end{DoxyExceptions}
+
+
+Definition at line \mbox{\hyperlink{_song_manager_8java_source_l00156}{156}} of file \mbox{\hyperlink{_song_manager_8java_source}{Song\+Manager.\+java}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00156\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00157\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ compressionManager.\mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_compression_manager_a4c73d66354bdfdb397b2fb19ea103be4}{decompressText}}(compressedData);}
+\DoxyCodeLine{00158\ \ \ \ \ \}}
+
+\end{DoxyCode}
+
+
+References \mbox{\hyperlink{_compression_manager_8java_source_l00051}{com.\+valarmorghulis.\+music.\+Compression\+Manager.\+decompress\+Text()}}.
+
+\Hypertarget{classcom_1_1valarmorghulis_1_1music_1_1_song_manager_a8de373ec15e510be3a5808906b7f3aa3}\index{com.valarmorghulis.music.SongManager@{com.valarmorghulis.music.SongManager}!getAllSongs@{getAllSongs}}
+\index{getAllSongs@{getAllSongs}!com.valarmorghulis.music.SongManager@{com.valarmorghulis.music.SongManager}}
+\doxysubsubsection{\texorpdfstring{getAllSongs()}{getAllSongs()}}
+{\footnotesize\ttfamily \label{classcom_1_1valarmorghulis_1_1music_1_1_song_manager_a8de373ec15e510be3a5808906b7f3aa3} 
+Collection$<$ \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_song}{Song}} $>$ com.\+valarmorghulis.\+music.\+Song\+Manager.\+get\+All\+Songs (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Retrieves all songs from the song table. 
+
+\begin{DoxyReturn}{Returns}
+A {\ttfamily \doxylink{}{Collection}} of {\ttfamily \doxylink{classcom_1_1valarmorghulis_1_1music_1_1_song}{Song}} objects representing all songs. 
+\end{DoxyReturn}
+
+
+Definition at line \mbox{\hyperlink{_song_manager_8java_source_l00136}{136}} of file \mbox{\hyperlink{_song_manager_8java_source}{Song\+Manager.\+java}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00136\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00137\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ songTable.values();}
+\DoxyCodeLine{00138\ \ \ \ \ \}}
+
+\end{DoxyCode}
+
+
+References \mbox{\hyperlink{_hash_table_8java_source_l00196}{com.\+valarmorghulis.\+music.\+Hash\+Table$<$ K, V $>$.\+values()}}.
+
+\Hypertarget{classcom_1_1valarmorghulis_1_1music_1_1_song_manager_af7733bb0af3d320c37ff6b40960503f3}\index{com.valarmorghulis.music.SongManager@{com.valarmorghulis.music.SongManager}!loadCompressedSongs@{loadCompressedSongs}}
+\index{loadCompressedSongs@{loadCompressedSongs}!com.valarmorghulis.music.SongManager@{com.valarmorghulis.music.SongManager}}
+\doxysubsubsection{\texorpdfstring{loadCompressedSongs()}{loadCompressedSongs()}}
+{\footnotesize\ttfamily \label{classcom_1_1valarmorghulis_1_1music_1_1_song_manager_af7733bb0af3d320c37ff6b40960503f3} 
+void com.\+valarmorghulis.\+music.\+Song\+Manager.\+load\+Compressed\+Songs (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Loads songs with decompressed song names from the persistent storage. 
+
+This method reads compressed song names from the song file, decompresses them using {\ttfamily \doxylink{classcom_1_1valarmorghulis_1_1music_1_1_compression_manager_a4c73d66354bdfdb397b2fb19ea103be4}{Compression\+Manager\#decompress\+Text(byte\mbox{[}$\,$\mbox{]})}}, and updates the song table accordingly. 
+
+Definition at line \mbox{\hyperlink{_song_manager_8java_source_l00182}{182}} of file \mbox{\hyperlink{_song_manager_8java_source}{Song\+Manager.\+java}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00182\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00183\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{try}\ (ObjectInputStream\ ois\ =\ \textcolor{keyword}{new}\ ObjectInputStream(\textcolor{keyword}{new}\ FileInputStream(SONG\_FILE)))\ \{}
+\DoxyCodeLine{00184\ \ \ \ \ \ \ \ \ \ \ \ \ Object\ obj\ =\ ois.readObject();}
+\DoxyCodeLine{00185\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ Java\ 16\ 'Type\ Pattern'\ yerine\ klasik\ instanceof\ kullanımı}}
+\DoxyCodeLine{00186\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (obj\ instanceof\ HashTable<?,\ ?>)\ \{}
+\DoxyCodeLine{00187\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ HashTable<String,\ byte[]>\ compressedTable\ =\ (HashTable<String,\ byte[]>)\ obj;}
+\DoxyCodeLine{00188\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{for}\ (String\ key\ :\ compressedTable.keys())\ \{}
+\DoxyCodeLine{00189\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{byte}[]\ compressedName\ =\ compressedTable.get(key);}
+\DoxyCodeLine{00190\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ String\ decompressedName\ =\ compressionManager.\mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_compression_manager_a4c73d66354bdfdb397b2fb19ea103be4}{decompressText}}(compressedName);}
+\DoxyCodeLine{00191\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ Song\ song\ =\ songTable.get(key);}
+\DoxyCodeLine{00192\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (song\ !=\ \textcolor{keyword}{null})\ \{}
+\DoxyCodeLine{00193\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ song.setSongName(decompressedName);}
+\DoxyCodeLine{00194\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00195\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00196\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00197\ \ \ \ \ \ \ \ \ \}\ \textcolor{keywordflow}{catch}\ (FileNotFoundException\ e)\ \{}
+\DoxyCodeLine{00198\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ Dosya\ yoksa,\ boş\ bir\ tablo\ oluştur}}
+\DoxyCodeLine{00199\ \ \ \ \ \ \ \ \ \ \ \ \ songTable\ =\ \textcolor{keyword}{new}\ HashTable<>(tableSize);}
+\DoxyCodeLine{00200\ \ \ \ \ \ \ \ \ \}\ \textcolor{keywordflow}{catch}\ (IOException\ |\ ClassNotFoundException\ e)\ \{}
+\DoxyCodeLine{00201\ \ \ \ \ \ \ \ \ \ \ \ \ e.printStackTrace();}
+\DoxyCodeLine{00202\ \ \ \ \ \ \ \ \ \ \ \ \ songTable\ =\ \textcolor{keyword}{new}\ HashTable<>(tableSize);}
+\DoxyCodeLine{00203\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00204\ \ \ \ \ \}}
+
+\end{DoxyCode}
+
+
+References \mbox{\hyperlink{_compression_manager_8java_source_l00051}{com.\+valarmorghulis.\+music.\+Compression\+Manager.\+decompress\+Text()}}, \mbox{\hyperlink{_hash_table_8java_source_l00123}{com.\+valarmorghulis.\+music.\+Hash\+Table$<$ K, V $>$.\+get()}}, \mbox{\hyperlink{_hash_table_8java_source_l00181}{com.\+valarmorghulis.\+music.\+Hash\+Table$<$ K, V $>$.\+keys()}}, and \mbox{\hyperlink{_song_8java_source_l00120}{com.\+valarmorghulis.\+music.\+Song.\+set\+Song\+Name()}}.
+
+\Hypertarget{classcom_1_1valarmorghulis_1_1music_1_1_song_manager_ab4a7ffe5f7f457a12459a931f83c2d1f}\index{com.valarmorghulis.music.SongManager@{com.valarmorghulis.music.SongManager}!playSong@{playSong}}
+\index{playSong@{playSong}!com.valarmorghulis.music.SongManager@{com.valarmorghulis.music.SongManager}}
+\doxysubsubsection{\texorpdfstring{playSong()}{playSong()}}
+{\footnotesize\ttfamily \label{classcom_1_1valarmorghulis_1_1music_1_1_song_manager_ab4a7ffe5f7f457a12459a931f83c2d1f} 
+boolean com.\+valarmorghulis.\+music.\+Song\+Manager.\+play\+Song (\begin{DoxyParamCaption}\item[{String}]{song\+Name}{}\end{DoxyParamCaption})}
+
+
+
+Plays the specified song by incrementing its play count. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em song\+Name} & The name of the song to be played. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+{\ttfamily true} if the song exists and was played successfully; {\ttfamily false} otherwise. 
+\end{DoxyReturn}
+
+
+Definition at line \mbox{\hyperlink{_song_manager_8java_source_l00122}{122}} of file \mbox{\hyperlink{_song_manager_8java_source}{Song\+Manager.\+java}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00122\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00123\ \ \ \ \ \ \ \ \ Song\ song\ =\ songTable.get(songName.toLowerCase());}
+\DoxyCodeLine{00124\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (song\ !=\ \textcolor{keyword}{null})\ \{}
+\DoxyCodeLine{00125\ \ \ \ \ \ \ \ \ \ \ \ \ song.incrementPlayCount();}
+\DoxyCodeLine{00126\ \ \ \ \ \ \ \ \ \ \ \ \ saveSongs();}
+\DoxyCodeLine{00127\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \textcolor{keyword}{true};}
+\DoxyCodeLine{00128\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00129\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \textcolor{keyword}{false};}
+\DoxyCodeLine{00130\ \ \ \ \ \}}
+
+\end{DoxyCode}
+
+
+References \mbox{\hyperlink{_hash_table_8java_source_l00123}{com.\+valarmorghulis.\+music.\+Hash\+Table$<$ K, V $>$.\+get()}}, and \mbox{\hyperlink{_song_8java_source_l00154}{com.\+valarmorghulis.\+music.\+Song.\+increment\+Play\+Count()}}.
+
+\Hypertarget{classcom_1_1valarmorghulis_1_1music_1_1_song_manager_a62c4c0882e0e9bb3a77f124b9d6b423f}\index{com.valarmorghulis.music.SongManager@{com.valarmorghulis.music.SongManager}!removeSong@{removeSong}}
+\index{removeSong@{removeSong}!com.valarmorghulis.music.SongManager@{com.valarmorghulis.music.SongManager}}
+\doxysubsubsection{\texorpdfstring{removeSong()}{removeSong()}}
+{\footnotesize\ttfamily \label{classcom_1_1valarmorghulis_1_1music_1_1_song_manager_a62c4c0882e0e9bb3a77f124b9d6b423f} 
+boolean com.\+valarmorghulis.\+music.\+Song\+Manager.\+remove\+Song (\begin{DoxyParamCaption}\item[{String}]{song\+Name}{}\end{DoxyParamCaption})}
+
+
+
+Removes an existing song from the song table. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em song\+Name} & The name of the song to be removed. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+{\ttfamily true} if the song was removed successfully; {\ttfamily false} otherwise. 
+\end{DoxyReturn}
+
+
+Definition at line \mbox{\hyperlink{_song_manager_8java_source_l00093}{93}} of file \mbox{\hyperlink{_song_manager_8java_source}{Song\+Manager.\+java}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00093\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00094\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (songTable.remove(songName.toLowerCase()))\ \{}
+\DoxyCodeLine{00095\ \ \ \ \ \ \ \ \ \ \ \ \ saveSongs();}
+\DoxyCodeLine{00096\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \textcolor{keyword}{true};}
+\DoxyCodeLine{00097\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00098\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \textcolor{keyword}{false};}
+\DoxyCodeLine{00099\ \ \ \ \ \}}
+
+\end{DoxyCode}
+
+
+References \mbox{\hyperlink{_hash_table_8java_source_l00140}{com.\+valarmorghulis.\+music.\+Hash\+Table$<$ K, V $>$.\+remove()}}.
+
+\Hypertarget{classcom_1_1valarmorghulis_1_1music_1_1_song_manager_a247c5537ade365644a6f3f3f142ca82a}\index{com.valarmorghulis.music.SongManager@{com.valarmorghulis.music.SongManager}!saveCompressedSongs@{saveCompressedSongs}}
+\index{saveCompressedSongs@{saveCompressedSongs}!com.valarmorghulis.music.SongManager@{com.valarmorghulis.music.SongManager}}
+\doxysubsubsection{\texorpdfstring{saveCompressedSongs()}{saveCompressedSongs()}}
+{\footnotesize\ttfamily \label{classcom_1_1valarmorghulis_1_1music_1_1_song_manager_a247c5537ade365644a6f3f3f142ca82a} 
+void com.\+valarmorghulis.\+music.\+Song\+Manager.\+save\+Compressed\+Songs (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Saves songs with compressed song names to the persistent storage. 
+
+This method compresses the song names using {\ttfamily \doxylink{classcom_1_1valarmorghulis_1_1music_1_1_compression_manager_a5c94dcba821ea410f6885a31be95f505}{Compression\+Manager\#compress\+Text(\+String)}} and saves the compressed data to the song file. 
+
+Definition at line \mbox{\hyperlink{_song_manager_8java_source_l00164}{164}} of file \mbox{\hyperlink{_song_manager_8java_source}{Song\+Manager.\+java}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00164\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00165\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{try}\ (ObjectOutputStream\ oos\ =\ \textcolor{keyword}{new}\ ObjectOutputStream(\textcolor{keyword}{new}\ FileOutputStream(SONG\_FILE)))\ \{}
+\DoxyCodeLine{00166\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ Şarkı\ isimlerini\ sıkıştır}}
+\DoxyCodeLine{00167\ \ \ \ \ \ \ \ \ \ \ \ \ HashTable<String,\ byte[]>\ compressedTable\ =\ \textcolor{keyword}{new}\ HashTable<>(tableSize);}
+\DoxyCodeLine{00168\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{for}\ (Song\ song\ :\ songTable.values())\ \{}
+\DoxyCodeLine{00169\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{byte}[]\ compressedName\ =\ compressionManager.\mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_compression_manager_a5c94dcba821ea410f6885a31be95f505}{compressText}}(song.getSongName());}
+\DoxyCodeLine{00170\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ compressedTable.put(song.getSongName().toLowerCase(),\ compressedName);}
+\DoxyCodeLine{00171\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00172\ \ \ \ \ \ \ \ \ \ \ \ \ oos.writeObject(compressedTable);}
+\DoxyCodeLine{00173\ \ \ \ \ \ \ \ \ \}\ \textcolor{keywordflow}{catch}\ (IOException\ e)\ \{}
+\DoxyCodeLine{00174\ \ \ \ \ \ \ \ \ \ \ \ \ e.printStackTrace();}
+\DoxyCodeLine{00175\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00176\ \ \ \ \ \}}
+
+\end{DoxyCode}
+
+
+References \mbox{\hyperlink{_compression_manager_8java_source_l00030}{com.\+valarmorghulis.\+music.\+Compression\+Manager.\+compress\+Text()}}, \mbox{\hyperlink{_hash_table_8java_source_l00100}{com.\+valarmorghulis.\+music.\+Hash\+Table$<$ K, V $>$.\+put()}}, and \mbox{\hyperlink{_hash_table_8java_source_l00196}{com.\+valarmorghulis.\+music.\+Hash\+Table$<$ K, V $>$.\+values()}}.
+
+\Hypertarget{classcom_1_1valarmorghulis_1_1music_1_1_song_manager_a6899cb3f9d1ecf0565f59792db295d64}\index{com.valarmorghulis.music.SongManager@{com.valarmorghulis.music.SongManager}!updateSong@{updateSong}}
+\index{updateSong@{updateSong}!com.valarmorghulis.music.SongManager@{com.valarmorghulis.music.SongManager}}
+\doxysubsubsection{\texorpdfstring{updateSong()}{updateSong()}}
+{\footnotesize\ttfamily \label{classcom_1_1valarmorghulis_1_1music_1_1_song_manager_a6899cb3f9d1ecf0565f59792db295d64} 
+boolean com.\+valarmorghulis.\+music.\+Song\+Manager.\+update\+Song (\begin{DoxyParamCaption}\item[{String}]{old\+Song\+Name}{, }\item[{\mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_song}{Song}}}]{updated\+Song}{}\end{DoxyParamCaption})}
+
+
+
+Updates the details of an existing song. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em old\+Song\+Name} & The current name of the song to be updated. \\
+\hline
+{\em updated\+Song} & The {\ttfamily \doxylink{classcom_1_1valarmorghulis_1_1music_1_1_song}{Song}} object containing updated information. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+{\ttfamily true} if the song was updated successfully; {\ttfamily false} if a song with the new name already exists. 
+\end{DoxyReturn}
+
+
+Definition at line \mbox{\hyperlink{_song_manager_8java_source_l00107}{107}} of file \mbox{\hyperlink{_song_manager_8java_source}{Song\+Manager.\+java}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00107\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00108\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (!oldSongName.equalsIgnoreCase(updatedSong.getSongName())\ \&\&\ songTable.get(updatedSong.getSongName().toLowerCase())\ !=\ \textcolor{keyword}{null})\ \{}
+\DoxyCodeLine{00109\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \textcolor{keyword}{false};\ \textcolor{comment}{//\ Yeni\ isimde\ bir\ şarkı\ zaten\ var}}
+\DoxyCodeLine{00110\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00111\ \ \ \ \ \ \ \ \ songTable.remove(oldSongName.toLowerCase());}
+\DoxyCodeLine{00112\ \ \ \ \ \ \ \ \ songTable.put(updatedSong.getSongName().toLowerCase(),\ updatedSong);}
+\DoxyCodeLine{00113\ \ \ \ \ \ \ \ \ saveSongs();}
+\DoxyCodeLine{00114\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \textcolor{keyword}{true};}
+\DoxyCodeLine{00115\ \ \ \ \ \}}
+
+\end{DoxyCode}
+
+
+References \mbox{\hyperlink{_hash_table_8java_source_l00123}{com.\+valarmorghulis.\+music.\+Hash\+Table$<$ K, V $>$.\+get()}}, \mbox{\hyperlink{_song_8java_source_l00075}{com.\+valarmorghulis.\+music.\+Song.\+get\+Song\+Name()}}, \mbox{\hyperlink{_hash_table_8java_source_l00100}{com.\+valarmorghulis.\+music.\+Hash\+Table$<$ K, V $>$.\+put()}}, and \mbox{\hyperlink{_hash_table_8java_source_l00140}{com.\+valarmorghulis.\+music.\+Hash\+Table$<$ K, V $>$.\+remove()}}.
+
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+music-\/app/src/main/java/com/valarmorghulis/music/\mbox{\hyperlink{_song_manager_8java}{Song\+Manager.\+java}}\end{DoxyCompactItemize}

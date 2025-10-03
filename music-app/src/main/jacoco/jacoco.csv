@@ -1,0 +1,15 @@
+GROUP,PACKAGE,CLASS,INSTRUCTION_MISSED,INSTRUCTION_COVERED,BRANCH_MISSED,BRANCH_COVERED,LINE_MISSED,LINE_COVERED,COMPLEXITY_MISSED,COMPLEXITY_COVERED,METHOD_MISSED,METHOD_COVERED
+music-app,com.valarmorghulis.music,KMPAlgorithm,0,125,1,19,0,36,1,12,0,3
+music-app,com.valarmorghulis.music,CompressionManager,22,77,4,6,5,16,6,4,2,3
+music-app,com.valarmorghulis.music,GraphTraversal,0,419,0,50,0,108,0,31,0,6
+music-app,com.valarmorghulis.music,PlaylistManager,17,124,1,15,4,31,1,14,0,7
+music-app,com.valarmorghulis.music,SongManager,52,235,5,15,16,60,4,18,0,12
+music-app,com.valarmorghulis.music,Genre,0,16,0,0,0,7,0,4,0,4
+music-app,com.valarmorghulis.music,ArtistManager,40,237,7,27,11,56,6,21,0,10
+music-app,com.valarmorghulis.music,Song,0,133,0,6,0,36,0,19,0,16
+music-app,com.valarmorghulis.music,Artist,0,82,0,12,0,22,0,15,0,9
+music-app,com.valarmorghulis.music,GenreManager,30,163,4,16,9,41,3,15,0,8
+music-app,com.valarmorghulis.music,HashTable,2,302,2,28,2,61,2,21,0,8
+music-app,com.valarmorghulis.music,HuffmanCoding,1,458,2,34,0,90,2,25,0,9
+music-app,com.valarmorghulis.music,Playlist,0,69,0,6,0,16,0,11,0,8
+music-app,com.valarmorghulis.music,ConnectedComponentsMenu,0,239,0,4,0,48,0,5,0,3

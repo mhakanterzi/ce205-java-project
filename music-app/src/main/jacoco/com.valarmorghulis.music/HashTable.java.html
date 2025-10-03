@@ -1,0 +1,206 @@
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"><html xmlns="http://www.w3.org/1999/xhtml" lang="en"><head><meta http-equiv="Content-Type" content="text/html;charset=UTF-8"/><link rel="stylesheet" href="../jacoco-resources/report.css" type="text/css"/><link rel="shortcut icon" href="../jacoco-resources/report.gif" type="image/gif"/><title>HashTable.java</title><link rel="stylesheet" href="../jacoco-resources/prettify.css" type="text/css"/><script type="text/javascript" src="../jacoco-resources/prettify.js"></script></head><body onload="window['PR_TAB_WIDTH']=4;prettyPrint()"><div class="breadcrumb" id="breadcrumb"><span class="info"><a href="../jacoco-sessions.html" class="el_session">Sessions</a></span><a href="../index.html" class="el_report">music-app</a> &gt; <a href="index.source.html" class="el_package">com.valarmorghulis.music</a> &gt; <span class="el_source">HashTable.java</span></div><h1>HashTable.java</h1><pre class="source lang-java linenums">package com.valarmorghulis.music;
+
+import java.io.Serializable;
+import java.util.LinkedList;
+import java.util.List;
+
+/**
+ * @class HashTable
+ * @brief A generic hash table implementation with chaining for collision handling.
+ *
+ * @details This hash table provides basic operations such as put, get, and remove,
+ * as well as methods to retrieve all keys and values. It automatically resizes
+ * when the load factor exceeds a certain threshold.
+ *
+ * @tparam K The type of keys maintained by this hash table.
+ * @tparam V The type of mapped values.
+ */
+public class HashTable&lt;K, V&gt; implements Serializable {
+    private static final long serialVersionUID = 1L;
+
+    /**
+     * @brief The size of the hash table (number of chains).
+     */
+    private int size;
+
+    /**
+     * @brief The total number of elements in the hash table.
+     */
+    private int count;
+
+    /**
+     * @brief The list of chains, where each chain is a linked list of entries.
+     */
+    private List&lt;LinkedList&lt;Entry&lt;K, V&gt;&gt;&gt; table;
+
+    /**
+     * @brief The load factor threshold for resizing the table.
+     */
+    private static final double LOAD_FACTOR_THRESHOLD = 0.75;
+
+    /**
+     * @class Entry
+     * @brief Represents a key-value pair in the hash table.
+     */
+    private static class Entry&lt;K, V&gt; implements Serializable {
+        private static final long serialVersionUID = 1L;
+
+        /**
+         * @brief The key of the entry.
+         */
+        K key;
+
+        /**
+         * @brief The value of the entry.
+         */
+        V value;
+
+        /**
+         * @brief Constructor for the Entry class.
+         * 
+         * @param key The key of the entry.
+         * @param value The value of the entry.
+         */
+        Entry(K key, V value) {
+            this.key = key;
+            this.value = value;
+        }
+    }
+
+    /**
+     * @brief Constructor for the HashTable class.
+     * 
+     * @param initialSize The initial size of the hash table.
+     */
+<span class="fc" id="L75">    public HashTable(int initialSize) {</span>
+<span class="fc" id="L76">        this.size = initialSize;</span>
+<span class="fc" id="L77">        this.count = 0;</span>
+<span class="fc" id="L78">        table = new LinkedList&lt;&gt;();</span>
+<span class="fc bfc" id="L79" title="All 2 branches covered.">        for (int i = 0; i &lt; size; i++) {</span>
+<span class="fc" id="L80">            table.add(new LinkedList&lt;&gt;());</span>
+        }
+<span class="fc" id="L82">    }</span>
+
+    /**
+     * @brief Hash function to compute the index for a given key.
+     * 
+     * @param key The key to hash.
+     * @return The index corresponding to the key.
+     */
+    private int hash(K key) {
+<span class="fc" id="L91">        return Math.abs(key.hashCode()) % size;</span>
+    }
+
+    /**
+     * @brief Inserts or updates a key-value pair in the hash table.
+     * 
+     * @param key The key to insert or update.
+     * @param value The value associated with the key.
+     */
+    public void put(K key, V value) {
+<span class="fc bfc" id="L101" title="All 2 branches covered.">        if ((double) count / size &gt;= LOAD_FACTOR_THRESHOLD) {</span>
+<span class="fc" id="L102">            resize();</span>
+        }
+
+<span class="fc" id="L105">        int index = hash(key);</span>
+<span class="fc" id="L106">        LinkedList&lt;Entry&lt;K, V&gt;&gt; chain = table.get(index);</span>
+<span class="fc bfc" id="L107" title="All 2 branches covered.">        for (Entry&lt;K, V&gt; entry : chain) {</span>
+<span class="pc bpc" id="L108" title="1 of 2 branches missed.">            if (entry.key.equals(key)) {</span>
+<span class="fc" id="L109">                entry.value = value; // Update value if key exists</span>
+<span class="fc" id="L110">                return;</span>
+            }
+<span class="nc" id="L112">        }</span>
+<span class="fc" id="L113">        chain.add(new Entry&lt;&gt;(key, value)); // Add new entry</span>
+<span class="fc" id="L114">        count++;</span>
+<span class="fc" id="L115">    }</span>
+
+    /**
+     * @brief Retrieves the value associated with a given key.
+     * 
+     * @param key The key to search for.
+     * @return The value associated with the key, or null if the key is not found.
+     */
+    public V get(K key) {
+<span class="fc" id="L124">        int index = hash(key);</span>
+<span class="fc" id="L125">        LinkedList&lt;Entry&lt;K, V&gt;&gt; chain = table.get(index);</span>
+<span class="fc bfc" id="L126" title="All 2 branches covered.">        for (Entry&lt;K, V&gt; entry : chain) {</span>
+<span class="fc bfc" id="L127" title="All 2 branches covered.">            if (entry.key.equals(key)) {</span>
+<span class="fc" id="L128">                return entry.value;</span>
+            }
+<span class="fc" id="L130">        }</span>
+<span class="fc" id="L131">        return null; // Key not found</span>
+    }
+
+    /**
+     * @brief Removes a key-value pair from the hash table.
+     * 
+     * @param key The key to remove.
+     * @return True if the key was successfully removed, false otherwise.
+     */
+    public boolean remove(K key) {
+<span class="fc" id="L141">        int index = hash(key);</span>
+<span class="fc" id="L142">        LinkedList&lt;Entry&lt;K, V&gt;&gt; chain = table.get(index);</span>
+<span class="fc bfc" id="L143" title="All 2 branches covered.">        for (Entry&lt;K, V&gt; entry : chain) {</span>
+<span class="pc bpc" id="L144" title="1 of 2 branches missed.">            if (entry.key.equals(key)) {</span>
+<span class="fc" id="L145">                chain.remove(entry);</span>
+<span class="fc" id="L146">                count--;</span>
+<span class="fc" id="L147">                return true;</span>
+            }
+<span class="nc" id="L149">        }</span>
+<span class="fc" id="L150">        return false; // Key not found</span>
+    }
+
+    /**
+     * @brief Resizes the hash table by doubling its size and rehashing all elements.
+     */
+    private void resize() {
+<span class="fc" id="L157">        int newSize = size * 2;</span>
+<span class="fc" id="L158">        List&lt;LinkedList&lt;Entry&lt;K, V&gt;&gt;&gt; newTable = new LinkedList&lt;&gt;();</span>
+<span class="fc bfc" id="L159" title="All 2 branches covered.">        for (int i = 0; i &lt; newSize; i++) {</span>
+<span class="fc" id="L160">            newTable.add(new LinkedList&lt;&gt;());</span>
+        }
+
+        // Rehash all existing elements into the new table
+<span class="fc bfc" id="L164" title="All 2 branches covered.">        for (LinkedList&lt;Entry&lt;K, V&gt;&gt; chain : table) {</span>
+<span class="fc bfc" id="L165" title="All 2 branches covered.">            for (Entry&lt;K, V&gt; entry : chain) {</span>
+<span class="fc" id="L166">                int index = Math.abs(entry.key.hashCode()) % newSize;</span>
+<span class="fc" id="L167">                newTable.get(index).add(new Entry&lt;&gt;(entry.key, entry.value));</span>
+<span class="fc" id="L168">            }</span>
+<span class="fc" id="L169">        }</span>
+
+        // Replace the old table with the new one
+<span class="fc" id="L172">        table = newTable;</span>
+<span class="fc" id="L173">        size = newSize;</span>
+<span class="fc" id="L174">    }</span>
+
+    /**
+     * @brief Retrieves all keys in the hash table.
+     * 
+     * @return A list of all keys.
+     */
+    public List&lt;K&gt; keys() {
+<span class="fc" id="L182">        List&lt;K&gt; keys = new LinkedList&lt;&gt;();</span>
+<span class="fc bfc" id="L183" title="All 2 branches covered.">        for (LinkedList&lt;Entry&lt;K, V&gt;&gt; chain : table) {</span>
+<span class="fc bfc" id="L184" title="All 2 branches covered.">            for (Entry&lt;K, V&gt; entry : chain) {</span>
+<span class="fc" id="L185">                keys.add(entry.key);</span>
+<span class="fc" id="L186">            }</span>
+<span class="fc" id="L187">        }</span>
+<span class="fc" id="L188">        return keys;</span>
+    }
+
+    /**
+     * @brief Retrieves all values in the hash table.
+     * 
+     * @return A list of all values.
+     */
+    public List&lt;V&gt; values() {
+<span class="fc" id="L197">        List&lt;V&gt; values = new LinkedList&lt;&gt;();</span>
+<span class="fc bfc" id="L198" title="All 2 branches covered.">        for (LinkedList&lt;Entry&lt;K, V&gt;&gt; chain : table) {</span>
+<span class="fc bfc" id="L199" title="All 2 branches covered.">            for (Entry&lt;K, V&gt; entry : chain) {</span>
+<span class="fc" id="L200">                values.add(entry.value);</span>
+<span class="fc" id="L201">            }</span>
+<span class="fc" id="L202">        }</span>
+<span class="fc" id="L203">        return values;</span>
+    }
+}
+</pre><div class="footer"><span class="right">Created with <a href="http://www.jacoco.org/jacoco">JaCoCo</a> 0.8.7.202105040129</span></div></body></html>

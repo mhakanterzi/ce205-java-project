@@ -1,0 +1,83 @@
+\doxysection{Playlist\+Manager.\+java}
+\hypertarget{_playlist_manager_8java_source}{}\label{_playlist_manager_8java_source}\index{music-\/app/src/main/java/com/valarmorghulis/music/PlaylistManager.java@{music-\/app/src/main/java/com/valarmorghulis/music/PlaylistManager.java}}
+\mbox{\hyperlink{_playlist_manager_8java}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\Hypertarget{_playlist_manager_8java_source_l00001}00001\ }
+\DoxyCodeLine{\Hypertarget{_playlist_manager_8java_source_l00006}00006\ \textcolor{keyword}{package\ }com.valarmorghulis.music;}
+\DoxyCodeLine{\Hypertarget{_playlist_manager_8java_source_l00007}00007\ }
+\DoxyCodeLine{\Hypertarget{_playlist_manager_8java_source_l00008}00008\ \textcolor{keyword}{import}\ java.io.*;}
+\DoxyCodeLine{\Hypertarget{_playlist_manager_8java_source_l00009}00009\ \textcolor{keyword}{import}\ java.util.Collection;}
+\DoxyCodeLine{\Hypertarget{_playlist_manager_8java_source_l00010}00010\ \textcolor{keyword}{import}\ java.util.HashMap;}
+\DoxyCodeLine{\Hypertarget{_playlist_manager_8java_source_l00011}00011\ }
+\DoxyCodeLine{\Hypertarget{_playlist_manager_8java_source_l00017}\mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_playlist_manager}{00017}}\ \textcolor{keyword}{public}\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_playlist_manager}{PlaylistManager}}\ \{}
+\DoxyCodeLine{\Hypertarget{_playlist_manager_8java_source_l00021}00021\ \ \ \ \ \textcolor{keyword}{private}\ \textcolor{keyword}{static}\ \textcolor{keyword}{final}\ String\ PLAYLIST\_FILE\ =\ \textcolor{stringliteral}{"{}Playlists.bin"{}};}
+\DoxyCodeLine{\Hypertarget{_playlist_manager_8java_source_l00022}00022\ \ \ \ \ }
+\DoxyCodeLine{\Hypertarget{_playlist_manager_8java_source_l00026}00026\ \ \ \ \ \textcolor{keyword}{private}\ HashMap<String,\ Playlist>\ playlistMap;}
+\DoxyCodeLine{\Hypertarget{_playlist_manager_8java_source_l00027}00027\ }
+\DoxyCodeLine{\Hypertarget{_playlist_manager_8java_source_l00031}\mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_playlist_manager_a3059fb15a5af7c2882283355bf8715a8}{00031}}\ \ \ \ \ \textcolor{keyword}{public}\ \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_playlist_manager_a3059fb15a5af7c2882283355bf8715a8}{PlaylistManager}}()\ \{}
+\DoxyCodeLine{\Hypertarget{_playlist_manager_8java_source_l00032}00032\ \ \ \ \ \ \ \ \ playlistMap\ =\ loadPlaylists();}
+\DoxyCodeLine{\Hypertarget{_playlist_manager_8java_source_l00033}00033\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_playlist_manager_8java_source_l00034}00034\ }
+\DoxyCodeLine{\Hypertarget{_playlist_manager_8java_source_l00039}00039\ \ \ \ \ @SuppressWarnings(\textcolor{stringliteral}{"{}unchecked"{}})}
+\DoxyCodeLine{\Hypertarget{_playlist_manager_8java_source_l00040}00040\ \ \ \ \ private\ HashMap<String,\ \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_playlist}{Playlist}}>\ loadPlaylists()\ \{}
+\DoxyCodeLine{\Hypertarget{_playlist_manager_8java_source_l00041}00041\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{try}\ (ObjectInputStream\ ois\ =\ \textcolor{keyword}{new}\ ObjectInputStream(\textcolor{keyword}{new}\ FileInputStream(PLAYLIST\_FILE)))\ \{}
+\DoxyCodeLine{\Hypertarget{_playlist_manager_8java_source_l00042}00042\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ (HashMap<String,\ Playlist>)\ ois.readObject();}
+\DoxyCodeLine{\Hypertarget{_playlist_manager_8java_source_l00043}00043\ \ \ \ \ \ \ \ \ \}\ \textcolor{keywordflow}{catch}\ (Exception\ e)\ \{}
+\DoxyCodeLine{\Hypertarget{_playlist_manager_8java_source_l00044}00044\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \textcolor{keyword}{new}\ HashMap<>();}
+\DoxyCodeLine{\Hypertarget{_playlist_manager_8java_source_l00045}00045\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_playlist_manager_8java_source_l00046}00046\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_playlist_manager_8java_source_l00047}00047\ }
+\DoxyCodeLine{\Hypertarget{_playlist_manager_8java_source_l00051}00051\ \ \ \ \ \textcolor{keyword}{private}\ \textcolor{keywordtype}{void}\ savePlaylists()\ \{}
+\DoxyCodeLine{\Hypertarget{_playlist_manager_8java_source_l00052}00052\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{try}\ (ObjectOutputStream\ oos\ =\ \textcolor{keyword}{new}\ ObjectOutputStream(\textcolor{keyword}{new}\ FileOutputStream(PLAYLIST\_FILE)))\ \{}
+\DoxyCodeLine{\Hypertarget{_playlist_manager_8java_source_l00053}00053\ \ \ \ \ \ \ \ \ \ \ \ \ oos.writeObject(playlistMap);}
+\DoxyCodeLine{\Hypertarget{_playlist_manager_8java_source_l00054}00054\ \ \ \ \ \ \ \ \ \}\ \textcolor{keywordflow}{catch}\ (IOException\ e)\ \{}
+\DoxyCodeLine{\Hypertarget{_playlist_manager_8java_source_l00055}00055\ \ \ \ \ \ \ \ \ \ \ \ \ e.printStackTrace();}
+\DoxyCodeLine{\Hypertarget{_playlist_manager_8java_source_l00056}00056\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_playlist_manager_8java_source_l00057}00057\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_playlist_manager_8java_source_l00058}00058\ }
+\DoxyCodeLine{\Hypertarget{_playlist_manager_8java_source_l00064}\mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_playlist_manager_a49bbf0b15aaf5dce19ba43b2ef04c9a5}{00064}}\ \ \ \ \ \textcolor{keyword}{public}\ \textcolor{keywordtype}{boolean}\ \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_playlist_manager_a49bbf0b15aaf5dce19ba43b2ef04c9a5}{addPlaylist}}(String\ playlistName)\ \{}
+\DoxyCodeLine{\Hypertarget{_playlist_manager_8java_source_l00065}00065\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (playlistName\ ==\ \textcolor{keyword}{null}\ ||\ playlistName.trim().isEmpty()\ ||\ playlistMap.containsKey(playlistName.trim().toLowerCase()))\ \{}
+\DoxyCodeLine{\Hypertarget{_playlist_manager_8java_source_l00066}00066\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \textcolor{keyword}{false};}
+\DoxyCodeLine{\Hypertarget{_playlist_manager_8java_source_l00067}00067\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_playlist_manager_8java_source_l00068}00068\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_playlist}{Playlist}}\ newPlaylist\ =\ \textcolor{keyword}{new}\ \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_playlist}{Playlist}}(playlistName.trim());}
+\DoxyCodeLine{\Hypertarget{_playlist_manager_8java_source_l00069}00069\ \ \ \ \ \ \ \ \ playlistMap.put(newPlaylist.\mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_playlist_a5f2dbe61d172e6e5b32bb239523303a3}{getName}}().toLowerCase(),\ newPlaylist);}
+\DoxyCodeLine{\Hypertarget{_playlist_manager_8java_source_l00070}00070\ \ \ \ \ \ \ \ \ savePlaylists();}
+\DoxyCodeLine{\Hypertarget{_playlist_manager_8java_source_l00071}00071\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \textcolor{keyword}{true};}
+\DoxyCodeLine{\Hypertarget{_playlist_manager_8java_source_l00072}00072\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_playlist_manager_8java_source_l00073}00073\ }
+\DoxyCodeLine{\Hypertarget{_playlist_manager_8java_source_l00079}\mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_playlist_manager_abc091efeecc52da1762e8934de21edb5}{00079}}\ \ \ \ \ \textcolor{keyword}{public}\ \textcolor{keywordtype}{boolean}\ \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_playlist_manager_abc091efeecc52da1762e8934de21edb5}{removePlaylist}}(String\ playlistName)\ \{}
+\DoxyCodeLine{\Hypertarget{_playlist_manager_8java_source_l00080}00080\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (playlistMap.containsKey(playlistName.trim().toLowerCase()))\ \{}
+\DoxyCodeLine{\Hypertarget{_playlist_manager_8java_source_l00081}00081\ \ \ \ \ \ \ \ \ \ \ \ \ playlistMap.remove(playlistName.trim().toLowerCase());}
+\DoxyCodeLine{\Hypertarget{_playlist_manager_8java_source_l00082}00082\ \ \ \ \ \ \ \ \ \ \ \ \ savePlaylists();}
+\DoxyCodeLine{\Hypertarget{_playlist_manager_8java_source_l00083}00083\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \textcolor{keyword}{true};}
+\DoxyCodeLine{\Hypertarget{_playlist_manager_8java_source_l00084}00084\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_playlist_manager_8java_source_l00085}00085\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \textcolor{keyword}{false};}
+\DoxyCodeLine{\Hypertarget{_playlist_manager_8java_source_l00086}00086\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_playlist_manager_8java_source_l00087}00087\ }
+\DoxyCodeLine{\Hypertarget{_playlist_manager_8java_source_l00094}\mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_playlist_manager_a9a508f8f332d7bb9508aa76886baf109}{00094}}\ \ \ \ \ \textcolor{keyword}{public}\ \textcolor{keywordtype}{boolean}\ \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_playlist_manager_a9a508f8f332d7bb9508aa76886baf109}{updatePlaylist}}(String\ oldName,\ \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_playlist}{Playlist}}\ updatedPlaylist)\ \{}
+\DoxyCodeLine{\Hypertarget{_playlist_manager_8java_source_l00095}00095\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (oldName\ ==\ \textcolor{keyword}{null}\ ||\ updatedPlaylist\ ==\ \textcolor{keyword}{null})\ \{}
+\DoxyCodeLine{\Hypertarget{_playlist_manager_8java_source_l00096}00096\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \textcolor{keyword}{false};}
+\DoxyCodeLine{\Hypertarget{_playlist_manager_8java_source_l00097}00097\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_playlist_manager_8java_source_l00098}00098\ \ \ \ \ \ \ \ \ String\ oldKey\ =\ oldName.trim().toLowerCase();}
+\DoxyCodeLine{\Hypertarget{_playlist_manager_8java_source_l00099}00099\ \ \ \ \ \ \ \ \ String\ newKey\ =\ updatedPlaylist.\mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_playlist_a5f2dbe61d172e6e5b32bb239523303a3}{getName}}().trim().toLowerCase();}
+\DoxyCodeLine{\Hypertarget{_playlist_manager_8java_source_l00100}00100\ }
+\DoxyCodeLine{\Hypertarget{_playlist_manager_8java_source_l00101}00101\ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ Eğer\ yeni\ isim\ farklıysa\ ve\ yeni\ isim\ zaten\ varsa}}
+\DoxyCodeLine{\Hypertarget{_playlist_manager_8java_source_l00102}00102\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (!oldKey.equals(newKey)\ \&\&\ playlistMap.containsKey(newKey))\ \{}
+\DoxyCodeLine{\Hypertarget{_playlist_manager_8java_source_l00103}00103\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \textcolor{keyword}{false};}
+\DoxyCodeLine{\Hypertarget{_playlist_manager_8java_source_l00104}00104\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_playlist_manager_8java_source_l00105}00105\ }
+\DoxyCodeLine{\Hypertarget{_playlist_manager_8java_source_l00106}00106\ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ Eski\ playlist'i\ kaldır}}
+\DoxyCodeLine{\Hypertarget{_playlist_manager_8java_source_l00107}00107\ \ \ \ \ \ \ \ \ playlistMap.remove(oldKey);}
+\DoxyCodeLine{\Hypertarget{_playlist_manager_8java_source_l00108}00108\ }
+\DoxyCodeLine{\Hypertarget{_playlist_manager_8java_source_l00109}00109\ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ Yeni\ playlist'i\ ekle}}
+\DoxyCodeLine{\Hypertarget{_playlist_manager_8java_source_l00110}00110\ \ \ \ \ \ \ \ \ playlistMap.put(newKey,\ updatedPlaylist);}
+\DoxyCodeLine{\Hypertarget{_playlist_manager_8java_source_l00111}00111\ \ \ \ \ \ \ \ \ savePlaylists();}
+\DoxyCodeLine{\Hypertarget{_playlist_manager_8java_source_l00112}00112\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \textcolor{keyword}{true};}
+\DoxyCodeLine{\Hypertarget{_playlist_manager_8java_source_l00113}00113\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_playlist_manager_8java_source_l00114}00114\ }
+\DoxyCodeLine{\Hypertarget{_playlist_manager_8java_source_l00119}\mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_playlist_manager_a3026f2696807588487e055852f001dd0}{00119}}\ \ \ \ \ \textcolor{keyword}{public}\ Collection<Playlist>\ \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_playlist_manager_a3026f2696807588487e055852f001dd0}{getAllPlaylists}}()\ \{}
+\DoxyCodeLine{\Hypertarget{_playlist_manager_8java_source_l00120}00120\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ playlistMap.values();}
+\DoxyCodeLine{\Hypertarget{_playlist_manager_8java_source_l00121}00121\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_playlist_manager_8java_source_l00122}00122\ \}}
+
+\end{DoxyCode}

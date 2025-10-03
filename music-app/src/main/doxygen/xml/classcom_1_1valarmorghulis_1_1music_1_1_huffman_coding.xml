@@ -1,0 +1,368 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.12.0" xml:lang="en-US">
+  <compounddef id="classcom_1_1valarmorghulis_1_1music_1_1_huffman_coding" kind="class" language="Java" prot="public">
+    <compoundname>com::valarmorghulis::music::HuffmanCoding</compoundname>
+    <innerclass refid="classcom_1_1valarmorghulis_1_1music_1_1_huffman_coding_1_1_node" prot="private">com::valarmorghulis::music::HuffmanCoding::Node</innerclass>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="classcom_1_1valarmorghulis_1_1music_1_1_huffman_coding_1a767b59eb37c0174ff725dd1b7997ea69" prot="private" static="no" mutable="no">
+        <type>Node</type>
+        <definition>Node com.valarmorghulis.music.HuffmanCoding.root</definition>
+        <argsstring></argsstring>
+        <name>root</name>
+        <qualifiedname>com.valarmorghulis.music.HuffmanCoding.root</qualifiedname>
+        <briefdescription>
+<para>The root of the Huffman tree. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/HuffmanCoding.java" line="81" column="18" bodyfile="music-app/src/main/java/com/valarmorghulis/music/HuffmanCoding.java" bodystart="81" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classcom_1_1valarmorghulis_1_1music_1_1_huffman_coding_1a325ec6739708e8fa23ec5b88e838eb17" prot="private" static="no" mutable="no">
+        <type>Map&lt; Character, String &gt;</type>
+        <definition>Map&lt;Character, String&gt; com.valarmorghulis.music.HuffmanCoding.huffmanCodes</definition>
+        <argsstring></argsstring>
+        <name>huffmanCodes</name>
+        <qualifiedname>com.valarmorghulis.music.HuffmanCoding.huffmanCodes</qualifiedname>
+        <briefdescription>
+<para>Maps characters to their Huffman codes. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/HuffmanCoding.java" line="84" column="17" bodyfile="music-app/src/main/java/com/valarmorghulis/music/HuffmanCoding.java" bodystart="84" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classcom_1_1valarmorghulis_1_1music_1_1_huffman_coding_1a1f0cd83dde70bddb4ad31e838532191b" prot="private" static="no" mutable="no">
+        <type>Map&lt; String, Character &gt;</type>
+        <definition>Map&lt;String, Character&gt; com.valarmorghulis.music.HuffmanCoding.reverseCodes</definition>
+        <argsstring></argsstring>
+        <name>reverseCodes</name>
+        <qualifiedname>com.valarmorghulis.music.HuffmanCoding.reverseCodes</qualifiedname>
+        <briefdescription>
+<para>Maps Huffman codes back to their characters. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/HuffmanCoding.java" line="87" column="17" bodyfile="music-app/src/main/java/com/valarmorghulis/music/HuffmanCoding.java" bodystart="87" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_huffman_coding_1a5d2d41c80876b24bbd62ec109f5a4800" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>byte[]</type>
+        <definition>byte[] com.valarmorghulis.music.HuffmanCoding.compress</definition>
+        <argsstring>(String data)</argsstring>
+        <name>compress</name>
+        <qualifiedname>com.valarmorghulis.music.HuffmanCoding.compress</qualifiedname>
+        <param>
+          <type>String</type>
+          <declname>data</declname>
+        </param>
+        <exceptions> throws IOException </exceptions>
+        <briefdescription>
+<para>Compresses the given string into a byte array using Huffman coding. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>data</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The string to compress. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>The compressed data as a byte array. </para>
+</simplesect>
+<parameterlist kind="exception"><parameteritem>
+<parameternamelist>
+<parametername>IOException</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>If an I/O error occurs. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/HuffmanCoding.java" line="95" column="17" bodyfile="music-app/src/main/java/com/valarmorghulis/music/HuffmanCoding.java" bodystart="95" bodyend="134"/>
+      </memberdef>
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_huffman_coding_1a5aa82e3ce2ad7a955a40e983a0d6e6c1" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>String</type>
+        <definition>String com.valarmorghulis.music.HuffmanCoding.decompress</definition>
+        <argsstring>(byte[] compressedData)</argsstring>
+        <name>decompress</name>
+        <qualifiedname>com.valarmorghulis.music.HuffmanCoding.decompress</qualifiedname>
+        <param>
+          <type>byte[]</type>
+          <declname>compressedData</declname>
+        </param>
+        <exceptions> throws IOException </exceptions>
+        <briefdescription>
+<para>Decompresses the given byte array back into a string using Huffman coding. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>compressedData</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The compressed data as a byte array. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>The decompressed string. </para>
+</simplesect>
+<parameterlist kind="exception"><parameteritem>
+<parameternamelist>
+<parametername>IOException</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>If an I/O error occurs. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/HuffmanCoding.java" line="142" column="19" bodyfile="music-app/src/main/java/com/valarmorghulis/music/HuffmanCoding.java" bodystart="142" bodyend="185"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-func">
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_huffman_coding_1a39bab85641ba07163a545372466ccae1" prot="private" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>Map&lt; Character, Integer &gt;</type>
+        <definition>Map&lt; Character, Integer &gt; com.valarmorghulis.music.HuffmanCoding.buildFrequencyMap</definition>
+        <argsstring>(String data)</argsstring>
+        <name>buildFrequencyMap</name>
+        <qualifiedname>com.valarmorghulis.music.HuffmanCoding.buildFrequencyMap</qualifiedname>
+        <param>
+          <type>String</type>
+          <declname>data</declname>
+        </param>
+        <briefdescription>
+<para>Builds a frequency map from the given data. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>data</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The input string. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>A map of characters to their frequencies. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/HuffmanCoding.java" line="192" column="17" bodyfile="music-app/src/main/java/com/valarmorghulis/music/HuffmanCoding.java" bodystart="192" bodyend="198"/>
+      </memberdef>
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_huffman_coding_1a5abf4dff59dddb026b209325d51bff39" prot="private" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void com.valarmorghulis.music.HuffmanCoding.buildHuffmanTree</definition>
+        <argsstring>(Map&lt; Character, Integer &gt; freqMap)</argsstring>
+        <name>buildHuffmanTree</name>
+        <qualifiedname>com.valarmorghulis.music.HuffmanCoding.buildHuffmanTree</qualifiedname>
+        <param>
+          <type>Map&lt; Character, Integer &gt;</type>
+          <declname>freqMap</declname>
+        </param>
+        <briefdescription>
+<para>Builds a Huffman tree based on the given frequency map. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>freqMap</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>A map of characters to their frequencies. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/HuffmanCoding.java" line="204" column="18" bodyfile="music-app/src/main/java/com/valarmorghulis/music/HuffmanCoding.java" bodystart="204" bodyend="221"/>
+      </memberdef>
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_huffman_coding_1abab01ff066ab13cf1a9ebd3e36f428bf" prot="private" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void com.valarmorghulis.music.HuffmanCoding.buildHuffmanCodes</definition>
+        <argsstring>()</argsstring>
+        <name>buildHuffmanCodes</name>
+        <qualifiedname>com.valarmorghulis.music.HuffmanCoding.buildHuffmanCodes</qualifiedname>
+        <briefdescription>
+<para>Generates Huffman codes for each character in the tree. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/HuffmanCoding.java" line="226" column="18" bodyfile="music-app/src/main/java/com/valarmorghulis/music/HuffmanCoding.java" bodystart="226" bodyend="230"/>
+      </memberdef>
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_huffman_coding_1ad216e83becb3a929aad90772de9d0670" prot="private" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void com.valarmorghulis.music.HuffmanCoding.buildCodesRecursive</definition>
+        <argsstring>(Node node, String code)</argsstring>
+        <name>buildCodesRecursive</name>
+        <qualifiedname>com.valarmorghulis.music.HuffmanCoding.buildCodesRecursive</qualifiedname>
+        <param>
+          <type>Node</type>
+          <declname>node</declname>
+        </param>
+        <param>
+          <type>String</type>
+          <declname>code</declname>
+        </param>
+        <briefdescription>
+<para>Recursively generates Huffman codes. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>node</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The current node in the Huffman tree. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>code</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The current Huffman code. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/HuffmanCoding.java" line="237" column="18" bodyfile="music-app/src/main/java/com/valarmorghulis/music/HuffmanCoding.java" bodystart="237" bodyend="248"/>
+      </memberdef>
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_huffman_coding_1a3824b433bf850eae70af1d48a720197b" prot="private" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void com.valarmorghulis.music.HuffmanCoding.writeBitStringAsBytes</definition>
+        <argsstring>(String bitString, DataOutputStream dos)</argsstring>
+        <name>writeBitStringAsBytes</name>
+        <qualifiedname>com.valarmorghulis.music.HuffmanCoding.writeBitStringAsBytes</qualifiedname>
+        <param>
+          <type>String</type>
+          <declname>bitString</declname>
+        </param>
+        <param>
+          <type>DataOutputStream</type>
+          <declname>dos</declname>
+        </param>
+        <exceptions> throws IOException </exceptions>
+        <briefdescription>
+<para>Writes a bit string as bytes to the output stream. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>bitString</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The bit string to write. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>dos</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The output stream. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<parameterlist kind="exception"><parameteritem>
+<parameternamelist>
+<parametername>IOException</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>If an I/O error occurs. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/HuffmanCoding.java" line="256" column="18" bodyfile="music-app/src/main/java/com/valarmorghulis/music/HuffmanCoding.java" bodystart="256" bodyend="265"/>
+      </memberdef>
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_huffman_coding_1abbd3fe01225980da42ac61554244c957" prot="private" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>StringBuilder</type>
+        <definition>StringBuilder com.valarmorghulis.music.HuffmanCoding.readRemainingAsBitString</definition>
+        <argsstring>(DataInputStream dis)</argsstring>
+        <name>readRemainingAsBitString</name>
+        <qualifiedname>com.valarmorghulis.music.HuffmanCoding.readRemainingAsBitString</qualifiedname>
+        <param>
+          <type>DataInputStream</type>
+          <declname>dis</declname>
+        </param>
+        <exceptions> throws IOException </exceptions>
+        <briefdescription>
+<para>Reads the remaining bytes and converts them into a bit string. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>dis</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The input stream. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>A bit string representing the remaining data. </para>
+</simplesect>
+<parameterlist kind="exception"><parameteritem>
+<parameternamelist>
+<parametername>IOException</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>If an I/O error occurs. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/HuffmanCoding.java" line="273" column="27" bodyfile="music-app/src/main/java/com/valarmorghulis/music/HuffmanCoding.java" bodystart="273" bodyend="286"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>Implements Huffman coding for data compression and decompression. </para>
+    </briefdescription>
+    <detaileddescription>
+<para>This class provides methods to compress and decompress data using the Huffman coding algorithm. It builds a Huffman tree based on character frequencies and generates Huffman codes for efficient encoding. </para>
+    </detaileddescription>
+    <location file="music-app/src/main/java/com/valarmorghulis/music/HuffmanCoding.java" line="13" column="7" bodyfile="music-app/src/main/java/com/valarmorghulis/music/HuffmanCoding.java" bodystart="13" bodyend="287"/>
+    <listofallmembers>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_huffman_coding_1ad216e83becb3a929aad90772de9d0670" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::HuffmanCoding</scope><name>buildCodesRecursive</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_huffman_coding_1a39bab85641ba07163a545372466ccae1" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::HuffmanCoding</scope><name>buildFrequencyMap</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_huffman_coding_1abab01ff066ab13cf1a9ebd3e36f428bf" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::HuffmanCoding</scope><name>buildHuffmanCodes</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_huffman_coding_1a5abf4dff59dddb026b209325d51bff39" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::HuffmanCoding</scope><name>buildHuffmanTree</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_huffman_coding_1a5d2d41c80876b24bbd62ec109f5a4800" prot="public" virt="non-virtual"><scope>com::valarmorghulis::music::HuffmanCoding</scope><name>compress</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_huffman_coding_1a5aa82e3ce2ad7a955a40e983a0d6e6c1" prot="public" virt="non-virtual"><scope>com::valarmorghulis::music::HuffmanCoding</scope><name>decompress</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_huffman_coding_1a325ec6739708e8fa23ec5b88e838eb17" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::HuffmanCoding</scope><name>huffmanCodes</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_huffman_coding_1abbd3fe01225980da42ac61554244c957" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::HuffmanCoding</scope><name>readRemainingAsBitString</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_huffman_coding_1a1f0cd83dde70bddb4ad31e838532191b" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::HuffmanCoding</scope><name>reverseCodes</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_huffman_coding_1a767b59eb37c0174ff725dd1b7997ea69" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::HuffmanCoding</scope><name>root</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_huffman_coding_1a3824b433bf850eae70af1d48a720197b" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::HuffmanCoding</scope><name>writeBitStringAsBytes</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

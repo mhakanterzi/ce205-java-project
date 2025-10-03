@@ -1,0 +1,435 @@
+\doxysection{com.\+valarmorghulis.\+music.\+Artist\+Manager Class Reference}
+\hypertarget{classcom_1_1valarmorghulis_1_1music_1_1_artist_manager}{}\label{classcom_1_1valarmorghulis_1_1music_1_1_artist_manager}\index{com.valarmorghulis.music.ArtistManager@{com.valarmorghulis.music.ArtistManager}}
+
+
+Manages artists within the music application.  
+
+
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_a77da4ce0639384538395c9912ec67f1d}{Artist\+Manager}} ()
+\begin{DoxyCompactList}\small\item\em Constructor for the \doxylink{classcom_1_1valarmorghulis_1_1music_1_1_artist_manager}{Artist\+Manager} class. \end{DoxyCompactList}\item 
+boolean \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_ab79f4c8806bcb5f2518f527c0ec91a42}{add\+Artist}} (String artist\+Name)
+\begin{DoxyCompactList}\small\item\em Adds a new artist to the manager. \end{DoxyCompactList}\item 
+boolean \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_aa5e6470919f0043d2df7371397e73874}{remove\+Artist}} (String artist\+Name)
+\begin{DoxyCompactList}\small\item\em Removes an existing artist from the manager. \end{DoxyCompactList}\item 
+boolean \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_a6cc49e79d2857a089539ecccd49e6bdb}{update\+Artist}} (String old\+Name, String new\+Name)
+\begin{DoxyCompactList}\small\item\em Updates the name of an existing artist. \end{DoxyCompactList}\item 
+boolean \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_a741cbd63a9990017d296e99479eaa886}{add\+Collaboration}} (String artist\+Name1, String artist\+Name2)
+\begin{DoxyCompactList}\small\item\em Adds a collaboration between two artists. \end{DoxyCompactList}\item 
+boolean \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_aceb49ce68824e74100bc6fac6d0dbe79}{remove\+Collaboration}} (String artist\+Name1, String artist\+Name2)
+\begin{DoxyCompactList}\small\item\em Removes a collaboration between two artists. \end{DoxyCompactList}\item 
+Collection$<$ \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_artist}{Artist}} $>$ \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_a0de26d0002b879f38c3d2d7fa4cea3fd}{get\+All\+Artists}} ()
+\begin{DoxyCompactList}\small\item\em Retrieves all artists managed by the \doxylink{classcom_1_1valarmorghulis_1_1music_1_1_artist_manager}{Artist\+Manager}. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_artist}{Artist}} \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_a9ae562f500df0816598a45216714ec27}{get\+Artist}} (String artist\+Name)
+\begin{DoxyCompactList}\small\item\em Retrieves a specific artist by name. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Protected Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_hash_table}{Hash\+Table}}$<$ String, \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_artist}{Artist}} $>$ \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_a414676edb6aece454521da2f6933edef}{load\+Artists}} ()
+\begin{DoxyCompactList}\small\item\em Loads artists from the storage file into the hash table. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_a21a7c907d178d4232b94610f9ef600d3}{save\+Artists}} ()
+\begin{DoxyCompactList}\small\item\em Saves the current state of artists to the storage file. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Manages artists within the music application. 
+
+This class handles operations related to artists, including adding, removing, updating artists, and managing collaborations between artists. It utilizes a hash table for efficient storage and retrieval of artist data. 
+
+Definition at line \mbox{\hyperlink{_artist_manager_8java_source_l00014}{14}} of file \mbox{\hyperlink{_artist_manager_8java_source}{Artist\+Manager.\+java}}.
+
+
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_a77da4ce0639384538395c9912ec67f1d}\index{com.valarmorghulis.music.ArtistManager@{com.valarmorghulis.music.ArtistManager}!ArtistManager@{ArtistManager}}
+\index{ArtistManager@{ArtistManager}!com.valarmorghulis.music.ArtistManager@{com.valarmorghulis.music.ArtistManager}}
+\doxysubsubsection{\texorpdfstring{ArtistManager()}{ArtistManager()}}
+{\footnotesize\ttfamily \label{classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_a77da4ce0639384538395c9912ec67f1d} 
+com.\+valarmorghulis.\+music.\+Artist\+Manager.\+Artist\+Manager (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Constructor for the \doxylink{classcom_1_1valarmorghulis_1_1music_1_1_artist_manager}{Artist\+Manager} class. 
+
+Initializes the artist table by loading existing artists from the storage file. 
+
+Definition at line \mbox{\hyperlink{_artist_manager_8java_source_l00035}{35}} of file \mbox{\hyperlink{_artist_manager_8java_source}{Artist\+Manager.\+java}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00035\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00036\ \ \ \ \ \ \ \ \ artistTable\ =\ \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_a414676edb6aece454521da2f6933edef}{loadArtists}}();}
+\DoxyCodeLine{00037\ \ \ \ \ \}}
+
+\end{DoxyCode}
+
+
+References \mbox{\hyperlink{_artist_manager_8java_source_l00049}{com.\+valarmorghulis.\+music.\+Artist\+Manager.\+load\+Artists()}}.
+
+
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_ab79f4c8806bcb5f2518f527c0ec91a42}\index{com.valarmorghulis.music.ArtistManager@{com.valarmorghulis.music.ArtistManager}!addArtist@{addArtist}}
+\index{addArtist@{addArtist}!com.valarmorghulis.music.ArtistManager@{com.valarmorghulis.music.ArtistManager}}
+\doxysubsubsection{\texorpdfstring{addArtist()}{addArtist()}}
+{\footnotesize\ttfamily \label{classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_ab79f4c8806bcb5f2518f527c0ec91a42} 
+boolean com.\+valarmorghulis.\+music.\+Artist\+Manager.\+add\+Artist (\begin{DoxyParamCaption}\item[{String}]{artist\+Name}{}\end{DoxyParamCaption})}
+
+
+
+Adds a new artist to the manager. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em artist\+Name} & The name of the artist to add. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+True if the artist was added successfully, false otherwise.
+\end{DoxyReturn}
+This method trims the artist name, checks for validity and uniqueness, and then adds the artist to the hash table. It also saves the updated table to persistent storage. 
+
+Definition at line \mbox{\hyperlink{_artist_manager_8java_source_l00091}{91}} of file \mbox{\hyperlink{_artist_manager_8java_source}{Artist\+Manager.\+java}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00091\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00092\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (artistName\ ==\ \textcolor{keyword}{null}\ ||\ artistName.trim().isEmpty()\ ||\ artistTable.get(artistName.trim().toLowerCase())\ !=\ \textcolor{keyword}{null})\ \{}
+\DoxyCodeLine{00093\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \textcolor{keyword}{false};}
+\DoxyCodeLine{00094\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00095\ \ \ \ \ \ \ \ \ Artist\ newArtist\ =\ \textcolor{keyword}{new}\ Artist(artistName.trim());}
+\DoxyCodeLine{00096\ \ \ \ \ \ \ \ \ artistTable.put(newArtist.getArtistName().toLowerCase(),\ newArtist);}
+\DoxyCodeLine{00097\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_a21a7c907d178d4232b94610f9ef600d3}{saveArtists}}();}
+\DoxyCodeLine{00098\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \textcolor{keyword}{true};}
+\DoxyCodeLine{00099\ \ \ \ \ \}}
+
+\end{DoxyCode}
+
+
+References \mbox{\hyperlink{_hash_table_8java_source_l00123}{com.\+valarmorghulis.\+music.\+Hash\+Table$<$ K, V $>$.\+get()}}, \mbox{\hyperlink{_artist_8java_source_l00042}{com.\+valarmorghulis.\+music.\+Artist.\+get\+Artist\+Name()}}, \mbox{\hyperlink{_hash_table_8java_source_l00100}{com.\+valarmorghulis.\+music.\+Hash\+Table$<$ K, V $>$.\+put()}}, and \mbox{\hyperlink{_artist_manager_8java_source_l00073}{com.\+valarmorghulis.\+music.\+Artist\+Manager.\+save\+Artists()}}.
+
+\Hypertarget{classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_a741cbd63a9990017d296e99479eaa886}\index{com.valarmorghulis.music.ArtistManager@{com.valarmorghulis.music.ArtistManager}!addCollaboration@{addCollaboration}}
+\index{addCollaboration@{addCollaboration}!com.valarmorghulis.music.ArtistManager@{com.valarmorghulis.music.ArtistManager}}
+\doxysubsubsection{\texorpdfstring{addCollaboration()}{addCollaboration()}}
+{\footnotesize\ttfamily \label{classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_a741cbd63a9990017d296e99479eaa886} 
+boolean com.\+valarmorghulis.\+music.\+Artist\+Manager.\+add\+Collaboration (\begin{DoxyParamCaption}\item[{String}]{artist\+Name1}{, }\item[{String}]{artist\+Name2}{}\end{DoxyParamCaption})}
+
+
+
+Adds a collaboration between two artists. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em artist\+Name1} & The name of the first artist. \\
+\hline
+{\em artist\+Name2} & The name of the second artist. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+True if the collaboration was added successfully, false otherwise.
+\end{DoxyReturn}
+This method ensures that both artists exist and are not the same. It then establishes a mutual collaboration between the two artists and saves the changes. 
+
+Definition at line \mbox{\hyperlink{_artist_manager_8java_source_l00165}{165}} of file \mbox{\hyperlink{_artist_manager_8java_source}{Artist\+Manager.\+java}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00165\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00166\ \ \ \ \ \ \ \ \ Artist\ artist1\ =\ artistTable.get(artistName1.trim().toLowerCase());}
+\DoxyCodeLine{00167\ \ \ \ \ \ \ \ \ Artist\ artist2\ =\ artistTable.get(artistName2.trim().toLowerCase());}
+\DoxyCodeLine{00168\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (artist1\ !=\ \textcolor{keyword}{null}\ \&\&\ artist2\ !=\ \textcolor{keyword}{null}\ \&\&\ !artist1.equals(artist2))\ \{}
+\DoxyCodeLine{00169\ \ \ \ \ \ \ \ \ \ \ \ \ artist1.addCollaboration(artist2);}
+\DoxyCodeLine{00170\ \ \ \ \ \ \ \ \ \ \ \ \ \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_a21a7c907d178d4232b94610f9ef600d3}{saveArtists}}();}
+\DoxyCodeLine{00171\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \textcolor{keyword}{true};}
+\DoxyCodeLine{00172\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00173\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \textcolor{keyword}{false};}
+\DoxyCodeLine{00174\ \ \ \ \ \}}
+
+\end{DoxyCode}
+
+
+References \mbox{\hyperlink{_artist_8java_source_l00072}{com.\+valarmorghulis.\+music.\+Artist.\+add\+Collaboration()}}, \mbox{\hyperlink{_artist_8java_source_l00110}{com.\+valarmorghulis.\+music.\+Artist.\+equals()}}, \mbox{\hyperlink{_hash_table_8java_source_l00123}{com.\+valarmorghulis.\+music.\+Hash\+Table$<$ K, V $>$.\+get()}}, and \mbox{\hyperlink{_artist_manager_8java_source_l00073}{com.\+valarmorghulis.\+music.\+Artist\+Manager.\+save\+Artists()}}.
+
+\Hypertarget{classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_a0de26d0002b879f38c3d2d7fa4cea3fd}\index{com.valarmorghulis.music.ArtistManager@{com.valarmorghulis.music.ArtistManager}!getAllArtists@{getAllArtists}}
+\index{getAllArtists@{getAllArtists}!com.valarmorghulis.music.ArtistManager@{com.valarmorghulis.music.ArtistManager}}
+\doxysubsubsection{\texorpdfstring{getAllArtists()}{getAllArtists()}}
+{\footnotesize\ttfamily \label{classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_a0de26d0002b879f38c3d2d7fa4cea3fd} 
+Collection$<$ \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_artist}{Artist}} $>$ com.\+valarmorghulis.\+music.\+Artist\+Manager.\+get\+All\+Artists (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Retrieves all artists managed by the \doxylink{classcom_1_1valarmorghulis_1_1music_1_1_artist_manager}{Artist\+Manager}. 
+
+\begin{DoxyReturn}{Returns}
+A collection of all artists.
+\end{DoxyReturn}
+This method returns all the artist objects stored in the hash table. 
+
+Definition at line \mbox{\hyperlink{_artist_manager_8java_source_l00204}{204}} of file \mbox{\hyperlink{_artist_manager_8java_source}{Artist\+Manager.\+java}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00204\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00205\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ artistTable.values();}
+\DoxyCodeLine{00206\ \ \ \ \ \}}
+
+\end{DoxyCode}
+
+
+References \mbox{\hyperlink{_hash_table_8java_source_l00196}{com.\+valarmorghulis.\+music.\+Hash\+Table$<$ K, V $>$.\+values()}}.
+
+
+
+Referenced by \mbox{\hyperlink{_graph_traversal_8java_source_l00191}{com.\+valarmorghulis.\+music.\+Graph\+Traversal.\+find\+Connected\+Components()}}.
+
+\Hypertarget{classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_a9ae562f500df0816598a45216714ec27}\index{com.valarmorghulis.music.ArtistManager@{com.valarmorghulis.music.ArtistManager}!getArtist@{getArtist}}
+\index{getArtist@{getArtist}!com.valarmorghulis.music.ArtistManager@{com.valarmorghulis.music.ArtistManager}}
+\doxysubsubsection{\texorpdfstring{getArtist()}{getArtist()}}
+{\footnotesize\ttfamily \label{classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_a9ae562f500df0816598a45216714ec27} 
+\mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_artist}{Artist}} com.\+valarmorghulis.\+music.\+Artist\+Manager.\+get\+Artist (\begin{DoxyParamCaption}\item[{String}]{artist\+Name}{}\end{DoxyParamCaption})}
+
+
+
+Retrieves a specific artist by name. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em artist\+Name} & The name of the artist to retrieve. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+The \doxylink{classcom_1_1valarmorghulis_1_1music_1_1_artist}{Artist} object if found, or null otherwise.
+\end{DoxyReturn}
+This method searches the hash table for an artist with the specified name. 
+
+Definition at line \mbox{\hyperlink{_artist_manager_8java_source_l00216}{216}} of file \mbox{\hyperlink{_artist_manager_8java_source}{Artist\+Manager.\+java}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00216\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00217\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ artistTable.get(artistName.trim().toLowerCase());}
+\DoxyCodeLine{00218\ \ \ \ \ \}}
+
+\end{DoxyCode}
+
+
+References \mbox{\hyperlink{_hash_table_8java_source_l00123}{com.\+valarmorghulis.\+music.\+Hash\+Table$<$ K, V $>$.\+get()}}.
+
+
+
+Referenced by \mbox{\hyperlink{_graph_traversal_8java_source_l00035}{com.\+valarmorghulis.\+music.\+Graph\+Traversal.\+bfs()}}, \mbox{\hyperlink{_graph_traversal_8java_source_l00122}{com.\+valarmorghulis.\+music.\+Graph\+Traversal.\+bfs\+Traversal()}}, \mbox{\hyperlink{_graph_traversal_8java_source_l00079}{com.\+valarmorghulis.\+music.\+Graph\+Traversal.\+dfs()}}, and \mbox{\hyperlink{_graph_traversal_8java_source_l00157}{com.\+valarmorghulis.\+music.\+Graph\+Traversal.\+dfs\+Traversal()}}.
+
+\Hypertarget{classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_a414676edb6aece454521da2f6933edef}\index{com.valarmorghulis.music.ArtistManager@{com.valarmorghulis.music.ArtistManager}!loadArtists@{loadArtists}}
+\index{loadArtists@{loadArtists}!com.valarmorghulis.music.ArtistManager@{com.valarmorghulis.music.ArtistManager}}
+\doxysubsubsection{\texorpdfstring{loadArtists()}{loadArtists()}}
+{\footnotesize\ttfamily \label{classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_a414676edb6aece454521da2f6933edef} 
+\mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_hash_table}{Hash\+Table}}$<$ String, \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_artist}{Artist}} $>$ com.\+valarmorghulis.\+music.\+Artist\+Manager.\+load\+Artists (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [protected]}}
+
+
+
+Loads artists from the storage file into the hash table. 
+
+\begin{DoxyReturn}{Returns}
+A hash table containing all loaded artists.
+\end{DoxyReturn}
+This method attempts to read the artist data from a binary file. If the file does not exist or an error occurs during reading, a new empty hash table is created. 
+
+Definition at line \mbox{\hyperlink{_artist_manager_8java_source_l00049}{49}} of file \mbox{\hyperlink{_artist_manager_8java_source}{Artist\+Manager.\+java}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00049\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00050\ \ \ \ \ \ \ \ \ HashTable<String,\ Artist>\ table\ =\ \textcolor{keyword}{new}\ HashTable<>(tableSize);}
+\DoxyCodeLine{00051\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{try}\ (ObjectInputStream\ ois\ =\ \textcolor{keyword}{new}\ ObjectInputStream(\textcolor{keyword}{new}\ FileInputStream(ARTIST\_FILE)))\ \{}
+\DoxyCodeLine{00052\ \ \ \ \ \ \ \ \ \ \ \ \ Object\ obj\ =\ ois.readObject();}
+\DoxyCodeLine{00053\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ Compatibility\ check\ for\ older\ versions\ using\ instanceof}}
+\DoxyCodeLine{00054\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (obj\ instanceof\ HashTable<?,\ ?>)\ \{}
+\DoxyCodeLine{00055\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ table\ =\ (HashTable<String,\ Artist>)\ obj;}
+\DoxyCodeLine{00056\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00057\ \ \ \ \ \ \ \ \ \}\ \textcolor{keywordflow}{catch}\ (FileNotFoundException\ e)\ \{}
+\DoxyCodeLine{00058\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ If\ file\ does\ not\ exist,\ create\ an\ empty\ table}}
+\DoxyCodeLine{00059\ \ \ \ \ \ \ \ \ \ \ \ \ table\ =\ \textcolor{keyword}{new}\ HashTable<>(tableSize);}
+\DoxyCodeLine{00060\ \ \ \ \ \ \ \ \ \}\ \textcolor{keywordflow}{catch}\ (IOException\ |\ ClassNotFoundException\ e)\ \{}
+\DoxyCodeLine{00061\ \ \ \ \ \ \ \ \ \ \ \ \ e.printStackTrace();}
+\DoxyCodeLine{00062\ \ \ \ \ \ \ \ \ \ \ \ \ table\ =\ \textcolor{keyword}{new}\ HashTable<>(tableSize);}
+\DoxyCodeLine{00063\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00064\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ table;}
+\DoxyCodeLine{00065\ \ \ \ \ \}}
+
+\end{DoxyCode}
+
+
+Referenced by \mbox{\hyperlink{_artist_manager_8java_source_l00035}{com.\+valarmorghulis.\+music.\+Artist\+Manager.\+Artist\+Manager()}}.
+
+\Hypertarget{classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_aa5e6470919f0043d2df7371397e73874}\index{com.valarmorghulis.music.ArtistManager@{com.valarmorghulis.music.ArtistManager}!removeArtist@{removeArtist}}
+\index{removeArtist@{removeArtist}!com.valarmorghulis.music.ArtistManager@{com.valarmorghulis.music.ArtistManager}}
+\doxysubsubsection{\texorpdfstring{removeArtist()}{removeArtist()}}
+{\footnotesize\ttfamily \label{classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_aa5e6470919f0043d2df7371397e73874} 
+boolean com.\+valarmorghulis.\+music.\+Artist\+Manager.\+remove\+Artist (\begin{DoxyParamCaption}\item[{String}]{artist\+Name}{}\end{DoxyParamCaption})}
+
+
+
+Removes an existing artist from the manager. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em artist\+Name} & The name of the artist to remove. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+True if the artist was removed successfully, false otherwise.
+\end{DoxyReturn}
+This method retrieves the artist from the hash table, removes all collaborations associated with the artist, and then removes the artist from the hash table. It also saves the updated table to persistent storage. 
+
+Definition at line \mbox{\hyperlink{_artist_manager_8java_source_l00111}{111}} of file \mbox{\hyperlink{_artist_manager_8java_source}{Artist\+Manager.\+java}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00111\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00112\ \ \ \ \ \ \ \ \ Artist\ artist\ =\ artistTable.get(artistName.trim().toLowerCase());}
+\DoxyCodeLine{00113\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (artist\ !=\ \textcolor{keyword}{null})\ \{}
+\DoxyCodeLine{00114\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ Remove\ collaborations}}
+\DoxyCodeLine{00115\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{for}\ (Artist\ collaborator\ :\ artist.getCollaborations())\ \{}
+\DoxyCodeLine{00116\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ collaborator.getCollaborations().remove(artist);}
+\DoxyCodeLine{00117\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00118\ \ \ \ \ \ \ \ \ \ \ \ \ artistTable.remove(artistName.trim().toLowerCase());}
+\DoxyCodeLine{00119\ \ \ \ \ \ \ \ \ \ \ \ \ \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_a21a7c907d178d4232b94610f9ef600d3}{saveArtists}}();}
+\DoxyCodeLine{00120\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \textcolor{keyword}{true};}
+\DoxyCodeLine{00121\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00122\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \textcolor{keyword}{false};}
+\DoxyCodeLine{00123\ \ \ \ \ \}}
+
+\end{DoxyCode}
+
+
+References \mbox{\hyperlink{_hash_table_8java_source_l00123}{com.\+valarmorghulis.\+music.\+Hash\+Table$<$ K, V $>$.\+get()}}, \mbox{\hyperlink{_artist_8java_source_l00060}{com.\+valarmorghulis.\+music.\+Artist.\+get\+Collaborations()}}, \mbox{\hyperlink{_hash_table_8java_source_l00140}{com.\+valarmorghulis.\+music.\+Hash\+Table$<$ K, V $>$.\+remove()}}, and \mbox{\hyperlink{_artist_manager_8java_source_l00073}{com.\+valarmorghulis.\+music.\+Artist\+Manager.\+save\+Artists()}}.
+
+\Hypertarget{classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_aceb49ce68824e74100bc6fac6d0dbe79}\index{com.valarmorghulis.music.ArtistManager@{com.valarmorghulis.music.ArtistManager}!removeCollaboration@{removeCollaboration}}
+\index{removeCollaboration@{removeCollaboration}!com.valarmorghulis.music.ArtistManager@{com.valarmorghulis.music.ArtistManager}}
+\doxysubsubsection{\texorpdfstring{removeCollaboration()}{removeCollaboration()}}
+{\footnotesize\ttfamily \label{classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_aceb49ce68824e74100bc6fac6d0dbe79} 
+boolean com.\+valarmorghulis.\+music.\+Artist\+Manager.\+remove\+Collaboration (\begin{DoxyParamCaption}\item[{String}]{artist\+Name1}{, }\item[{String}]{artist\+Name2}{}\end{DoxyParamCaption})}
+
+
+
+Removes a collaboration between two artists. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em artist\+Name1} & The name of the first artist. \\
+\hline
+{\em artist\+Name2} & The name of the second artist. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+True if the collaboration was removed successfully, false otherwise.
+\end{DoxyReturn}
+This method ensures that both artists exist and that a collaboration between them exists. It then removes the mutual collaboration and saves the changes. 
+
+Definition at line \mbox{\hyperlink{_artist_manager_8java_source_l00186}{186}} of file \mbox{\hyperlink{_artist_manager_8java_source}{Artist\+Manager.\+java}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00186\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00187\ \ \ \ \ \ \ \ \ Artist\ artist1\ =\ artistTable.get(artistName1.trim().toLowerCase());}
+\DoxyCodeLine{00188\ \ \ \ \ \ \ \ \ Artist\ artist2\ =\ artistTable.get(artistName2.trim().toLowerCase());}
+\DoxyCodeLine{00189\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (artist1\ !=\ \textcolor{keyword}{null}\ \&\&\ artist2\ !=\ \textcolor{keyword}{null}\ \&\&\ artist1.getCollaborations().contains(artist2))\ \{}
+\DoxyCodeLine{00190\ \ \ \ \ \ \ \ \ \ \ \ \ artist1.removeCollaboration(artist2);}
+\DoxyCodeLine{00191\ \ \ \ \ \ \ \ \ \ \ \ \ \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_a21a7c907d178d4232b94610f9ef600d3}{saveArtists}}();}
+\DoxyCodeLine{00192\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \textcolor{keyword}{true};}
+\DoxyCodeLine{00193\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00194\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \textcolor{keyword}{false};}
+\DoxyCodeLine{00195\ \ \ \ \ \}}
+
+\end{DoxyCode}
+
+
+References \mbox{\hyperlink{_hash_table_8java_source_l00123}{com.\+valarmorghulis.\+music.\+Hash\+Table$<$ K, V $>$.\+get()}}, \mbox{\hyperlink{_artist_8java_source_l00060}{com.\+valarmorghulis.\+music.\+Artist.\+get\+Collaborations()}}, \mbox{\hyperlink{_artist_8java_source_l00086}{com.\+valarmorghulis.\+music.\+Artist.\+remove\+Collaboration()}}, and \mbox{\hyperlink{_artist_manager_8java_source_l00073}{com.\+valarmorghulis.\+music.\+Artist\+Manager.\+save\+Artists()}}.
+
+\Hypertarget{classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_a21a7c907d178d4232b94610f9ef600d3}\index{com.valarmorghulis.music.ArtistManager@{com.valarmorghulis.music.ArtistManager}!saveArtists@{saveArtists}}
+\index{saveArtists@{saveArtists}!com.valarmorghulis.music.ArtistManager@{com.valarmorghulis.music.ArtistManager}}
+\doxysubsubsection{\texorpdfstring{saveArtists()}{saveArtists()}}
+{\footnotesize\ttfamily \label{classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_a21a7c907d178d4232b94610f9ef600d3} 
+void com.\+valarmorghulis.\+music.\+Artist\+Manager.\+save\+Artists (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [protected]}}
+
+
+
+Saves the current state of artists to the storage file. 
+
+This method serializes the hash table containing all artists and writes it to a binary file for persistent storage. 
+
+Definition at line \mbox{\hyperlink{_artist_manager_8java_source_l00073}{73}} of file \mbox{\hyperlink{_artist_manager_8java_source}{Artist\+Manager.\+java}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00073\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00074\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{try}\ (ObjectOutputStream\ oos\ =\ \textcolor{keyword}{new}\ ObjectOutputStream(\textcolor{keyword}{new}\ FileOutputStream(ARTIST\_FILE)))\ \{}
+\DoxyCodeLine{00075\ \ \ \ \ \ \ \ \ \ \ \ \ oos.writeObject(artistTable);}
+\DoxyCodeLine{00076\ \ \ \ \ \ \ \ \ \}\ \textcolor{keywordflow}{catch}\ (IOException\ e)\ \{}
+\DoxyCodeLine{00077\ \ \ \ \ \ \ \ \ \ \ \ \ e.printStackTrace();}
+\DoxyCodeLine{00078\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00079\ \ \ \ \ \}}
+
+\end{DoxyCode}
+
+
+Referenced by \mbox{\hyperlink{_artist_manager_8java_source_l00091}{com.\+valarmorghulis.\+music.\+Artist\+Manager.\+add\+Artist()}}, \mbox{\hyperlink{_artist_manager_8java_source_l00165}{com.\+valarmorghulis.\+music.\+Artist\+Manager.\+add\+Collaboration()}}, \mbox{\hyperlink{_artist_manager_8java_source_l00111}{com.\+valarmorghulis.\+music.\+Artist\+Manager.\+remove\+Artist()}}, \mbox{\hyperlink{_artist_manager_8java_source_l00186}{com.\+valarmorghulis.\+music.\+Artist\+Manager.\+remove\+Collaboration()}}, and \mbox{\hyperlink{_artist_manager_8java_source_l00135}{com.\+valarmorghulis.\+music.\+Artist\+Manager.\+update\+Artist()}}.
+
+\Hypertarget{classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_a6cc49e79d2857a089539ecccd49e6bdb}\index{com.valarmorghulis.music.ArtistManager@{com.valarmorghulis.music.ArtistManager}!updateArtist@{updateArtist}}
+\index{updateArtist@{updateArtist}!com.valarmorghulis.music.ArtistManager@{com.valarmorghulis.music.ArtistManager}}
+\doxysubsubsection{\texorpdfstring{updateArtist()}{updateArtist()}}
+{\footnotesize\ttfamily \label{classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_a6cc49e79d2857a089539ecccd49e6bdb} 
+boolean com.\+valarmorghulis.\+music.\+Artist\+Manager.\+update\+Artist (\begin{DoxyParamCaption}\item[{String}]{old\+Name}{, }\item[{String}]{new\+Name}{}\end{DoxyParamCaption})}
+
+
+
+Updates the name of an existing artist. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em old\+Name} & The current name of the artist. \\
+\hline
+{\em new\+Name} & The new name to assign to the artist. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+True if the artist was updated successfully, false otherwise.
+\end{DoxyReturn}
+This method ensures that the new name is valid and not already taken. It then updates the artist\textquotesingle{}s name in the hash table and saves the changes. 
+
+Definition at line \mbox{\hyperlink{_artist_manager_8java_source_l00135}{135}} of file \mbox{\hyperlink{_artist_manager_8java_source}{Artist\+Manager.\+java}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00135\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00136\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (newName\ ==\ \textcolor{keyword}{null}\ ||\ newName.trim().isEmpty())\ \{}
+\DoxyCodeLine{00137\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \textcolor{keyword}{false};}
+\DoxyCodeLine{00138\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00139\ \ \ \ \ \ \ \ \ oldName\ =\ oldName.trim();}
+\DoxyCodeLine{00140\ \ \ \ \ \ \ \ \ newName\ =\ newName.trim();}
+\DoxyCodeLine{00141\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (!oldName.equalsIgnoreCase(newName)\ \&\&\ artistTable.get(newName.toLowerCase())\ !=\ \textcolor{keyword}{null})\ \{}
+\DoxyCodeLine{00142\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \textcolor{keyword}{false};\ \textcolor{comment}{//\ An\ artist\ with\ the\ new\ name\ already\ exists}}
+\DoxyCodeLine{00143\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00144\ \ \ \ \ \ \ \ \ Artist\ artist\ =\ artistTable.get(oldName.toLowerCase());}
+\DoxyCodeLine{00145\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (artist\ !=\ \textcolor{keyword}{null})\ \{}
+\DoxyCodeLine{00146\ \ \ \ \ \ \ \ \ \ \ \ \ artist.setArtistName(newName);}
+\DoxyCodeLine{00147\ \ \ \ \ \ \ \ \ \ \ \ \ artistTable.remove(oldName.toLowerCase());}
+\DoxyCodeLine{00148\ \ \ \ \ \ \ \ \ \ \ \ \ artistTable.put(newName.toLowerCase(),\ artist);}
+\DoxyCodeLine{00149\ \ \ \ \ \ \ \ \ \ \ \ \ \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_a21a7c907d178d4232b94610f9ef600d3}{saveArtists}}();}
+\DoxyCodeLine{00150\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \textcolor{keyword}{true};}
+\DoxyCodeLine{00151\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00152\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \textcolor{keyword}{false};}
+\DoxyCodeLine{00153\ \ \ \ \ \}}
+
+\end{DoxyCode}
+
+
+References \mbox{\hyperlink{_hash_table_8java_source_l00123}{com.\+valarmorghulis.\+music.\+Hash\+Table$<$ K, V $>$.\+get()}}, \mbox{\hyperlink{_hash_table_8java_source_l00100}{com.\+valarmorghulis.\+music.\+Hash\+Table$<$ K, V $>$.\+put()}}, \mbox{\hyperlink{_hash_table_8java_source_l00140}{com.\+valarmorghulis.\+music.\+Hash\+Table$<$ K, V $>$.\+remove()}}, \mbox{\hyperlink{_artist_manager_8java_source_l00073}{com.\+valarmorghulis.\+music.\+Artist\+Manager.\+save\+Artists()}}, and \mbox{\hyperlink{_artist_8java_source_l00051}{com.\+valarmorghulis.\+music.\+Artist.\+set\+Artist\+Name()}}.
+
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+music-\/app/src/main/java/com/valarmorghulis/music/\mbox{\hyperlink{_artist_manager_8java}{Artist\+Manager.\+java}}\end{DoxyCompactItemize}

@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.12.0" xml:lang="en-US">
+  <compounddef id="dir_3562352f23a3e3e18385bbe576e9e68a" kind="dir">
+    <compoundname>music-app/src/main/java/com/valarmorghulis</compoundname>
+    <innerdir refid="dir_d8b7301dfa872605f644fd48749bc1aa">music-app/src/main/java/com/valarmorghulis/music</innerdir>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="music-app/src/main/java/com/valarmorghulis/"/>
+  </compounddef>
+</doxygen>

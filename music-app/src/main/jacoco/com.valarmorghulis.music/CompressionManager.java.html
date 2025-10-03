@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"><html xmlns="http://www.w3.org/1999/xhtml" lang="en"><head><meta http-equiv="Content-Type" content="text/html;charset=UTF-8"/><link rel="stylesheet" href="../jacoco-resources/report.css" type="text/css"/><link rel="shortcut icon" href="../jacoco-resources/report.gif" type="image/gif"/><title>CompressionManager.java</title><link rel="stylesheet" href="../jacoco-resources/prettify.css" type="text/css"/><script type="text/javascript" src="../jacoco-resources/prettify.js"></script></head><body onload="window['PR_TAB_WIDTH']=4;prettyPrint()"><div class="breadcrumb" id="breadcrumb"><span class="info"><a href="../jacoco-sessions.html" class="el_session">Sessions</a></span><a href="../index.html" class="el_report">music-app</a> &gt; <a href="index.source.html" class="el_package">com.valarmorghulis.music</a> &gt; <span class="el_source">CompressionManager.java</span></div><h1>CompressionManager.java</h1><pre class="source lang-java linenums">package com.valarmorghulis.music;
+
+import java.io.ByteArrayInputStream;
+import java.io.ByteArrayOutputStream;
+import java.io.IOException;
+import java.util.zip.*;
+
+/**
+ * @class CompressionManager
+ * @brief Provides methods for compressing and decompressing text and files.
+ *
+ * @details This class utilizes Java's built-in compression libraries to perform
+ * text and file compression using the Deflater and Inflater streams. It supports
+ * compressing strings into byte arrays and decompressing byte arrays back into strings.
+ * Additionally, it includes methods for compressing and decompressing files, specifically
+ * text files in this implementation.
+ */
+<span class="fc" id="L18">public class CompressionManager {</span>
+
+    /**
+     * @brief Compresses the given text data into a byte array using Deflater.
+     *
+     * @param data The string data to compress.
+     * @return A byte array representing the compressed data, or null if input is invalid.
+     * @throws IOException If an I/O error occurs during compression.
+     *
+     * @details This method checks if the input data is valid, then uses a DeflaterOutputStream
+     * with the best compression level to compress the UTF-8 encoded bytes of the input string.
+     */
+    public byte[] compressText(String data) throws IOException {
+<span class="pc bpc" id="L31" title="2 of 4 branches missed.">        if (data == null || data.length() == 0) {</span>
+<span class="nc" id="L32">            return null;</span>
+        }
+<span class="fc" id="L34">        ByteArrayOutputStream bos = new ByteArrayOutputStream();</span>
+<span class="fc" id="L35">        DeflaterOutputStream dos = new DeflaterOutputStream(bos, new Deflater(Deflater.BEST_COMPRESSION));</span>
+<span class="fc" id="L36">        dos.write(data.getBytes(&quot;UTF-8&quot;));</span>
+<span class="fc" id="L37">        dos.close();</span>
+<span class="fc" id="L38">        return bos.toByteArray();</span>
+    }
+
+    /**
+     * @brief Decompresses the given byte array back into a string using Inflater.
+     *
+     * @param compressedData The byte array containing compressed data.
+     * @return The decompressed string, or null if input is invalid.
+     * @throws IOException If an I/O error occurs during decompression.
+     *
+     * @details This method checks if the input byte array is valid, then uses an InflaterInputStream
+     * to decompress the data. The decompressed bytes are then converted back into a UTF-8 string.
+     */
+    public String decompressText(byte[] compressedData) throws IOException {
+<span class="pc bpc" id="L52" title="2 of 4 branches missed.">        if (compressedData == null || compressedData.length == 0) {</span>
+<span class="nc" id="L53">            return null;</span>
+        }
+<span class="fc" id="L55">        ByteArrayInputStream bis = new ByteArrayInputStream(compressedData);</span>
+<span class="fc" id="L56">        InflaterInputStream iis = new InflaterInputStream(bis, new Inflater());</span>
+<span class="fc" id="L57">        ByteArrayOutputStream bos = new ByteArrayOutputStream();</span>
+<span class="fc" id="L58">        byte[] buffer = new byte[1024];</span>
+        int len;
+<span class="fc bfc" id="L60" title="All 2 branches covered.">        while ((len = iis.read(buffer)) &gt; 0) {</span>
+<span class="fc" id="L61">            bos.write(buffer, 0, len);</span>
+        }
+<span class="fc" id="L63">        iis.close();</span>
+<span class="fc" id="L64">        return new String(bos.toByteArray(), &quot;UTF-8&quot;);</span>
+    }
+
+    /**
+     * @brief Compresses a file located at the given file path.
+     *
+     * @param filePath The path to the file to compress.
+     * @return A byte array representing the compressed file data.
+     * @throws IOException If an I/O error occurs during file reading or compression.
+     *
+     * @details This method reads the entire content of the specified file as a UTF-8 string,
+     * then compresses it using the `compressText` method. Note that this implementation
+     * is currently only valid for text files.
+     */
+    public byte[] compressFile(String filePath) throws IOException {
+        // File reading and compression operations
+        // This example is only valid for text files
+<span class="nc" id="L81">        String data = new String(java.nio.file.Files.readAllBytes(java.nio.file.Paths.get(filePath)), &quot;UTF-8&quot;);</span>
+<span class="nc" id="L82">        return compressText(data);</span>
+    }
+
+    /**
+     * @brief Decompresses the given byte array back into a string.
+     *
+     * @param compressedData The byte array containing compressed file data.
+     * @return The decompressed string representing the original file content.
+     * @throws IOException If an I/O error occurs during decompression.
+     *
+     * @details This method uses the `decompressText` method to convert the compressed byte array
+     * back into the original string data.
+     */
+    public String decompressFile(byte[] compressedData) throws IOException {
+<span class="nc" id="L96">        return decompressText(compressedData);</span>
+    }
+}
+</pre><div class="footer"><span class="right">Created with <a href="http://www.jacoco.org/jacoco">JaCoCo</a> 0.8.7.202105040129</span></div></body></html>

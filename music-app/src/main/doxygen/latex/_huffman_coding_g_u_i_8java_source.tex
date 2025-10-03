@@ -1,0 +1,127 @@
+\doxysection{Huffman\+Coding\+GUI.\+java}
+\hypertarget{_huffman_coding_g_u_i_8java_source}{}\label{_huffman_coding_g_u_i_8java_source}\index{music-\/app/src/main/java/com/valarmorghulis/music/HuffmanCodingGUI.java@{music-\/app/src/main/java/com/valarmorghulis/music/HuffmanCodingGUI.java}}
+\mbox{\hyperlink{_huffman_coding_g_u_i_8java}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\Hypertarget{_huffman_coding_g_u_i_8java_source_l00001}00001\ }
+\DoxyCodeLine{\Hypertarget{_huffman_coding_g_u_i_8java_source_l00006}00006\ \textcolor{keyword}{package\ }com.valarmorghulis.music;}
+\DoxyCodeLine{\Hypertarget{_huffman_coding_g_u_i_8java_source_l00007}00007\ }
+\DoxyCodeLine{\Hypertarget{_huffman_coding_g_u_i_8java_source_l00008}00008\ \textcolor{keyword}{import}\ java.awt.BorderLayout;}
+\DoxyCodeLine{\Hypertarget{_huffman_coding_g_u_i_8java_source_l00009}00009\ \textcolor{keyword}{import}\ java.awt.GridLayout;}
+\DoxyCodeLine{\Hypertarget{_huffman_coding_g_u_i_8java_source_l00010}00010\ \textcolor{keyword}{import}\ java.io.IOException;}
+\DoxyCodeLine{\Hypertarget{_huffman_coding_g_u_i_8java_source_l00011}00011\ \textcolor{keyword}{import}\ java.util.Arrays;}
+\DoxyCodeLine{\Hypertarget{_huffman_coding_g_u_i_8java_source_l00012}00012\ }
+\DoxyCodeLine{\Hypertarget{_huffman_coding_g_u_i_8java_source_l00013}00013\ \textcolor{keyword}{import}\ javax.swing.*;}
+\DoxyCodeLine{\Hypertarget{_huffman_coding_g_u_i_8java_source_l00014}00014\ \textcolor{keyword}{import}\ java.awt.Font;}
+\DoxyCodeLine{\Hypertarget{_huffman_coding_g_u_i_8java_source_l00015}00015\ \textcolor{keyword}{import}\ java.awt.Color;}
+\DoxyCodeLine{\Hypertarget{_huffman_coding_g_u_i_8java_source_l00016}00016\ \textcolor{keyword}{import}\ javax.swing.border.TitledBorder;}
+\DoxyCodeLine{\Hypertarget{_huffman_coding_g_u_i_8java_source_l00017}00017\ \textcolor{keyword}{import}\ javax.swing.border.EtchedBorder;}
+\DoxyCodeLine{\Hypertarget{_huffman_coding_g_u_i_8java_source_l00018}00018\ }
+\DoxyCodeLine{\Hypertarget{_huffman_coding_g_u_i_8java_source_l00024}00024\ \textcolor{keyword}{class\ }HuffmanCodingGUI\ \textcolor{keyword}{extends}\ JFrame\ \{}
+\DoxyCodeLine{\Hypertarget{_huffman_coding_g_u_i_8java_source_l00028}00028\ \ \ \ \ \textcolor{keyword}{private}\ SongManager\ songManager;}
+\DoxyCodeLine{\Hypertarget{_huffman_coding_g_u_i_8java_source_l00029}00029\ }
+\DoxyCodeLine{\Hypertarget{_huffman_coding_g_u_i_8java_source_l00033}00033\ \ \ \ \ \textcolor{keyword}{private}\ JTextField\ inputField;}
+\DoxyCodeLine{\Hypertarget{_huffman_coding_g_u_i_8java_source_l00034}00034\ }
+\DoxyCodeLine{\Hypertarget{_huffman_coding_g_u_i_8java_source_l00038}00038\ \ \ \ \ \textcolor{keyword}{private}\ JTextArea\ outputArea;}
+\DoxyCodeLine{\Hypertarget{_huffman_coding_g_u_i_8java_source_l00039}00039\ }
+\DoxyCodeLine{\Hypertarget{_huffman_coding_g_u_i_8java_source_l00043}00043\ \ \ \ \ \textcolor{keyword}{private}\ JButton\ compressButton;}
+\DoxyCodeLine{\Hypertarget{_huffman_coding_g_u_i_8java_source_l00044}00044\ }
+\DoxyCodeLine{\Hypertarget{_huffman_coding_g_u_i_8java_source_l00048}00048\ \ \ \ \ \textcolor{keyword}{private}\ JButton\ decompressButton;}
+\DoxyCodeLine{\Hypertarget{_huffman_coding_g_u_i_8java_source_l00049}00049\ }
+\DoxyCodeLine{\Hypertarget{_huffman_coding_g_u_i_8java_source_l00054}00054\ \ \ \ \ \textcolor{keyword}{public}\ HuffmanCodingGUI(SongManager\ songManager)\ \{}
+\DoxyCodeLine{\Hypertarget{_huffman_coding_g_u_i_8java_source_l00055}00055\ \ \ \ \ \ \ \ \ getContentPane().setBackground(Color.BLACK);}
+\DoxyCodeLine{\Hypertarget{_huffman_coding_g_u_i_8java_source_l00056}00056\ \ \ \ \ \ \ \ \ this.songManager\ =\ songManager;}
+\DoxyCodeLine{\Hypertarget{_huffman_coding_g_u_i_8java_source_l00057}00057\ \ \ \ \ \ \ \ \ setTitle(\textcolor{stringliteral}{"{}Huffman\ Coding\ for\ Content\ Compression"{}});}
+\DoxyCodeLine{\Hypertarget{_huffman_coding_g_u_i_8java_source_l00058}00058\ \ \ \ \ \ \ \ \ setSize(337,\ 260);}
+\DoxyCodeLine{\Hypertarget{_huffman_coding_g_u_i_8java_source_l00059}00059\ \ \ \ \ \ \ \ \ setDefaultCloseOperation(JFrame.DISPOSE\_ON\_CLOSE);}
+\DoxyCodeLine{\Hypertarget{_huffman_coding_g_u_i_8java_source_l00060}00060\ \ \ \ \ \ \ \ \ getContentPane().setLayout(\textcolor{keyword}{null});}
+\DoxyCodeLine{\Hypertarget{_huffman_coding_g_u_i_8java_source_l00061}00061\ }
+\DoxyCodeLine{\Hypertarget{_huffman_coding_g_u_i_8java_source_l00062}00062\ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ Giriş\ Paneli}}
+\DoxyCodeLine{\Hypertarget{_huffman_coding_g_u_i_8java_source_l00063}00063\ \ \ \ \ \ \ \ \ JPanel\ inputPanel\ =\ \textcolor{keyword}{new}\ JPanel();}
+\DoxyCodeLine{\Hypertarget{_huffman_coding_g_u_i_8java_source_l00064}00064\ \ \ \ \ \ \ \ \ inputPanel.setBackground(Color.BLACK);}
+\DoxyCodeLine{\Hypertarget{_huffman_coding_g_u_i_8java_source_l00065}00065\ \ \ \ \ \ \ \ \ inputPanel.setBounds(0,\ 0,\ 321,\ 72);}
+\DoxyCodeLine{\Hypertarget{_huffman_coding_g_u_i_8java_source_l00066}00066\ \ \ \ \ \ \ \ \ inputPanel.setBorder(\textcolor{keyword}{new}\ TitledBorder(\textcolor{keyword}{new}\ EtchedBorder(EtchedBorder.LOWERED,\ \textcolor{keyword}{new}\ Color(255,\ 255,\ 255),\ \textcolor{keyword}{new}\ Color(160,\ 160,\ 160)),\ \textcolor{stringliteral}{"{}Input\ Text"{}},\ TitledBorder.LEADING,\ TitledBorder.TOP,\ \textcolor{keyword}{null},\ Color.WHITE));}
+\DoxyCodeLine{\Hypertarget{_huffman_coding_g_u_i_8java_source_l00067}00067\ }
+\DoxyCodeLine{\Hypertarget{_huffman_coding_g_u_i_8java_source_l00068}00068\ \ \ \ \ \ \ \ \ inputField\ =\ \textcolor{keyword}{new}\ JTextField();}
+\DoxyCodeLine{\Hypertarget{_huffman_coding_g_u_i_8java_source_l00069}00069\ \ \ \ \ \ \ \ \ inputField.setBounds(10,\ 41,\ 302,\ 20);}
+\DoxyCodeLine{\Hypertarget{_huffman_coding_g_u_i_8java_source_l00070}00070\ \ \ \ \ \ \ \ \ inputPanel.setLayout(\textcolor{keyword}{null});}
+\DoxyCodeLine{\Hypertarget{_huffman_coding_g_u_i_8java_source_l00071}00071\ \ \ \ \ \ \ \ \ JLabel\ label\ =\ \textcolor{keyword}{new}\ JLabel(\textcolor{stringliteral}{"{}Enter\ text\ to\ compress:"{}});}
+\DoxyCodeLine{\Hypertarget{_huffman_coding_g_u_i_8java_source_l00072}00072\ \ \ \ \ \ \ \ \ label.setForeground(Color.WHITE);}
+\DoxyCodeLine{\Hypertarget{_huffman_coding_g_u_i_8java_source_l00073}00073\ \ \ \ \ \ \ \ \ label.setFont(\textcolor{keyword}{new}\ Font(\textcolor{stringliteral}{"{}Bookman\ Old\ Style"{}},\ Font.BOLD,\ 14));}
+\DoxyCodeLine{\Hypertarget{_huffman_coding_g_u_i_8java_source_l00074}00074\ \ \ \ \ \ \ \ \ label.setBounds(6,\ 16,\ 305,\ 20);}
+\DoxyCodeLine{\Hypertarget{_huffman_coding_g_u_i_8java_source_l00075}00075\ \ \ \ \ \ \ \ \ inputPanel.add(label);}
+\DoxyCodeLine{\Hypertarget{_huffman_coding_g_u_i_8java_source_l00076}00076\ \ \ \ \ \ \ \ \ inputPanel.add(inputField);}
+\DoxyCodeLine{\Hypertarget{_huffman_coding_g_u_i_8java_source_l00077}00077\ }
+\DoxyCodeLine{\Hypertarget{_huffman_coding_g_u_i_8java_source_l00078}00078\ \ \ \ \ \ \ \ \ getContentPane().add(inputPanel);}
+\DoxyCodeLine{\Hypertarget{_huffman_coding_g_u_i_8java_source_l00079}00079\ }
+\DoxyCodeLine{\Hypertarget{_huffman_coding_g_u_i_8java_source_l00080}00080\ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ Buton\ Paneli}}
+\DoxyCodeLine{\Hypertarget{_huffman_coding_g_u_i_8java_source_l00081}00081\ \ \ \ \ \ \ \ \ JPanel\ buttonPanel\ =\ \textcolor{keyword}{new}\ JPanel();}
+\DoxyCodeLine{\Hypertarget{_huffman_coding_g_u_i_8java_source_l00082}00082\ \ \ \ \ \ \ \ \ buttonPanel.setBackground(Color.BLACK);}
+\DoxyCodeLine{\Hypertarget{_huffman_coding_g_u_i_8java_source_l00083}00083\ \ \ \ \ \ \ \ \ buttonPanel.setBounds(0,\ 72,\ 321,\ 102);}
+\DoxyCodeLine{\Hypertarget{_huffman_coding_g_u_i_8java_source_l00084}00084\ }
+\DoxyCodeLine{\Hypertarget{_huffman_coding_g_u_i_8java_source_l00085}00085\ \ \ \ \ \ \ \ \ compressButton\ =\ \textcolor{keyword}{new}\ JButton(\textcolor{stringliteral}{"{}Compress"{}});}
+\DoxyCodeLine{\Hypertarget{_huffman_coding_g_u_i_8java_source_l00086}00086\ \ \ \ \ \ \ \ \ compressButton.setFont(\textcolor{keyword}{new}\ Font(\textcolor{stringliteral}{"{}Bookman\ Old\ Style"{}},\ Font.BOLD,\ 14));}
+\DoxyCodeLine{\Hypertarget{_huffman_coding_g_u_i_8java_source_l00087}00087\ \ \ \ \ \ \ \ \ compressButton.setBorderPainted(\textcolor{keyword}{false});}
+\DoxyCodeLine{\Hypertarget{_huffman_coding_g_u_i_8java_source_l00088}00088\ \ \ \ \ \ \ \ \ compressButton.setBackground(\textcolor{keyword}{new}\ Color(216,\ 191,\ 216));}
+\DoxyCodeLine{\Hypertarget{_huffman_coding_g_u_i_8java_source_l00089}00089\ \ \ \ \ \ \ \ \ compressButton.setBounds(12,\ 5,\ 141,\ 86);}
+\DoxyCodeLine{\Hypertarget{_huffman_coding_g_u_i_8java_source_l00090}00090\ \ \ \ \ \ \ \ \ compressButton.addActionListener(e\ -\/>\ compressText());}
+\DoxyCodeLine{\Hypertarget{_huffman_coding_g_u_i_8java_source_l00091}00091\ }
+\DoxyCodeLine{\Hypertarget{_huffman_coding_g_u_i_8java_source_l00092}00092\ \ \ \ \ \ \ \ \ decompressButton\ =\ \textcolor{keyword}{new}\ JButton(\textcolor{stringliteral}{"{}Decompress"{}});}
+\DoxyCodeLine{\Hypertarget{_huffman_coding_g_u_i_8java_source_l00093}00093\ \ \ \ \ \ \ \ \ decompressButton.setFont(\textcolor{keyword}{new}\ Font(\textcolor{stringliteral}{"{}Bookman\ Old\ Style"{}},\ Font.BOLD,\ 14));}
+\DoxyCodeLine{\Hypertarget{_huffman_coding_g_u_i_8java_source_l00094}00094\ \ \ \ \ \ \ \ \ decompressButton.setBorderPainted(\textcolor{keyword}{false});}
+\DoxyCodeLine{\Hypertarget{_huffman_coding_g_u_i_8java_source_l00095}00095\ \ \ \ \ \ \ \ \ decompressButton.setBackground(\textcolor{keyword}{new}\ Color(216,\ 191,\ 216));}
+\DoxyCodeLine{\Hypertarget{_huffman_coding_g_u_i_8java_source_l00096}00096\ \ \ \ \ \ \ \ \ decompressButton.setBounds(168,\ 5,\ 141,\ 86);}
+\DoxyCodeLine{\Hypertarget{_huffman_coding_g_u_i_8java_source_l00097}00097\ \ \ \ \ \ \ \ \ decompressButton.addActionListener(e\ -\/>\ decompressText());}
+\DoxyCodeLine{\Hypertarget{_huffman_coding_g_u_i_8java_source_l00098}00098\ \ \ \ \ \ \ \ \ buttonPanel.setLayout(\textcolor{keyword}{null});}
+\DoxyCodeLine{\Hypertarget{_huffman_coding_g_u_i_8java_source_l00099}00099\ }
+\DoxyCodeLine{\Hypertarget{_huffman_coding_g_u_i_8java_source_l00100}00100\ \ \ \ \ \ \ \ \ buttonPanel.add(compressButton);}
+\DoxyCodeLine{\Hypertarget{_huffman_coding_g_u_i_8java_source_l00101}00101\ \ \ \ \ \ \ \ \ buttonPanel.add(decompressButton);}
+\DoxyCodeLine{\Hypertarget{_huffman_coding_g_u_i_8java_source_l00102}00102\ }
+\DoxyCodeLine{\Hypertarget{_huffman_coding_g_u_i_8java_source_l00103}00103\ \ \ \ \ \ \ \ \ getContentPane().add(buttonPanel);}
+\DoxyCodeLine{\Hypertarget{_huffman_coding_g_u_i_8java_source_l00104}00104\ }
+\DoxyCodeLine{\Hypertarget{_huffman_coding_g_u_i_8java_source_l00105}00105\ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ Sonuç\ Alanı}}
+\DoxyCodeLine{\Hypertarget{_huffman_coding_g_u_i_8java_source_l00106}00106\ \ \ \ \ \ \ \ \ outputArea\ =\ \textcolor{keyword}{new}\ JTextArea();}
+\DoxyCodeLine{\Hypertarget{_huffman_coding_g_u_i_8java_source_l00107}00107\ \ \ \ \ \ \ \ \ outputArea.setEditable(\textcolor{keyword}{false});}
+\DoxyCodeLine{\Hypertarget{_huffman_coding_g_u_i_8java_source_l00108}00108\ \ \ \ \ \ \ \ \ JScrollPane\ scrollPane\ =\ \textcolor{keyword}{new}\ JScrollPane(outputArea);}
+\DoxyCodeLine{\Hypertarget{_huffman_coding_g_u_i_8java_source_l00109}00109\ \ \ \ \ \ \ \ \ scrollPane.setBackground(\textcolor{keyword}{new}\ Color(216,\ 191,\ 216));}
+\DoxyCodeLine{\Hypertarget{_huffman_coding_g_u_i_8java_source_l00110}00110\ \ \ \ \ \ \ \ \ scrollPane.setBounds(10,\ 173,\ 301,\ 38);}
+\DoxyCodeLine{\Hypertarget{_huffman_coding_g_u_i_8java_source_l00111}00111\ \ \ \ \ \ \ \ \ scrollPane.setBorder(BorderFactory.createTitledBorder(\textcolor{stringliteral}{"{}Output"{}}));}
+\DoxyCodeLine{\Hypertarget{_huffman_coding_g_u_i_8java_source_l00112}00112\ \ \ \ \ \ \ \ \ getContentPane().add(scrollPane);}
+\DoxyCodeLine{\Hypertarget{_huffman_coding_g_u_i_8java_source_l00113}00113\ }
+\DoxyCodeLine{\Hypertarget{_huffman_coding_g_u_i_8java_source_l00114}00114\ \ \ \ \ \ \ \ \ setVisible(\textcolor{keyword}{true});}
+\DoxyCodeLine{\Hypertarget{_huffman_coding_g_u_i_8java_source_l00115}00115\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_huffman_coding_g_u_i_8java_source_l00116}00116\ }
+\DoxyCodeLine{\Hypertarget{_huffman_coding_g_u_i_8java_source_l00121}00121\ \ \ \ \ \textcolor{keyword}{private}\ \textcolor{keywordtype}{void}\ compressText()\ \{}
+\DoxyCodeLine{\Hypertarget{_huffman_coding_g_u_i_8java_source_l00122}00122\ \ \ \ \ \ \ \ \ String\ inputText\ =\ inputField.getText().trim();}
+\DoxyCodeLine{\Hypertarget{_huffman_coding_g_u_i_8java_source_l00123}00123\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (inputText.isEmpty())\ \{}
+\DoxyCodeLine{\Hypertarget{_huffman_coding_g_u_i_8java_source_l00124}00124\ \ \ \ \ \ \ \ \ \ \ \ \ JOptionPane.showMessageDialog(\textcolor{keyword}{this},\ \textcolor{stringliteral}{"{}Please\ enter\ some\ text\ to\ compress."{}});}
+\DoxyCodeLine{\Hypertarget{_huffman_coding_g_u_i_8java_source_l00125}00125\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return};}
+\DoxyCodeLine{\Hypertarget{_huffman_coding_g_u_i_8java_source_l00126}00126\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_huffman_coding_g_u_i_8java_source_l00127}00127\ }
+\DoxyCodeLine{\Hypertarget{_huffman_coding_g_u_i_8java_source_l00128}00128\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{try}\ \{}
+\DoxyCodeLine{\Hypertarget{_huffman_coding_g_u_i_8java_source_l00129}00129\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{byte}[]\ compressedData\ =\ songManager.compressSongName(inputText);}
+\DoxyCodeLine{\Hypertarget{_huffman_coding_g_u_i_8java_source_l00130}00130\ \ \ \ \ \ \ \ \ \ \ \ \ outputArea.setText(\textcolor{stringliteral}{"{}Compressed\ Data\ (in\ bytes):\(\backslash\)n"{}}\ +\ Arrays.toString(compressedData));}
+\DoxyCodeLine{\Hypertarget{_huffman_coding_g_u_i_8java_source_l00131}00131\ \ \ \ \ \ \ \ \ \}\ \textcolor{keywordflow}{catch}\ (IOException\ e)\ \{}
+\DoxyCodeLine{\Hypertarget{_huffman_coding_g_u_i_8java_source_l00132}00132\ \ \ \ \ \ \ \ \ \ \ \ \ JOptionPane.showMessageDialog(\textcolor{keyword}{this},\ \textcolor{stringliteral}{"{}Failed\ to\ compress\ text."{}});}
+\DoxyCodeLine{\Hypertarget{_huffman_coding_g_u_i_8java_source_l00133}00133\ \ \ \ \ \ \ \ \ \ \ \ \ e.printStackTrace();}
+\DoxyCodeLine{\Hypertarget{_huffman_coding_g_u_i_8java_source_l00134}00134\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_huffman_coding_g_u_i_8java_source_l00135}00135\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_huffman_coding_g_u_i_8java_source_l00136}00136\ }
+\DoxyCodeLine{\Hypertarget{_huffman_coding_g_u_i_8java_source_l00141}00141\ \ \ \ \ \textcolor{keyword}{private}\ \textcolor{keywordtype}{void}\ decompressText()\ \{}
+\DoxyCodeLine{\Hypertarget{_huffman_coding_g_u_i_8java_source_l00142}00142\ \ \ \ \ \ \ \ \ String\ inputText\ =\ inputField.getText().trim();}
+\DoxyCodeLine{\Hypertarget{_huffman_coding_g_u_i_8java_source_l00143}00143\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (inputText.isEmpty())\ \{}
+\DoxyCodeLine{\Hypertarget{_huffman_coding_g_u_i_8java_source_l00144}00144\ \ \ \ \ \ \ \ \ \ \ \ \ JOptionPane.showMessageDialog(\textcolor{keyword}{this},\ \textcolor{stringliteral}{"{}Please\ enter\ some\ text\ to\ decompress."{}});}
+\DoxyCodeLine{\Hypertarget{_huffman_coding_g_u_i_8java_source_l00145}00145\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return};}
+\DoxyCodeLine{\Hypertarget{_huffman_coding_g_u_i_8java_source_l00146}00146\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_huffman_coding_g_u_i_8java_source_l00147}00147\ }
+\DoxyCodeLine{\Hypertarget{_huffman_coding_g_u_i_8java_source_l00148}00148\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{try}\ \{}
+\DoxyCodeLine{\Hypertarget{_huffman_coding_g_u_i_8java_source_l00149}00149\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{byte}[]\ compressedData\ =\ songManager.compressSongName(inputText);}
+\DoxyCodeLine{\Hypertarget{_huffman_coding_g_u_i_8java_source_l00150}00150\ \ \ \ \ \ \ \ \ \ \ \ \ String\ decompressedText\ =\ songManager.decompressSongName(compressedData);}
+\DoxyCodeLine{\Hypertarget{_huffman_coding_g_u_i_8java_source_l00151}00151\ \ \ \ \ \ \ \ \ \ \ \ \ outputArea.setText(\textcolor{stringliteral}{"{}Decompressed\ Text:\(\backslash\)n"{}}\ +\ decompressedText);}
+\DoxyCodeLine{\Hypertarget{_huffman_coding_g_u_i_8java_source_l00152}00152\ \ \ \ \ \ \ \ \ \}\ \textcolor{keywordflow}{catch}\ (IOException\ e)\ \{}
+\DoxyCodeLine{\Hypertarget{_huffman_coding_g_u_i_8java_source_l00153}00153\ \ \ \ \ \ \ \ \ \ \ \ \ JOptionPane.showMessageDialog(\textcolor{keyword}{this},\ \textcolor{stringliteral}{"{}Failed\ to\ decompress\ text."{}});}
+\DoxyCodeLine{\Hypertarget{_huffman_coding_g_u_i_8java_source_l00154}00154\ \ \ \ \ \ \ \ \ \ \ \ \ e.printStackTrace();}
+\DoxyCodeLine{\Hypertarget{_huffman_coding_g_u_i_8java_source_l00155}00155\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_huffman_coding_g_u_i_8java_source_l00156}00156\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_huffman_coding_g_u_i_8java_source_l00157}00157\ \}}
+
+\end{DoxyCode}

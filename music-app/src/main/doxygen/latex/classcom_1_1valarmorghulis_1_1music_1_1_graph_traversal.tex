@@ -1,0 +1,375 @@
+\doxysection{com.\+valarmorghulis.\+music.\+Graph\+Traversal Class Reference}
+\hypertarget{classcom_1_1valarmorghulis_1_1music_1_1_graph_traversal}{}\label{classcom_1_1valarmorghulis_1_1music_1_1_graph_traversal}\index{com.valarmorghulis.music.GraphTraversal@{com.valarmorghulis.music.GraphTraversal}}
+
+
+Provides methods for graph traversal and analysis based on artist collaborations.  
+
+
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_graph_traversal_a92c77e6eb84579cbf30ba04caf624c9d}{Graph\+Traversal}} (\mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_artist_manager}{Artist\+Manager}} artist\+Manager)
+\begin{DoxyCompactList}\small\item\em Constructor for the \doxylink{classcom_1_1valarmorghulis_1_1music_1_1_graph_traversal}{Graph\+Traversal} class. \end{DoxyCompactList}\item 
+List$<$ \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_artist}{Artist}} $>$ \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_graph_traversal_acebd9df9c79603badcb85245f9c75bf5}{bfs}} (String start\+Artist\+Name, String target\+Artist\+Name)
+\begin{DoxyCompactList}\small\item\em Finds the shortest path between two artists using BFS. \end{DoxyCompactList}\item 
+List$<$ \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_artist}{Artist}} $>$ \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_graph_traversal_aed79f18685f5740a1428fad0b699fa27}{dfs}} (String start\+Artist\+Name, String target\+Artist\+Name)
+\begin{DoxyCompactList}\small\item\em Finds a path between two artists using DFS. \end{DoxyCompactList}\item 
+List$<$ \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_artist}{Artist}} $>$ \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_graph_traversal_a432a7506cac0b6d21f9a2d28efe24b33}{bfs\+Traversal}} (String start\+Artist\+Name)
+\begin{DoxyCompactList}\small\item\em Performs a BFS traversal from the given starting artist. \end{DoxyCompactList}\item 
+List$<$ \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_artist}{Artist}} $>$ \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_graph_traversal_a0af37dc649233854ba1f0863fbd55414}{dfs\+Traversal}} (String start\+Artist\+Name)
+\begin{DoxyCompactList}\small\item\em Performs a DFS traversal from the given starting artist. \end{DoxyCompactList}\item 
+List$<$ Set$<$ \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_artist}{Artist}} $>$ $>$ \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_graph_traversal_a01825a792fa50190e118d7e1dd9c9387}{find\+Connected\+Components}} ()
+\begin{DoxyCompactList}\small\item\em Finds all connected components in the artist graph. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Provides methods for graph traversal and analysis based on artist collaborations. 
+
+This class includes BFS and DFS implementations to find paths between artists, explore all connections, and identify connected components in the graph. 
+
+Definition at line \mbox{\hyperlink{_graph_traversal_8java_source_l00012}{12}} of file \mbox{\hyperlink{_graph_traversal_8java_source}{Graph\+Traversal.\+java}}.
+
+
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{classcom_1_1valarmorghulis_1_1music_1_1_graph_traversal_a92c77e6eb84579cbf30ba04caf624c9d}\index{com.valarmorghulis.music.GraphTraversal@{com.valarmorghulis.music.GraphTraversal}!GraphTraversal@{GraphTraversal}}
+\index{GraphTraversal@{GraphTraversal}!com.valarmorghulis.music.GraphTraversal@{com.valarmorghulis.music.GraphTraversal}}
+\doxysubsubsection{\texorpdfstring{GraphTraversal()}{GraphTraversal()}}
+{\footnotesize\ttfamily \label{classcom_1_1valarmorghulis_1_1music_1_1_graph_traversal_a92c77e6eb84579cbf30ba04caf624c9d} 
+com.\+valarmorghulis.\+music.\+Graph\+Traversal.\+Graph\+Traversal (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_artist_manager}{Artist\+Manager}}}]{artist\+Manager}{}\end{DoxyParamCaption})}
+
+
+
+Constructor for the \doxylink{classcom_1_1valarmorghulis_1_1music_1_1_graph_traversal}{Graph\+Traversal} class. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em artist\+Manager} & The manager that provides access to artist data. \\
+\hline
+\end{DoxyParams}
+
+
+Definition at line \mbox{\hyperlink{_graph_traversal_8java_source_l00024}{24}} of file \mbox{\hyperlink{_graph_traversal_8java_source}{Graph\+Traversal.\+java}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00024\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00025\ \ \ \ \ \ \ \ \ this.artistManager\ =\ artistManager;}
+\DoxyCodeLine{00026\ \ \ \ \ \}}
+
+\end{DoxyCode}
+
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classcom_1_1valarmorghulis_1_1music_1_1_graph_traversal_acebd9df9c79603badcb85245f9c75bf5}\index{com.valarmorghulis.music.GraphTraversal@{com.valarmorghulis.music.GraphTraversal}!bfs@{bfs}}
+\index{bfs@{bfs}!com.valarmorghulis.music.GraphTraversal@{com.valarmorghulis.music.GraphTraversal}}
+\doxysubsubsection{\texorpdfstring{bfs()}{bfs()}}
+{\footnotesize\ttfamily \label{classcom_1_1valarmorghulis_1_1music_1_1_graph_traversal_acebd9df9c79603badcb85245f9c75bf5} 
+List$<$ \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_artist}{Artist}} $>$ com.\+valarmorghulis.\+music.\+Graph\+Traversal.\+bfs (\begin{DoxyParamCaption}\item[{String}]{start\+Artist\+Name}{, }\item[{String}]{target\+Artist\+Name}{}\end{DoxyParamCaption})}
+
+
+
+Finds the shortest path between two artists using BFS. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em start\+Artist\+Name} & The name of the starting artist. \\
+\hline
+{\em target\+Artist\+Name} & The name of the target artist. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+A list of artists representing the shortest path, or an empty list if no path exists. 
+\end{DoxyReturn}
+
+
+Definition at line \mbox{\hyperlink{_graph_traversal_8java_source_l00035}{35}} of file \mbox{\hyperlink{_graph_traversal_8java_source}{Graph\+Traversal.\+java}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00035\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00036\ \ \ \ \ \ \ \ \ Artist\ start\ =\ artistManager.\mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_a9ae562f500df0816598a45216714ec27}{getArtist}}(startArtistName);}
+\DoxyCodeLine{00037\ \ \ \ \ \ \ \ \ Artist\ target\ =\ artistManager.\mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_a9ae562f500df0816598a45216714ec27}{getArtist}}(targetArtistName);}
+\DoxyCodeLine{00038\ }
+\DoxyCodeLine{00039\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (start\ ==\ \textcolor{keyword}{null}\ ||\ target\ ==\ \textcolor{keyword}{null})\ \{}
+\DoxyCodeLine{00040\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ Collections.emptyList();}
+\DoxyCodeLine{00041\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00042\ }
+\DoxyCodeLine{00043\ \ \ \ \ \ \ \ \ Queue<List<Artist>>\ queue\ =\ \textcolor{keyword}{new}\ LinkedList<>();}
+\DoxyCodeLine{00044\ \ \ \ \ \ \ \ \ Set<Artist>\ visited\ =\ \textcolor{keyword}{new}\ HashSet<>();}
+\DoxyCodeLine{00045\ }
+\DoxyCodeLine{00046\ \ \ \ \ \ \ \ \ List<Artist>\ path\ =\ \textcolor{keyword}{new}\ ArrayList<>();}
+\DoxyCodeLine{00047\ \ \ \ \ \ \ \ \ path.add(start);}
+\DoxyCodeLine{00048\ \ \ \ \ \ \ \ \ queue.add(path);}
+\DoxyCodeLine{00049\ \ \ \ \ \ \ \ \ visited.add(start);}
+\DoxyCodeLine{00050\ }
+\DoxyCodeLine{00051\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{while}\ (!queue.isEmpty())\ \{}
+\DoxyCodeLine{00052\ \ \ \ \ \ \ \ \ \ \ \ \ List<Artist>\ currentPath\ =\ queue.poll();}
+\DoxyCodeLine{00053\ \ \ \ \ \ \ \ \ \ \ \ \ Artist\ lastArtist\ =\ currentPath.get(currentPath.size()\ -\/\ 1);}
+\DoxyCodeLine{00054\ }
+\DoxyCodeLine{00055\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (lastArtist.equals(target))\ \{}
+\DoxyCodeLine{00056\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ currentPath;}
+\DoxyCodeLine{00057\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00058\ }
+\DoxyCodeLine{00059\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{for}\ (Artist\ neighbor\ :\ lastArtist.getCollaborations())\ \{}
+\DoxyCodeLine{00060\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (!visited.contains(neighbor))\ \{}
+\DoxyCodeLine{00061\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ visited.add(neighbor);}
+\DoxyCodeLine{00062\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ List<Artist>\ newPath\ =\ \textcolor{keyword}{new}\ ArrayList<>(currentPath);}
+\DoxyCodeLine{00063\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ newPath.add(neighbor);}
+\DoxyCodeLine{00064\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ queue.add(newPath);}
+\DoxyCodeLine{00065\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00066\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00067\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00068\ }
+\DoxyCodeLine{00069\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ Collections.emptyList();\ \textcolor{comment}{//\ No\ path\ found}}
+\DoxyCodeLine{00070\ \ \ \ \ \}}
+
+\end{DoxyCode}
+
+
+References \mbox{\hyperlink{_artist_8java_source_l00110}{com.\+valarmorghulis.\+music.\+Artist.\+equals()}}, \mbox{\hyperlink{_artist_manager_8java_source_l00216}{com.\+valarmorghulis.\+music.\+Artist\+Manager.\+get\+Artist()}}, and \mbox{\hyperlink{_artist_8java_source_l00060}{com.\+valarmorghulis.\+music.\+Artist.\+get\+Collaborations()}}.
+
+\Hypertarget{classcom_1_1valarmorghulis_1_1music_1_1_graph_traversal_a432a7506cac0b6d21f9a2d28efe24b33}\index{com.valarmorghulis.music.GraphTraversal@{com.valarmorghulis.music.GraphTraversal}!bfsTraversal@{bfsTraversal}}
+\index{bfsTraversal@{bfsTraversal}!com.valarmorghulis.music.GraphTraversal@{com.valarmorghulis.music.GraphTraversal}}
+\doxysubsubsection{\texorpdfstring{bfsTraversal()}{bfsTraversal()}}
+{\footnotesize\ttfamily \label{classcom_1_1valarmorghulis_1_1music_1_1_graph_traversal_a432a7506cac0b6d21f9a2d28efe24b33} 
+List$<$ \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_artist}{Artist}} $>$ com.\+valarmorghulis.\+music.\+Graph\+Traversal.\+bfs\+Traversal (\begin{DoxyParamCaption}\item[{String}]{start\+Artist\+Name}{}\end{DoxyParamCaption})}
+
+
+
+Performs a BFS traversal from the given starting artist. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em start\+Artist\+Name} & The name of the starting artist. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+A list of artists in the order they were visited. 
+\end{DoxyReturn}
+
+
+Definition at line \mbox{\hyperlink{_graph_traversal_8java_source_l00122}{122}} of file \mbox{\hyperlink{_graph_traversal_8java_source}{Graph\+Traversal.\+java}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00122\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00123\ \ \ \ \ \ \ \ \ Artist\ start\ =\ artistManager.\mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_a9ae562f500df0816598a45216714ec27}{getArtist}}(startArtistName);}
+\DoxyCodeLine{00124\ }
+\DoxyCodeLine{00125\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (start\ ==\ \textcolor{keyword}{null})\ \{}
+\DoxyCodeLine{00126\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ Collections.emptyList();}
+\DoxyCodeLine{00127\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00128\ }
+\DoxyCodeLine{00129\ \ \ \ \ \ \ \ \ Queue<Artist>\ queue\ =\ \textcolor{keyword}{new}\ LinkedList<>();}
+\DoxyCodeLine{00130\ \ \ \ \ \ \ \ \ Set<Artist>\ visited\ =\ \textcolor{keyword}{new}\ HashSet<>();}
+\DoxyCodeLine{00131\ \ \ \ \ \ \ \ \ List<Artist>\ traversalOrder\ =\ \textcolor{keyword}{new}\ ArrayList<>();}
+\DoxyCodeLine{00132\ }
+\DoxyCodeLine{00133\ \ \ \ \ \ \ \ \ queue.add(start);}
+\DoxyCodeLine{00134\ \ \ \ \ \ \ \ \ visited.add(start);}
+\DoxyCodeLine{00135\ }
+\DoxyCodeLine{00136\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{while}\ (!queue.isEmpty())\ \{}
+\DoxyCodeLine{00137\ \ \ \ \ \ \ \ \ \ \ \ \ Artist\ current\ =\ queue.poll();}
+\DoxyCodeLine{00138\ \ \ \ \ \ \ \ \ \ \ \ \ traversalOrder.add(current);}
+\DoxyCodeLine{00139\ }
+\DoxyCodeLine{00140\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{for}\ (Artist\ neighbor\ :\ current.getCollaborations())\ \{}
+\DoxyCodeLine{00141\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (!visited.contains(neighbor))\ \{}
+\DoxyCodeLine{00142\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ visited.add(neighbor);}
+\DoxyCodeLine{00143\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ queue.add(neighbor);}
+\DoxyCodeLine{00144\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00145\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00146\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00147\ }
+\DoxyCodeLine{00148\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ traversalOrder;}
+\DoxyCodeLine{00149\ \ \ \ \ \}}
+
+\end{DoxyCode}
+
+
+References \mbox{\hyperlink{_artist_manager_8java_source_l00216}{com.\+valarmorghulis.\+music.\+Artist\+Manager.\+get\+Artist()}}, and \mbox{\hyperlink{_artist_8java_source_l00060}{com.\+valarmorghulis.\+music.\+Artist.\+get\+Collaborations()}}.
+
+\Hypertarget{classcom_1_1valarmorghulis_1_1music_1_1_graph_traversal_aed79f18685f5740a1428fad0b699fa27}\index{com.valarmorghulis.music.GraphTraversal@{com.valarmorghulis.music.GraphTraversal}!dfs@{dfs}}
+\index{dfs@{dfs}!com.valarmorghulis.music.GraphTraversal@{com.valarmorghulis.music.GraphTraversal}}
+\doxysubsubsection{\texorpdfstring{dfs()}{dfs()}}
+{\footnotesize\ttfamily \label{classcom_1_1valarmorghulis_1_1music_1_1_graph_traversal_aed79f18685f5740a1428fad0b699fa27} 
+List$<$ \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_artist}{Artist}} $>$ com.\+valarmorghulis.\+music.\+Graph\+Traversal.\+dfs (\begin{DoxyParamCaption}\item[{String}]{start\+Artist\+Name}{, }\item[{String}]{target\+Artist\+Name}{}\end{DoxyParamCaption})}
+
+
+
+Finds a path between two artists using DFS. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em start\+Artist\+Name} & The name of the starting artist. \\
+\hline
+{\em target\+Artist\+Name} & The name of the target artist. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+A list of artists representing the path, or an empty list if no path exists. 
+\end{DoxyReturn}
+
+
+Definition at line \mbox{\hyperlink{_graph_traversal_8java_source_l00079}{79}} of file \mbox{\hyperlink{_graph_traversal_8java_source}{Graph\+Traversal.\+java}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00079\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00080\ \ \ \ \ \ \ \ \ Artist\ start\ =\ artistManager.\mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_a9ae562f500df0816598a45216714ec27}{getArtist}}(startArtistName);}
+\DoxyCodeLine{00081\ \ \ \ \ \ \ \ \ Artist\ target\ =\ artistManager.\mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_a9ae562f500df0816598a45216714ec27}{getArtist}}(targetArtistName);}
+\DoxyCodeLine{00082\ }
+\DoxyCodeLine{00083\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (start\ ==\ \textcolor{keyword}{null}\ ||\ target\ ==\ \textcolor{keyword}{null})\ \{}
+\DoxyCodeLine{00084\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ Collections.emptyList();}
+\DoxyCodeLine{00085\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00086\ }
+\DoxyCodeLine{00087\ \ \ \ \ \ \ \ \ Stack<List<Artist>>\ stack\ =\ \textcolor{keyword}{new}\ Stack<>();}
+\DoxyCodeLine{00088\ \ \ \ \ \ \ \ \ Set<Artist>\ visited\ =\ \textcolor{keyword}{new}\ HashSet<>();}
+\DoxyCodeLine{00089\ }
+\DoxyCodeLine{00090\ \ \ \ \ \ \ \ \ List<Artist>\ path\ =\ \textcolor{keyword}{new}\ ArrayList<>();}
+\DoxyCodeLine{00091\ \ \ \ \ \ \ \ \ path.add(start);}
+\DoxyCodeLine{00092\ \ \ \ \ \ \ \ \ stack.push(path);}
+\DoxyCodeLine{00093\ \ \ \ \ \ \ \ \ visited.add(start);}
+\DoxyCodeLine{00094\ }
+\DoxyCodeLine{00095\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{while}\ (!stack.isEmpty())\ \{}
+\DoxyCodeLine{00096\ \ \ \ \ \ \ \ \ \ \ \ \ List<Artist>\ currentPath\ =\ stack.pop();}
+\DoxyCodeLine{00097\ \ \ \ \ \ \ \ \ \ \ \ \ Artist\ lastArtist\ =\ currentPath.get(currentPath.size()\ -\/\ 1);}
+\DoxyCodeLine{00098\ }
+\DoxyCodeLine{00099\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (lastArtist.equals(target))\ \{}
+\DoxyCodeLine{00100\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ currentPath;}
+\DoxyCodeLine{00101\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00102\ }
+\DoxyCodeLine{00103\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{for}\ (Artist\ neighbor\ :\ lastArtist.getCollaborations())\ \{}
+\DoxyCodeLine{00104\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (!visited.contains(neighbor))\ \{}
+\DoxyCodeLine{00105\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ visited.add(neighbor);}
+\DoxyCodeLine{00106\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ List<Artist>\ newPath\ =\ \textcolor{keyword}{new}\ ArrayList<>(currentPath);}
+\DoxyCodeLine{00107\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ newPath.add(neighbor);}
+\DoxyCodeLine{00108\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ stack.push(newPath);}
+\DoxyCodeLine{00109\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00110\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00111\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00112\ }
+\DoxyCodeLine{00113\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ Collections.emptyList();\ \textcolor{comment}{//\ No\ path\ found}}
+\DoxyCodeLine{00114\ \ \ \ \ \}}
+
+\end{DoxyCode}
+
+
+References \mbox{\hyperlink{_artist_8java_source_l00110}{com.\+valarmorghulis.\+music.\+Artist.\+equals()}}, \mbox{\hyperlink{_artist_manager_8java_source_l00216}{com.\+valarmorghulis.\+music.\+Artist\+Manager.\+get\+Artist()}}, and \mbox{\hyperlink{_artist_8java_source_l00060}{com.\+valarmorghulis.\+music.\+Artist.\+get\+Collaborations()}}.
+
+\Hypertarget{classcom_1_1valarmorghulis_1_1music_1_1_graph_traversal_a0af37dc649233854ba1f0863fbd55414}\index{com.valarmorghulis.music.GraphTraversal@{com.valarmorghulis.music.GraphTraversal}!dfsTraversal@{dfsTraversal}}
+\index{dfsTraversal@{dfsTraversal}!com.valarmorghulis.music.GraphTraversal@{com.valarmorghulis.music.GraphTraversal}}
+\doxysubsubsection{\texorpdfstring{dfsTraversal()}{dfsTraversal()}}
+{\footnotesize\ttfamily \label{classcom_1_1valarmorghulis_1_1music_1_1_graph_traversal_a0af37dc649233854ba1f0863fbd55414} 
+List$<$ \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_artist}{Artist}} $>$ com.\+valarmorghulis.\+music.\+Graph\+Traversal.\+dfs\+Traversal (\begin{DoxyParamCaption}\item[{String}]{start\+Artist\+Name}{}\end{DoxyParamCaption})}
+
+
+
+Performs a DFS traversal from the given starting artist. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em start\+Artist\+Name} & The name of the starting artist. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+A list of artists in the order they were visited. 
+\end{DoxyReturn}
+
+
+Definition at line \mbox{\hyperlink{_graph_traversal_8java_source_l00157}{157}} of file \mbox{\hyperlink{_graph_traversal_8java_source}{Graph\+Traversal.\+java}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00157\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00158\ \ \ \ \ \ \ \ \ Artist\ start\ =\ artistManager.\mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_a9ae562f500df0816598a45216714ec27}{getArtist}}(startArtistName);}
+\DoxyCodeLine{00159\ }
+\DoxyCodeLine{00160\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (start\ ==\ \textcolor{keyword}{null})\ \{}
+\DoxyCodeLine{00161\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ Collections.emptyList();}
+\DoxyCodeLine{00162\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00163\ }
+\DoxyCodeLine{00164\ \ \ \ \ \ \ \ \ Stack<Artist>\ stack\ =\ \textcolor{keyword}{new}\ Stack<>();}
+\DoxyCodeLine{00165\ \ \ \ \ \ \ \ \ Set<Artist>\ visited\ =\ \textcolor{keyword}{new}\ HashSet<>();}
+\DoxyCodeLine{00166\ \ \ \ \ \ \ \ \ List<Artist>\ traversalOrder\ =\ \textcolor{keyword}{new}\ ArrayList<>();}
+\DoxyCodeLine{00167\ }
+\DoxyCodeLine{00168\ \ \ \ \ \ \ \ \ stack.push(start);}
+\DoxyCodeLine{00169\ \ \ \ \ \ \ \ \ visited.add(start);}
+\DoxyCodeLine{00170\ }
+\DoxyCodeLine{00171\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{while}\ (!stack.isEmpty())\ \{}
+\DoxyCodeLine{00172\ \ \ \ \ \ \ \ \ \ \ \ \ Artist\ current\ =\ stack.pop();}
+\DoxyCodeLine{00173\ \ \ \ \ \ \ \ \ \ \ \ \ traversalOrder.add(current);}
+\DoxyCodeLine{00174\ }
+\DoxyCodeLine{00175\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{for}\ (Artist\ neighbor\ :\ current.getCollaborations())\ \{}
+\DoxyCodeLine{00176\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (!visited.contains(neighbor))\ \{}
+\DoxyCodeLine{00177\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ visited.add(neighbor);}
+\DoxyCodeLine{00178\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ stack.push(neighbor);}
+\DoxyCodeLine{00179\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00180\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00181\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00182\ }
+\DoxyCodeLine{00183\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ traversalOrder;}
+\DoxyCodeLine{00184\ \ \ \ \ \}}
+
+\end{DoxyCode}
+
+
+References \mbox{\hyperlink{_artist_manager_8java_source_l00216}{com.\+valarmorghulis.\+music.\+Artist\+Manager.\+get\+Artist()}}, and \mbox{\hyperlink{_artist_8java_source_l00060}{com.\+valarmorghulis.\+music.\+Artist.\+get\+Collaborations()}}.
+
+\Hypertarget{classcom_1_1valarmorghulis_1_1music_1_1_graph_traversal_a01825a792fa50190e118d7e1dd9c9387}\index{com.valarmorghulis.music.GraphTraversal@{com.valarmorghulis.music.GraphTraversal}!findConnectedComponents@{findConnectedComponents}}
+\index{findConnectedComponents@{findConnectedComponents}!com.valarmorghulis.music.GraphTraversal@{com.valarmorghulis.music.GraphTraversal}}
+\doxysubsubsection{\texorpdfstring{findConnectedComponents()}{findConnectedComponents()}}
+{\footnotesize\ttfamily \label{classcom_1_1valarmorghulis_1_1music_1_1_graph_traversal_a01825a792fa50190e118d7e1dd9c9387} 
+List$<$ Set$<$ \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_artist}{Artist}} $>$ $>$ com.\+valarmorghulis.\+music.\+Graph\+Traversal.\+find\+Connected\+Components (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Finds all connected components in the artist graph. 
+
+\begin{DoxyReturn}{Returns}
+A list of sets, where each set represents a connected component of artists. 
+\end{DoxyReturn}
+
+
+Definition at line \mbox{\hyperlink{_graph_traversal_8java_source_l00191}{191}} of file \mbox{\hyperlink{_graph_traversal_8java_source}{Graph\+Traversal.\+java}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00191\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00192\ \ \ \ \ \ \ \ \ Collection<Artist>\ allArtists\ =\ artistManager.\mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_a0de26d0002b879f38c3d2d7fa4cea3fd}{getAllArtists}}();}
+\DoxyCodeLine{00193\ \ \ \ \ \ \ \ \ Set<Artist>\ visited\ =\ \textcolor{keyword}{new}\ HashSet<>();}
+\DoxyCodeLine{00194\ \ \ \ \ \ \ \ \ List<Set<Artist>>\ connectedComponents\ =\ \textcolor{keyword}{new}\ ArrayList<>();}
+\DoxyCodeLine{00195\ }
+\DoxyCodeLine{00196\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{for}\ (Artist\ artist\ :\ allArtists)\ \{}
+\DoxyCodeLine{00197\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (!visited.contains(artist))\ \{}
+\DoxyCodeLine{00198\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ Set<Artist>\ component\ =\ \textcolor{keyword}{new}\ HashSet<>();}
+\DoxyCodeLine{00199\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ Queue<Artist>\ queue\ =\ \textcolor{keyword}{new}\ LinkedList<>();}
+\DoxyCodeLine{00200\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ queue.add(artist);}
+\DoxyCodeLine{00201\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ visited.add(artist);}
+\DoxyCodeLine{00202\ }
+\DoxyCodeLine{00203\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{while}\ (!queue.isEmpty())\ \{}
+\DoxyCodeLine{00204\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ Artist\ current\ =\ queue.poll();}
+\DoxyCodeLine{00205\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ component.add(current);}
+\DoxyCodeLine{00206\ }
+\DoxyCodeLine{00207\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{for}\ (Artist\ neighbor\ :\ current.getCollaborations())\ \{}
+\DoxyCodeLine{00208\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (!visited.contains(neighbor))\ \{}
+\DoxyCodeLine{00209\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ visited.add(neighbor);}
+\DoxyCodeLine{00210\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ queue.add(neighbor);}
+\DoxyCodeLine{00211\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00212\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00213\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00214\ }
+\DoxyCodeLine{00215\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ connectedComponents.add(component);}
+\DoxyCodeLine{00216\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00217\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00218\ }
+\DoxyCodeLine{00219\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ connectedComponents;}
+\DoxyCodeLine{00220\ \ \ \ \ \}}
+
+\end{DoxyCode}
+
+
+References \mbox{\hyperlink{_artist_manager_8java_source_l00204}{com.\+valarmorghulis.\+music.\+Artist\+Manager.\+get\+All\+Artists()}}, and \mbox{\hyperlink{_artist_8java_source_l00060}{com.\+valarmorghulis.\+music.\+Artist.\+get\+Collaborations()}}.
+
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+music-\/app/src/main/java/com/valarmorghulis/music/\mbox{\hyperlink{_graph_traversal_8java}{Graph\+Traversal.\+java}}\end{DoxyCompactItemize}

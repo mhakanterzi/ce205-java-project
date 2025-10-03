@@ -1,0 +1,216 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.12.0" xml:lang="en-US">
+  <compounddef id="classcom_1_1valarmorghulis_1_1music_1_1_relationships_manager_g_u_i" kind="class" language="Java" prot="package">
+    <compoundname>com::valarmorghulis::music::RelationshipsManagerGUI</compoundname>
+    <basecompoundref prot="public" virt="non-virtual">JFrame</basecompoundref>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="classcom_1_1valarmorghulis_1_1music_1_1_relationships_manager_g_u_i_1ad1fadd948f4ed410f9f7c569279938d4" prot="private" static="no" mutable="no">
+        <type><ref refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager" kindref="compound">ArtistManager</ref></type>
+        <definition>ArtistManager com.valarmorghulis.music.RelationshipsManagerGUI.artistManager</definition>
+        <argsstring></argsstring>
+        <name>artistManager</name>
+        <qualifiedname>com.valarmorghulis.music.RelationshipsManagerGUI.artistManager</qualifiedname>
+        <briefdescription>
+<para>Instance of <computeroutput><ref refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager" kindref="compound">ArtistManager</ref></computeroutput> to handle artist operations. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/RelationshipsManagerGUI.java" line="25" column="27" bodyfile="music-app/src/main/java/com/valarmorghulis/music/RelationshipsManagerGUI.java" bodystart="25" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classcom_1_1valarmorghulis_1_1music_1_1_relationships_manager_g_u_i_1ac676ee2fa486bf5ba3ccf666fa772587" prot="private" static="no" mutable="no">
+        <type>JList&lt; <ref refid="classcom_1_1valarmorghulis_1_1music_1_1_artist" kindref="compound">Artist</ref> &gt;</type>
+        <definition>JList&lt;Artist&gt; com.valarmorghulis.music.RelationshipsManagerGUI.artistJList1</definition>
+        <argsstring></argsstring>
+        <name>artistJList1</name>
+        <qualifiedname>com.valarmorghulis.music.RelationshipsManagerGUI.artistJList1</qualifiedname>
+        <briefdescription>
+<para>JList component to display the first list of artists. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/RelationshipsManagerGUI.java" line="30" column="19" bodyfile="music-app/src/main/java/com/valarmorghulis/music/RelationshipsManagerGUI.java" bodystart="30" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classcom_1_1valarmorghulis_1_1music_1_1_relationships_manager_g_u_i_1a68a08c167268ba77b5388d563a5bc415" prot="private" static="no" mutable="no">
+        <type>JList&lt; <ref refid="classcom_1_1valarmorghulis_1_1music_1_1_artist" kindref="compound">Artist</ref> &gt;</type>
+        <definition>JList&lt;Artist&gt; com.valarmorghulis.music.RelationshipsManagerGUI.artistJList2</definition>
+        <argsstring></argsstring>
+        <name>artistJList2</name>
+        <qualifiedname>com.valarmorghulis.music.RelationshipsManagerGUI.artistJList2</qualifiedname>
+        <briefdescription>
+<para>JList component to display the second list of artists. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/RelationshipsManagerGUI.java" line="35" column="19" bodyfile="music-app/src/main/java/com/valarmorghulis/music/RelationshipsManagerGUI.java" bodystart="35" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classcom_1_1valarmorghulis_1_1music_1_1_relationships_manager_g_u_i_1a7600c9c04638fc4af779bfdae1022592" prot="private" static="no" mutable="no">
+        <type>DefaultListModel&lt; <ref refid="classcom_1_1valarmorghulis_1_1music_1_1_artist" kindref="compound">Artist</ref> &gt;</type>
+        <definition>DefaultListModel&lt;Artist&gt; com.valarmorghulis.music.RelationshipsManagerGUI.listModel1</definition>
+        <argsstring></argsstring>
+        <name>listModel1</name>
+        <qualifiedname>com.valarmorghulis.music.RelationshipsManagerGUI.listModel1</qualifiedname>
+        <briefdescription>
+<para>Model for the first JList to manage artist data. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/RelationshipsManagerGUI.java" line="40" column="30" bodyfile="music-app/src/main/java/com/valarmorghulis/music/RelationshipsManagerGUI.java" bodystart="40" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classcom_1_1valarmorghulis_1_1music_1_1_relationships_manager_g_u_i_1a275578e3605420f8564ad19608561eb6" prot="private" static="no" mutable="no">
+        <type>DefaultListModel&lt; <ref refid="classcom_1_1valarmorghulis_1_1music_1_1_artist" kindref="compound">Artist</ref> &gt;</type>
+        <definition>DefaultListModel&lt;Artist&gt; com.valarmorghulis.music.RelationshipsManagerGUI.listModel2</definition>
+        <argsstring></argsstring>
+        <name>listModel2</name>
+        <qualifiedname>com.valarmorghulis.music.RelationshipsManagerGUI.listModel2</qualifiedname>
+        <briefdescription>
+<para>Model for the second JList to manage artist data. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/RelationshipsManagerGUI.java" line="45" column="30" bodyfile="music-app/src/main/java/com/valarmorghulis/music/RelationshipsManagerGUI.java" bodystart="45" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_relationships_manager_g_u_i_1a31bcfef977e8a933fde739b75e27c59d" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>com.valarmorghulis.music.RelationshipsManagerGUI.RelationshipsManagerGUI</definition>
+        <argsstring>(ArtistManager artistManager)</argsstring>
+        <name>RelationshipsManagerGUI</name>
+        <qualifiedname>com.valarmorghulis.music.RelationshipsManagerGUI.RelationshipsManagerGUI</qualifiedname>
+        <param>
+          <type><ref refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager" kindref="compound">ArtistManager</ref></type>
+          <declname>artistManager</declname>
+        </param>
+        <briefdescription>
+<para>Constructs the RelationshipsManagerGUI with the specified <ref refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager" kindref="compound">ArtistManager</ref>. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>artistManager</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The <computeroutput><ref refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager" kindref="compound">ArtistManager</ref></computeroutput> instance to manage artists and their collaborations. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/RelationshipsManagerGUI.java" line="51" column="12" bodyfile="music-app/src/main/java/com/valarmorghulis/music/RelationshipsManagerGUI.java" bodystart="51" bodyend="115"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-func">
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_relationships_manager_g_u_i_1a9609c146236e30091a8c54b67a6abdbb" prot="private" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void com.valarmorghulis.music.RelationshipsManagerGUI.loadArtists</definition>
+        <argsstring>(DefaultListModel&lt; Artist &gt; listModel)</argsstring>
+        <name>loadArtists</name>
+        <qualifiedname>com.valarmorghulis.music.RelationshipsManagerGUI.loadArtists</qualifiedname>
+        <param>
+          <type>DefaultListModel&lt; <ref refid="classcom_1_1valarmorghulis_1_1music_1_1_artist" kindref="compound">Artist</ref> &gt;</type>
+          <declname>listModel</declname>
+        </param>
+        <briefdescription>
+<para>Loads all artists from the <computeroutput><ref refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager" kindref="compound">ArtistManager</ref></computeroutput> and populates the specified list model. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>listModel</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The <computeroutput><ref refid="" kindref="compound">DefaultListModel</ref></computeroutput> to be populated with artist data. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/RelationshipsManagerGUI.java" line="121" column="18" bodyfile="music-app/src/main/java/com/valarmorghulis/music/RelationshipsManagerGUI.java" bodystart="121" bodyend="125"/>
+      </memberdef>
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_relationships_manager_g_u_i_1a8146f945aa92f8ceabc87eb46a03db80" prot="private" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void com.valarmorghulis.music.RelationshipsManagerGUI.addCollaboration</definition>
+        <argsstring>()</argsstring>
+        <name>addCollaboration</name>
+        <qualifiedname>com.valarmorghulis.music.RelationshipsManagerGUI.addCollaboration</qualifiedname>
+        <briefdescription>
+<para>Adds a collaboration between two selected artists. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This method retrieves the selected artists from both JLists, validates the selection, and attempts to add a collaboration using <computeroutput><ref refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_1a741cbd63a9990017d296e99479eaa886" kindref="member">ArtistManager#addCollaboration(String, String)</ref></computeroutput>. It provides feedback to the user based on the success of the operation. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/RelationshipsManagerGUI.java" line="131" column="18" bodyfile="music-app/src/main/java/com/valarmorghulis/music/RelationshipsManagerGUI.java" bodystart="131" bodyend="151"/>
+      </memberdef>
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_relationships_manager_g_u_i_1a0b534ddc27af3cc6fe318b2b64d1be60" prot="private" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void com.valarmorghulis.music.RelationshipsManagerGUI.removeCollaboration</definition>
+        <argsstring>()</argsstring>
+        <name>removeCollaboration</name>
+        <qualifiedname>com.valarmorghulis.music.RelationshipsManagerGUI.removeCollaboration</qualifiedname>
+        <briefdescription>
+<para>Removes a collaboration between two selected artists. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This method retrieves the selected artists from both JLists, validates the selection, and attempts to remove a collaboration using <computeroutput><ref refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_1aceb49ce68824e74100bc6fac6d0dbe79" kindref="member">ArtistManager#removeCollaboration(String, String)</ref></computeroutput>. It provides feedback to the user based on the success of the operation. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/RelationshipsManagerGUI.java" line="157" column="18" bodyfile="music-app/src/main/java/com/valarmorghulis/music/RelationshipsManagerGUI.java" bodystart="157" bodyend="177"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>Provides a graphical user interface for managing collaborations between artists. </para>
+    </briefdescription>
+    <detaileddescription>
+<para>This class extends <computeroutput><ref refid="" kindref="compound">JFrame</ref></computeroutput> and allows users to select two artists from separate lists to add or remove collaborations. It utilizes <computeroutput><ref refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager" kindref="compound">ArtistManager</ref></computeroutput> to handle the underlying collaboration logic and ensures that an artist cannot collaborate with themselves. </para>
+    </detaileddescription>
+    <inheritancegraph>
+      <node id="1">
+        <label>com.valarmorghulis.music.RelationshipsManagerGUI</label>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>JFrame</label>
+      </node>
+    </inheritancegraph>
+    <collaborationgraph>
+      <node id="1">
+        <label>com.valarmorghulis.music.RelationshipsManagerGUI</label>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>JFrame</label>
+      </node>
+    </collaborationgraph>
+    <location file="music-app/src/main/java/com/valarmorghulis/music/RelationshipsManagerGUI.java" line="21" column="1" bodyfile="music-app/src/main/java/com/valarmorghulis/music/RelationshipsManagerGUI.java" bodystart="21" bodyend="178"/>
+    <listofallmembers>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_relationships_manager_g_u_i_1a8146f945aa92f8ceabc87eb46a03db80" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::RelationshipsManagerGUI</scope><name>addCollaboration</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_relationships_manager_g_u_i_1ac676ee2fa486bf5ba3ccf666fa772587" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::RelationshipsManagerGUI</scope><name>artistJList1</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_relationships_manager_g_u_i_1a68a08c167268ba77b5388d563a5bc415" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::RelationshipsManagerGUI</scope><name>artistJList2</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_relationships_manager_g_u_i_1ad1fadd948f4ed410f9f7c569279938d4" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::RelationshipsManagerGUI</scope><name>artistManager</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_relationships_manager_g_u_i_1a7600c9c04638fc4af779bfdae1022592" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::RelationshipsManagerGUI</scope><name>listModel1</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_relationships_manager_g_u_i_1a275578e3605420f8564ad19608561eb6" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::RelationshipsManagerGUI</scope><name>listModel2</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_relationships_manager_g_u_i_1a9609c146236e30091a8c54b67a6abdbb" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::RelationshipsManagerGUI</scope><name>loadArtists</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_relationships_manager_g_u_i_1a31bcfef977e8a933fde739b75e27c59d" prot="public" virt="non-virtual"><scope>com::valarmorghulis::music::RelationshipsManagerGUI</scope><name>RelationshipsManagerGUI</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_relationships_manager_g_u_i_1a0b534ddc27af3cc6fe318b2b64d1be60" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::RelationshipsManagerGUI</scope><name>removeCollaboration</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

@@ -1,0 +1,91 @@
+\doxysection{com.\+valarmorghulis.\+music.\+KMPAlgorithm Class Reference}
+\hypertarget{classcom_1_1valarmorghulis_1_1music_1_1_k_m_p_algorithm}{}\label{classcom_1_1valarmorghulis_1_1music_1_1_k_m_p_algorithm}\index{com.valarmorghulis.music.KMPAlgorithm@{com.valarmorghulis.music.KMPAlgorithm}}
+
+
+Implements the Knuth-\/\+Morris-\/\+Pratt (KMP) algorithm for substring search.  
+
+
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+List$<$ Integer $>$ \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_k_m_p_algorithm_abac187a94ba13977b2280d22b7e7d65f}{KMPSearch}} (String text, String pattern)
+\begin{DoxyCompactList}\small\item\em Performs the KMP search algorithm to find occurrences of a pattern in a text. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Implements the Knuth-\/\+Morris-\/\+Pratt (KMP) algorithm for substring search. 
+
+The KMP algorithm efficiently searches for all occurrences of a pattern within a given text using a precomputed Longest Prefix Suffix (LPS) table. 
+
+Definition at line \mbox{\hyperlink{_k_m_p_algorithm_8java_source_l00013}{13}} of file \mbox{\hyperlink{_k_m_p_algorithm_8java_source}{KMPAlgorithm.\+java}}.
+
+
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classcom_1_1valarmorghulis_1_1music_1_1_k_m_p_algorithm_abac187a94ba13977b2280d22b7e7d65f}\index{com.valarmorghulis.music.KMPAlgorithm@{com.valarmorghulis.music.KMPAlgorithm}!KMPSearch@{KMPSearch}}
+\index{KMPSearch@{KMPSearch}!com.valarmorghulis.music.KMPAlgorithm@{com.valarmorghulis.music.KMPAlgorithm}}
+\doxysubsubsection{\texorpdfstring{KMPSearch()}{KMPSearch()}}
+{\footnotesize\ttfamily \label{classcom_1_1valarmorghulis_1_1music_1_1_k_m_p_algorithm_abac187a94ba13977b2280d22b7e7d65f} 
+List$<$ Integer $>$ com.\+valarmorghulis.\+music.\+KMPAlgorithm.\+KMPSearch (\begin{DoxyParamCaption}\item[{String}]{text}{, }\item[{String}]{pattern}{}\end{DoxyParamCaption})}
+
+
+
+Performs the KMP search algorithm to find occurrences of a pattern in a text. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em text} & The text in which to search for the pattern. \\
+\hline
+{\em pattern} & The pattern to search for. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+A list of starting indices where the pattern is found in the text. 
+\end{DoxyReturn}
+
+
+Definition at line \mbox{\hyperlink{_k_m_p_algorithm_8java_source_l00057}{57}} of file \mbox{\hyperlink{_k_m_p_algorithm_8java_source}{KMPAlgorithm.\+java}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00057\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00058\ \ \ \ \ \ \ \ \ List<Integer>\ result\ =\ \textcolor{keyword}{new}\ ArrayList<>();}
+\DoxyCodeLine{00059\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ N\ =\ text.length();}
+\DoxyCodeLine{00060\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ M\ =\ pattern.length();}
+\DoxyCodeLine{00061\ }
+\DoxyCodeLine{00062\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (M\ ==\ 0)\ \{}
+\DoxyCodeLine{00063\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ result;\ \textcolor{comment}{//\ No\ result\ for\ an\ empty\ pattern}}
+\DoxyCodeLine{00064\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00065\ }
+\DoxyCodeLine{00066\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}[]\ lps\ =\ computeLPSArray(pattern);}
+\DoxyCodeLine{00067\ }
+\DoxyCodeLine{00068\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ i\ =\ 0;\ \textcolor{comment}{//\ Index\ for\ text}}
+\DoxyCodeLine{00069\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ j\ =\ 0;\ \textcolor{comment}{//\ Index\ for\ pattern}}
+\DoxyCodeLine{00070\ }
+\DoxyCodeLine{00071\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{while}\ (i\ <\ N)\ \{}
+\DoxyCodeLine{00072\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (pattern.charAt(j)\ ==\ text.charAt(i))\ \{}
+\DoxyCodeLine{00073\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ i++;}
+\DoxyCodeLine{00074\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ j++;}
+\DoxyCodeLine{00075\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00076\ }
+\DoxyCodeLine{00077\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (j\ ==\ M)\ \{}
+\DoxyCodeLine{00078\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ result.add(i\ -\/\ j);\ \textcolor{comment}{//\ Add\ the\ starting\ index\ of\ the\ match}}
+\DoxyCodeLine{00079\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ j\ =\ lps[j\ -\/\ 1];}
+\DoxyCodeLine{00080\ \ \ \ \ \ \ \ \ \ \ \ \ \}\ \textcolor{keywordflow}{else}\ \textcolor{keywordflow}{if}\ (i\ <\ N\ \&\&\ pattern.charAt(j)\ !=\ text.charAt(i))\ \{}
+\DoxyCodeLine{00081\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (j\ !=\ 0)\ \{}
+\DoxyCodeLine{00082\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ j\ =\ lps[j\ -\/\ 1];}
+\DoxyCodeLine{00083\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \}\ \textcolor{keywordflow}{else}\ \{}
+\DoxyCodeLine{00084\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ i++;}
+\DoxyCodeLine{00085\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00086\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00087\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00088\ }
+\DoxyCodeLine{00089\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ result;}
+\DoxyCodeLine{00090\ \ \ \ \ \}}
+
+\end{DoxyCode}
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+music-\/app/src/main/java/com/valarmorghulis/music/\mbox{\hyperlink{_k_m_p_algorithm_8java}{KMPAlgorithm.\+java}}\end{DoxyCompactItemize}

@@ -1,0 +1,172 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.12.0" xml:lang="en-US">
+  <compounddef id="classcom_1_1valarmorghulis_1_1music_1_1_genre" kind="class" language="Java" prot="package">
+    <compoundname>com::valarmorghulis::music::Genre</compoundname>
+    <basecompoundref prot="public" virt="non-virtual">Serializable</basecompoundref>
+    <sectiondef kind="private-static-attrib">
+      <memberdef kind="variable" id="classcom_1_1valarmorghulis_1_1music_1_1_genre_1a53a2024250eca83fc64da3826db57a7b" prot="private" static="yes" mutable="no">
+        <type>final long</type>
+        <definition>final long com.valarmorghulis.music.Genre.serialVersionUID</definition>
+        <argsstring></argsstring>
+        <name>serialVersionUID</name>
+        <qualifiedname>com.valarmorghulis.music.Genre.serialVersionUID</qualifiedname>
+        <initializer>= 1L</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/Genre.java" line="13" column="31" bodyfile="music-app/src/main/java/com/valarmorghulis/music/Genre.java" bodystart="13" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="classcom_1_1valarmorghulis_1_1music_1_1_genre_1af90b7d7b9f89d73d6f24389916da61f8" prot="private" static="no" mutable="no">
+        <type>String</type>
+        <definition>String com.valarmorghulis.music.Genre.genreName</definition>
+        <argsstring></argsstring>
+        <name>genreName</name>
+        <qualifiedname>com.valarmorghulis.music.Genre.genreName</qualifiedname>
+        <briefdescription>
+<para>The name of the music genre. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/Genre.java" line="18" column="20" bodyfile="music-app/src/main/java/com/valarmorghulis/music/Genre.java" bodystart="18" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_genre_1a027d79c6aec72517d94ab8a35f1e51e0" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>com.valarmorghulis.music.Genre.Genre</definition>
+        <argsstring>(String genreName)</argsstring>
+        <name>Genre</name>
+        <qualifiedname>com.valarmorghulis.music.Genre.Genre</qualifiedname>
+        <param>
+          <type>String</type>
+          <declname>genreName</declname>
+        </param>
+        <briefdescription>
+<para>Constructor for the Genre class. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>genreName</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The name of the music genre. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/Genre.java" line="25" column="12" bodyfile="music-app/src/main/java/com/valarmorghulis/music/Genre.java" bodystart="25" bodyend="27"/>
+      </memberdef>
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_genre_1a8cb090636530b94268689afe34e7770f" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>String</type>
+        <definition>String com.valarmorghulis.music.Genre.getGenreName</definition>
+        <argsstring>()</argsstring>
+        <name>getGenreName</name>
+        <qualifiedname>com.valarmorghulis.music.Genre.getGenreName</qualifiedname>
+        <briefdescription>
+<para>Gets the name of the music genre. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para>The name of the genre. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/Genre.java" line="34" column="19" bodyfile="music-app/src/main/java/com/valarmorghulis/music/Genre.java" bodystart="34" bodyend="36"/>
+      </memberdef>
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_genre_1a36f43aa9104c8cacf48e5b08b99a0241" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void com.valarmorghulis.music.Genre.setGenreName</definition>
+        <argsstring>(String genreName)</argsstring>
+        <name>setGenreName</name>
+        <qualifiedname>com.valarmorghulis.music.Genre.setGenreName</qualifiedname>
+        <param>
+          <type>String</type>
+          <declname>genreName</declname>
+        </param>
+        <briefdescription>
+<para>Sets the name of the music genre. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>genreName</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The new name of the genre. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/Genre.java" line="43" column="17" bodyfile="music-app/src/main/java/com/valarmorghulis/music/Genre.java" bodystart="43" bodyend="45"/>
+      </memberdef>
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_genre_1ab2e677ed40eb36b98a595faab1b54261" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>String</type>
+        <definition>String com.valarmorghulis.music.Genre.toString</definition>
+        <argsstring>()</argsstring>
+        <name>toString</name>
+        <qualifiedname>com.valarmorghulis.music.Genre.toString</qualifiedname>
+        <briefdescription>
+<para>Returns the genre name as a string. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para>The name of the genre. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/Genre.java" line="53" column="19" bodyfile="music-app/src/main/java/com/valarmorghulis/music/Genre.java" bodystart="53" bodyend="55"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>Represents a music genre. </para>
+    </briefdescription>
+    <detaileddescription>
+<para>This class stores the name of a music genre and provides methods to get and set the genre name. </para>
+    </detaileddescription>
+    <inheritancegraph>
+      <node id="1">
+        <label>com.valarmorghulis.music.Genre</label>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>Serializable</label>
+      </node>
+    </inheritancegraph>
+    <collaborationgraph>
+      <node id="1">
+        <label>com.valarmorghulis.music.Genre</label>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>Serializable</label>
+      </node>
+    </collaborationgraph>
+    <location file="music-app/src/main/java/com/valarmorghulis/music/Genre.java" line="12" column="1" bodyfile="music-app/src/main/java/com/valarmorghulis/music/Genre.java" bodystart="12" bodyend="56"/>
+    <listofallmembers>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_genre_1a027d79c6aec72517d94ab8a35f1e51e0" prot="public" virt="non-virtual"><scope>com::valarmorghulis::music::Genre</scope><name>Genre</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_genre_1af90b7d7b9f89d73d6f24389916da61f8" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::Genre</scope><name>genreName</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_genre_1a8cb090636530b94268689afe34e7770f" prot="public" virt="non-virtual"><scope>com::valarmorghulis::music::Genre</scope><name>getGenreName</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_genre_1a53a2024250eca83fc64da3826db57a7b" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::Genre</scope><name>serialVersionUID</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_genre_1a36f43aa9104c8cacf48e5b08b99a0241" prot="public" virt="non-virtual"><scope>com::valarmorghulis::music::Genre</scope><name>setGenreName</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_genre_1ab2e677ed40eb36b98a595faab1b54261" prot="public" virt="non-virtual"><scope>com::valarmorghulis::music::Genre</scope><name>toString</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

@@ -1,0 +1,248 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.12.0" xml:lang="en-US">
+  <compounddef id="classcom_1_1valarmorghulis_1_1music_1_1_graph_traversal" kind="class" language="Java" prot="public">
+    <compoundname>com::valarmorghulis::music::GraphTraversal</compoundname>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="classcom_1_1valarmorghulis_1_1music_1_1_graph_traversal_1a4132e26c8db51d0d4d6e9a5ff55db629" prot="private" static="no" mutable="no">
+        <type><ref refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager" kindref="compound">ArtistManager</ref></type>
+        <definition>ArtistManager com.valarmorghulis.music.GraphTraversal.artistManager</definition>
+        <argsstring></argsstring>
+        <name>artistManager</name>
+        <qualifiedname>com.valarmorghulis.music.GraphTraversal.artistManager</qualifiedname>
+        <briefdescription>
+<para>Manages the artist data used for graph traversal. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/GraphTraversal.java" line="17" column="27" bodyfile="music-app/src/main/java/com/valarmorghulis/music/GraphTraversal.java" bodystart="17" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_graph_traversal_1a92c77e6eb84579cbf30ba04caf624c9d" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>com.valarmorghulis.music.GraphTraversal.GraphTraversal</definition>
+        <argsstring>(ArtistManager artistManager)</argsstring>
+        <name>GraphTraversal</name>
+        <qualifiedname>com.valarmorghulis.music.GraphTraversal.GraphTraversal</qualifiedname>
+        <param>
+          <type><ref refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager" kindref="compound">ArtistManager</ref></type>
+          <declname>artistManager</declname>
+        </param>
+        <briefdescription>
+<para>Constructor for the <ref refid="classcom_1_1valarmorghulis_1_1music_1_1_graph_traversal" kindref="compound">GraphTraversal</ref> class. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>artistManager</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The manager that provides access to artist data. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/GraphTraversal.java" line="24" column="12" bodyfile="music-app/src/main/java/com/valarmorghulis/music/GraphTraversal.java" bodystart="24" bodyend="26"/>
+      </memberdef>
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_graph_traversal_1acebd9df9c79603badcb85245f9c75bf5" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>List&lt; <ref refid="classcom_1_1valarmorghulis_1_1music_1_1_artist" kindref="compound">Artist</ref> &gt;</type>
+        <definition>List&lt; Artist &gt; com.valarmorghulis.music.GraphTraversal.bfs</definition>
+        <argsstring>(String startArtistName, String targetArtistName)</argsstring>
+        <name>bfs</name>
+        <qualifiedname>com.valarmorghulis.music.GraphTraversal.bfs</qualifiedname>
+        <param>
+          <type>String</type>
+          <declname>startArtistName</declname>
+        </param>
+        <param>
+          <type>String</type>
+          <declname>targetArtistName</declname>
+        </param>
+        <briefdescription>
+<para>Finds the shortest path between two artists using BFS. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>startArtistName</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The name of the starting artist. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>targetArtistName</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The name of the target artist. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>A list of artists representing the shortest path, or an empty list if no path exists. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/GraphTraversal.java" line="35" column="17" bodyfile="music-app/src/main/java/com/valarmorghulis/music/GraphTraversal.java" bodystart="35" bodyend="70"/>
+        <references refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_1a04da30a6c10111754501ab35f8c8a103" compoundref="_artist_8java" startline="110" endline="117">com.valarmorghulis.music.Artist.equals</references>
+        <references refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_1a9ae562f500df0816598a45216714ec27" compoundref="_artist_manager_8java" startline="216" endline="218">com.valarmorghulis.music.ArtistManager.getArtist</references>
+        <references refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_1a039597d60e8f7ee520210bfe291fb4a6" compoundref="_artist_8java" startline="60" endline="62">com.valarmorghulis.music.Artist.getCollaborations</references>
+      </memberdef>
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_graph_traversal_1aed79f18685f5740a1428fad0b699fa27" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>List&lt; <ref refid="classcom_1_1valarmorghulis_1_1music_1_1_artist" kindref="compound">Artist</ref> &gt;</type>
+        <definition>List&lt; Artist &gt; com.valarmorghulis.music.GraphTraversal.dfs</definition>
+        <argsstring>(String startArtistName, String targetArtistName)</argsstring>
+        <name>dfs</name>
+        <qualifiedname>com.valarmorghulis.music.GraphTraversal.dfs</qualifiedname>
+        <param>
+          <type>String</type>
+          <declname>startArtistName</declname>
+        </param>
+        <param>
+          <type>String</type>
+          <declname>targetArtistName</declname>
+        </param>
+        <briefdescription>
+<para>Finds a path between two artists using DFS. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>startArtistName</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The name of the starting artist. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>targetArtistName</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The name of the target artist. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>A list of artists representing the path, or an empty list if no path exists. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/GraphTraversal.java" line="79" column="17" bodyfile="music-app/src/main/java/com/valarmorghulis/music/GraphTraversal.java" bodystart="79" bodyend="114"/>
+        <references refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_1a04da30a6c10111754501ab35f8c8a103" compoundref="_artist_8java" startline="110" endline="117">com.valarmorghulis.music.Artist.equals</references>
+        <references refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_1a9ae562f500df0816598a45216714ec27" compoundref="_artist_manager_8java" startline="216" endline="218">com.valarmorghulis.music.ArtistManager.getArtist</references>
+        <references refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_1a039597d60e8f7ee520210bfe291fb4a6" compoundref="_artist_8java" startline="60" endline="62">com.valarmorghulis.music.Artist.getCollaborations</references>
+      </memberdef>
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_graph_traversal_1a432a7506cac0b6d21f9a2d28efe24b33" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>List&lt; <ref refid="classcom_1_1valarmorghulis_1_1music_1_1_artist" kindref="compound">Artist</ref> &gt;</type>
+        <definition>List&lt; Artist &gt; com.valarmorghulis.music.GraphTraversal.bfsTraversal</definition>
+        <argsstring>(String startArtistName)</argsstring>
+        <name>bfsTraversal</name>
+        <qualifiedname>com.valarmorghulis.music.GraphTraversal.bfsTraversal</qualifiedname>
+        <param>
+          <type>String</type>
+          <declname>startArtistName</declname>
+        </param>
+        <briefdescription>
+<para>Performs a BFS traversal from the given starting artist. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>startArtistName</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The name of the starting artist. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>A list of artists in the order they were visited. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/GraphTraversal.java" line="122" column="17" bodyfile="music-app/src/main/java/com/valarmorghulis/music/GraphTraversal.java" bodystart="122" bodyend="149"/>
+        <references refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_1a9ae562f500df0816598a45216714ec27" compoundref="_artist_manager_8java" startline="216" endline="218">com.valarmorghulis.music.ArtistManager.getArtist</references>
+        <references refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_1a039597d60e8f7ee520210bfe291fb4a6" compoundref="_artist_8java" startline="60" endline="62">com.valarmorghulis.music.Artist.getCollaborations</references>
+      </memberdef>
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_graph_traversal_1a0af37dc649233854ba1f0863fbd55414" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>List&lt; <ref refid="classcom_1_1valarmorghulis_1_1music_1_1_artist" kindref="compound">Artist</ref> &gt;</type>
+        <definition>List&lt; Artist &gt; com.valarmorghulis.music.GraphTraversal.dfsTraversal</definition>
+        <argsstring>(String startArtistName)</argsstring>
+        <name>dfsTraversal</name>
+        <qualifiedname>com.valarmorghulis.music.GraphTraversal.dfsTraversal</qualifiedname>
+        <param>
+          <type>String</type>
+          <declname>startArtistName</declname>
+        </param>
+        <briefdescription>
+<para>Performs a DFS traversal from the given starting artist. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>startArtistName</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The name of the starting artist. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>A list of artists in the order they were visited. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/GraphTraversal.java" line="157" column="17" bodyfile="music-app/src/main/java/com/valarmorghulis/music/GraphTraversal.java" bodystart="157" bodyend="184"/>
+        <references refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_1a9ae562f500df0816598a45216714ec27" compoundref="_artist_manager_8java" startline="216" endline="218">com.valarmorghulis.music.ArtistManager.getArtist</references>
+        <references refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_1a039597d60e8f7ee520210bfe291fb4a6" compoundref="_artist_8java" startline="60" endline="62">com.valarmorghulis.music.Artist.getCollaborations</references>
+      </memberdef>
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_graph_traversal_1a01825a792fa50190e118d7e1dd9c9387" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>List&lt; Set&lt; <ref refid="classcom_1_1valarmorghulis_1_1music_1_1_artist" kindref="compound">Artist</ref> &gt; &gt;</type>
+        <definition>List&lt; Set&lt; Artist &gt; &gt; com.valarmorghulis.music.GraphTraversal.findConnectedComponents</definition>
+        <argsstring>()</argsstring>
+        <name>findConnectedComponents</name>
+        <qualifiedname>com.valarmorghulis.music.GraphTraversal.findConnectedComponents</qualifiedname>
+        <briefdescription>
+<para>Finds all connected components in the artist graph. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para>A list of sets, where each set represents a connected component of artists. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/GraphTraversal.java" line="191" column="17" bodyfile="music-app/src/main/java/com/valarmorghulis/music/GraphTraversal.java" bodystart="191" bodyend="220"/>
+        <references refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_1a0de26d0002b879f38c3d2d7fa4cea3fd" compoundref="_artist_manager_8java" startline="204" endline="206">com.valarmorghulis.music.ArtistManager.getAllArtists</references>
+        <references refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_1a039597d60e8f7ee520210bfe291fb4a6" compoundref="_artist_8java" startline="60" endline="62">com.valarmorghulis.music.Artist.getCollaborations</references>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>Provides methods for graph traversal and analysis based on artist collaborations. </para>
+    </briefdescription>
+    <detaileddescription>
+<para>This class includes BFS and DFS implementations to find paths between artists, explore all connections, and identify connected components in the graph. </para>
+    </detaileddescription>
+    <location file="music-app/src/main/java/com/valarmorghulis/music/GraphTraversal.java" line="12" column="7" bodyfile="music-app/src/main/java/com/valarmorghulis/music/GraphTraversal.java" bodystart="12" bodyend="221"/>
+    <listofallmembers>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_graph_traversal_1a4132e26c8db51d0d4d6e9a5ff55db629" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::GraphTraversal</scope><name>artistManager</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_graph_traversal_1acebd9df9c79603badcb85245f9c75bf5" prot="public" virt="non-virtual"><scope>com::valarmorghulis::music::GraphTraversal</scope><name>bfs</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_graph_traversal_1a432a7506cac0b6d21f9a2d28efe24b33" prot="public" virt="non-virtual"><scope>com::valarmorghulis::music::GraphTraversal</scope><name>bfsTraversal</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_graph_traversal_1aed79f18685f5740a1428fad0b699fa27" prot="public" virt="non-virtual"><scope>com::valarmorghulis::music::GraphTraversal</scope><name>dfs</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_graph_traversal_1a0af37dc649233854ba1f0863fbd55414" prot="public" virt="non-virtual"><scope>com::valarmorghulis::music::GraphTraversal</scope><name>dfsTraversal</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_graph_traversal_1a01825a792fa50190e118d7e1dd9c9387" prot="public" virt="non-virtual"><scope>com::valarmorghulis::music::GraphTraversal</scope><name>findConnectedComponents</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_graph_traversal_1a92c77e6eb84579cbf30ba04caf624c9d" prot="public" virt="non-virtual"><scope>com::valarmorghulis::music::GraphTraversal</scope><name>GraphTraversal</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

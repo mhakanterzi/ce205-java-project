@@ -1,0 +1,195 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.12.0" xml:lang="en-US">
+  <compounddef id="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_g_u_i" kind="class" language="Java" prot="package">
+    <compoundname>com::valarmorghulis::music::ArtistManagerGUI</compoundname>
+    <basecompoundref prot="public" virt="non-virtual">JFrame</basecompoundref>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_g_u_i_1aa99df982a17287cb1e3726758906e791" prot="private" static="no" mutable="no">
+        <type><ref refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager" kindref="compound">ArtistManager</ref></type>
+        <definition>ArtistManager com.valarmorghulis.music.ArtistManagerGUI.artistManager</definition>
+        <argsstring></argsstring>
+        <name>artistManager</name>
+        <qualifiedname>com.valarmorghulis.music.ArtistManagerGUI.artistManager</qualifiedname>
+        <briefdescription>
+<para>Manages artist-related operations. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/ArtistManagerGUI.java" line="23" column="27" bodyfile="music-app/src/main/java/com/valarmorghulis/music/ArtistManagerGUI.java" bodystart="23" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_g_u_i_1a18c7083e6ec0c8da08eb684ef6d68d56" prot="private" static="no" mutable="no">
+        <type>JList&lt; <ref refid="classcom_1_1valarmorghulis_1_1music_1_1_artist" kindref="compound">Artist</ref> &gt;</type>
+        <definition>JList&lt;Artist&gt; com.valarmorghulis.music.ArtistManagerGUI.artistJList</definition>
+        <argsstring></argsstring>
+        <name>artistJList</name>
+        <qualifiedname>com.valarmorghulis.music.ArtistManagerGUI.artistJList</qualifiedname>
+        <briefdescription>
+<para>The JList component that displays the list of artists. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/ArtistManagerGUI.java" line="28" column="19" bodyfile="music-app/src/main/java/com/valarmorghulis/music/ArtistManagerGUI.java" bodystart="28" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_g_u_i_1abe90cde466e6fa0548708bbf30011e89" prot="private" static="no" mutable="no">
+        <type>DefaultListModel&lt; <ref refid="classcom_1_1valarmorghulis_1_1music_1_1_artist" kindref="compound">Artist</ref> &gt;</type>
+        <definition>DefaultListModel&lt;Artist&gt; com.valarmorghulis.music.ArtistManagerGUI.listModel</definition>
+        <argsstring></argsstring>
+        <name>listModel</name>
+        <qualifiedname>com.valarmorghulis.music.ArtistManagerGUI.listModel</qualifiedname>
+        <briefdescription>
+<para>The model for the JList that holds artist data. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/ArtistManagerGUI.java" line="33" column="30" bodyfile="music-app/src/main/java/com/valarmorghulis/music/ArtistManagerGUI.java" bodystart="33" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_g_u_i_1adbdef34825ddfaa387b4266dcc5467ba" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>com.valarmorghulis.music.ArtistManagerGUI.ArtistManagerGUI</definition>
+        <argsstring>(ArtistManager artistManager)</argsstring>
+        <name>ArtistManagerGUI</name>
+        <qualifiedname>com.valarmorghulis.music.ArtistManagerGUI.ArtistManagerGUI</qualifiedname>
+        <param>
+          <type><ref refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager" kindref="compound">ArtistManager</ref></type>
+          <declname>artistManager</declname>
+        </param>
+        <briefdescription>
+<para>Constructor for the ArtistManagerGUI class. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>artistManager</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The manager responsible for artist operations. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+<para>Initializes the list model and JList for displaying artists.</para>
+<para>Adds a scroll pane to the JList for better navigation.</para>
+<para>Panel containing buttons for artist management operations.</para>
+<para>Button to add a new artist.</para>
+<para>Button to edit an existing artist.</para>
+<para>Button to delete an existing artist.</para>
+<para>Label to display an image/icon related to artist management.</para>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/ArtistManagerGUI.java" line="40" column="12" bodyfile="music-app/src/main/java/com/valarmorghulis/music/ArtistManagerGUI.java" bodystart="40" bodyend="121"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-func">
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_g_u_i_1af1cb5afae61b20f656e2990176915c59" prot="private" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void com.valarmorghulis.music.ArtistManagerGUI.loadArtists</definition>
+        <argsstring>()</argsstring>
+        <name>loadArtists</name>
+        <qualifiedname>com.valarmorghulis.music.ArtistManagerGUI.loadArtists</qualifiedname>
+        <briefdescription>
+<para>Loads all artists from the <ref refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager" kindref="compound">ArtistManager</ref> into the JList. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This method retrieves all artists from the <ref refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager" kindref="compound">ArtistManager</ref> and populates the list model, which in turn updates the JList displayed in the GUI. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/ArtistManagerGUI.java" line="129" column="18" bodyfile="music-app/src/main/java/com/valarmorghulis/music/ArtistManagerGUI.java" bodystart="129" bodyend="135"/>
+      </memberdef>
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_g_u_i_1a6085ad6ae96a62fb449813a1090c00c7" prot="private" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void com.valarmorghulis.music.ArtistManagerGUI.addArtist</definition>
+        <argsstring>()</argsstring>
+        <name>addArtist</name>
+        <qualifiedname>com.valarmorghulis.music.ArtistManagerGUI.addArtist</qualifiedname>
+        <briefdescription>
+<para>Handles the action of adding a new artist through the GUI. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This method displays a dialog for entering the artist&apos;s name. If the input is valid and the artist is successfully added to the <ref refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager" kindref="compound">ArtistManager</ref>, the new artist is also added to the JList. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/ArtistManagerGUI.java" line="144" column="18" bodyfile="music-app/src/main/java/com/valarmorghulis/music/ArtistManagerGUI.java" bodystart="144" bodyend="167"/>
+      </memberdef>
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_g_u_i_1a4cccd33dbc0d0fd9049e01a3ee1092c9" prot="private" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void com.valarmorghulis.music.ArtistManagerGUI.editArtist</definition>
+        <argsstring>()</argsstring>
+        <name>editArtist</name>
+        <qualifiedname>com.valarmorghulis.music.ArtistManagerGUI.editArtist</qualifiedname>
+        <briefdescription>
+<para>Handles the action of editing an existing artist through the GUI. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This method allows the user to select an artist from the JList and edit their name. It updates the <ref refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager" kindref="compound">ArtistManager</ref> and refreshes the JList to reflect the changes. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/ArtistManagerGUI.java" line="175" column="18" bodyfile="music-app/src/main/java/com/valarmorghulis/music/ArtistManagerGUI.java" bodystart="175" bodyend="204"/>
+      </memberdef>
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_g_u_i_1a961b7e355eeead9d0cc1f2a4971474fc" prot="private" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void com.valarmorghulis.music.ArtistManagerGUI.deleteArtist</definition>
+        <argsstring>()</argsstring>
+        <name>deleteArtist</name>
+        <qualifiedname>com.valarmorghulis.music.ArtistManagerGUI.deleteArtist</qualifiedname>
+        <briefdescription>
+<para>Handles the action of deleting an existing artist through the GUI. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This method allows the user to select an artist from the JList and delete them after confirmation. It updates the <ref refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager" kindref="compound">ArtistManager</ref> and removes the artist from the JList. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/ArtistManagerGUI.java" line="212" column="18" bodyfile="music-app/src/main/java/com/valarmorghulis/music/ArtistManagerGUI.java" bodystart="212" bodyend="228"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>Provides a graphical user interface for managing artists. </para>
+    </briefdescription>
+    <detaileddescription>
+<para>This class extends JFrame and offers a user interface for administrators to add, edit, and delete artists. It displays a list of artists and includes buttons for various management actions. The GUI interacts with the <ref refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager" kindref="compound">ArtistManager</ref> to perform operations on the underlying data. </para>
+    </detaileddescription>
+    <inheritancegraph>
+      <node id="1">
+        <label>com.valarmorghulis.music.ArtistManagerGUI</label>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>JFrame</label>
+      </node>
+    </inheritancegraph>
+    <collaborationgraph>
+      <node id="1">
+        <label>com.valarmorghulis.music.ArtistManagerGUI</label>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>JFrame</label>
+      </node>
+    </collaborationgraph>
+    <location file="music-app/src/main/java/com/valarmorghulis/music/ArtistManagerGUI.java" line="19" column="1" bodyfile="music-app/src/main/java/com/valarmorghulis/music/ArtistManagerGUI.java" bodystart="19" bodyend="229"/>
+    <listofallmembers>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_g_u_i_1a6085ad6ae96a62fb449813a1090c00c7" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::ArtistManagerGUI</scope><name>addArtist</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_g_u_i_1a18c7083e6ec0c8da08eb684ef6d68d56" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::ArtistManagerGUI</scope><name>artistJList</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_g_u_i_1aa99df982a17287cb1e3726758906e791" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::ArtistManagerGUI</scope><name>artistManager</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_g_u_i_1adbdef34825ddfaa387b4266dcc5467ba" prot="public" virt="non-virtual"><scope>com::valarmorghulis::music::ArtistManagerGUI</scope><name>ArtistManagerGUI</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_g_u_i_1a961b7e355eeead9d0cc1f2a4971474fc" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::ArtistManagerGUI</scope><name>deleteArtist</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_g_u_i_1a4cccd33dbc0d0fd9049e01a3ee1092c9" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::ArtistManagerGUI</scope><name>editArtist</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_g_u_i_1abe90cde466e6fa0548708bbf30011e89" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::ArtistManagerGUI</scope><name>listModel</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_g_u_i_1af1cb5afae61b20f656e2990176915c59" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::ArtistManagerGUI</scope><name>loadArtists</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

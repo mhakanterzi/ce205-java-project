@@ -1,0 +1,597 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.12.0" xml:lang="en-US">
+  <compounddef id="classcom_1_1valarmorghulis_1_1music_1_1_song" kind="class" language="Java" prot="public">
+    <compoundname>com::valarmorghulis::music::Song</compoundname>
+    <basecompoundref prot="public" virt="non-virtual">Serializable</basecompoundref>
+    <sectiondef kind="private-static-attrib">
+      <memberdef kind="variable" id="classcom_1_1valarmorghulis_1_1music_1_1_song_1a653e4c58929118f94be88bd200372d9d" prot="private" static="yes" mutable="no">
+        <type>final long</type>
+        <definition>final long com.valarmorghulis.music.Song.serialVersionUID</definition>
+        <argsstring></argsstring>
+        <name>serialVersionUID</name>
+        <qualifiedname>com.valarmorghulis.music.Song.serialVersionUID</qualifiedname>
+        <initializer>= 1L</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/Song.java" line="13" column="31" bodyfile="music-app/src/main/java/com/valarmorghulis/music/Song.java" bodystart="13" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="classcom_1_1valarmorghulis_1_1music_1_1_song_1a643ea1c28a8b62703ed1394450a16b97" prot="private" static="no" mutable="no">
+        <type>String</type>
+        <definition>String com.valarmorghulis.music.Song.songName</definition>
+        <argsstring></argsstring>
+        <name>songName</name>
+        <qualifiedname>com.valarmorghulis.music.Song.songName</qualifiedname>
+        <briefdescription>
+<para>The name of the song. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/Song.java" line="18" column="20" bodyfile="music-app/src/main/java/com/valarmorghulis/music/Song.java" bodystart="18" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classcom_1_1valarmorghulis_1_1music_1_1_song_1ab06af2e4c8b2be2ab282693ebee0216d" prot="private" static="no" mutable="no">
+        <type>String</type>
+        <definition>String com.valarmorghulis.music.Song.artistName</definition>
+        <argsstring></argsstring>
+        <name>artistName</name>
+        <qualifiedname>com.valarmorghulis.music.Song.artistName</qualifiedname>
+        <briefdescription>
+<para>The name of the artist who performed the song. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/Song.java" line="23" column="20" bodyfile="music-app/src/main/java/com/valarmorghulis/music/Song.java" bodystart="23" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classcom_1_1valarmorghulis_1_1music_1_1_song_1afb7f379b6242a071215a9772524d2d94" prot="private" static="no" mutable="no">
+        <type>String</type>
+        <definition>String com.valarmorghulis.music.Song.genreName</definition>
+        <argsstring></argsstring>
+        <name>genreName</name>
+        <qualifiedname>com.valarmorghulis.music.Song.genreName</qualifiedname>
+        <briefdescription>
+<para>The genre of the song. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/Song.java" line="28" column="20" bodyfile="music-app/src/main/java/com/valarmorghulis/music/Song.java" bodystart="28" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classcom_1_1valarmorghulis_1_1music_1_1_song_1ab9bdf197804386fb39d196d2184aeee7" prot="private" static="no" mutable="no">
+        <type>String</type>
+        <definition>String com.valarmorghulis.music.Song.albumName</definition>
+        <argsstring></argsstring>
+        <name>albumName</name>
+        <qualifiedname>com.valarmorghulis.music.Song.albumName</qualifiedname>
+        <briefdescription>
+<para>The album the song belongs to. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/Song.java" line="33" column="20" bodyfile="music-app/src/main/java/com/valarmorghulis/music/Song.java" bodystart="33" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classcom_1_1valarmorghulis_1_1music_1_1_song_1a46f0ba47adf8fabd6f6269ff1aaa0b4c" prot="private" static="no" mutable="no">
+        <type>int</type>
+        <definition>int com.valarmorghulis.music.Song.playCount</definition>
+        <argsstring></argsstring>
+        <name>playCount</name>
+        <qualifiedname>com.valarmorghulis.music.Song.playCount</qualifiedname>
+        <briefdescription>
+<para>The number of times the song has been played. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/Song.java" line="38" column="17" bodyfile="music-app/src/main/java/com/valarmorghulis/music/Song.java" bodystart="38" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_song_1a56330021df91ee80250ee155f389f421" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>com.valarmorghulis.music.Song.Song</definition>
+        <argsstring>(String songName, String artistName, String genreName, String albumName)</argsstring>
+        <name>Song</name>
+        <qualifiedname>com.valarmorghulis.music.Song.Song</qualifiedname>
+        <param>
+          <type>String</type>
+          <declname>songName</declname>
+        </param>
+        <param>
+          <type>String</type>
+          <declname>artistName</declname>
+        </param>
+        <param>
+          <type>String</type>
+          <declname>genreName</declname>
+        </param>
+        <param>
+          <type>String</type>
+          <declname>albumName</declname>
+        </param>
+        <briefdescription>
+<para>Constructor for the <ref refid="classcom_1_1valarmorghulis_1_1music_1_1_song" kindref="compound">Song</ref> class. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>songName</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The name of the song. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>artistName</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The name of the artist. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>genreName</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The genre of the song. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>albumName</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The album of the song. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/Song.java" line="48" column="12" bodyfile="music-app/src/main/java/com/valarmorghulis/music/Song.java" bodystart="48" bodyend="54"/>
+        <referencedby refid="classcom_1_1valarmorghulis_1_1music_1_1_song_1a52bc4be189102b453fbb2b8f28baa266" compoundref="_song_8java" startline="184" endline="191">com.valarmorghulis.music.Song.equals</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_song_1a12ef86e85fd8cc4e71781f600301d52b" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>com.valarmorghulis.music.Song.Song</definition>
+        <argsstring>(String songName, String artistName, String genreName)</argsstring>
+        <name>Song</name>
+        <qualifiedname>com.valarmorghulis.music.Song.Song</qualifiedname>
+        <param>
+          <type>String</type>
+          <declname>songName</declname>
+        </param>
+        <param>
+          <type>String</type>
+          <declname>artistName</declname>
+        </param>
+        <param>
+          <type>String</type>
+          <declname>genreName</declname>
+        </param>
+        <briefdescription>
+<para>Constructor for the <ref refid="classcom_1_1valarmorghulis_1_1music_1_1_song" kindref="compound">Song</ref> class without specifying the album. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>songName</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The name of the song. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>artistName</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The name of the artist. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>genreName</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The genre of the song. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/Song.java" line="63" column="12" bodyfile="music-app/src/main/java/com/valarmorghulis/music/Song.java" bodystart="63" bodyend="68"/>
+      </memberdef>
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_song_1a89b32e679680864e36ba52b5619a4f26" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>String</type>
+        <definition>String com.valarmorghulis.music.Song.getSongName</definition>
+        <argsstring>()</argsstring>
+        <name>getSongName</name>
+        <qualifiedname>com.valarmorghulis.music.Song.getSongName</qualifiedname>
+        <briefdescription>
+<para>Retrieves the name of the song. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para>The name of the song. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/Song.java" line="75" column="19" bodyfile="music-app/src/main/java/com/valarmorghulis/music/Song.java" bodystart="75" bodyend="77"/>
+        <referencedby refid="classcom_1_1valarmorghulis_1_1music_1_1_song_manager_1adb684a6d184d36abad60855198f5c897" compoundref="_song_manager_8java" startline="79" endline="86">com.valarmorghulis.music.SongManager.addSong</referencedby>
+        <referencedby refid="classcom_1_1valarmorghulis_1_1music_1_1_song_manager_1a6899cb3f9d1ecf0565f59792db295d64" compoundref="_song_manager_8java" startline="107" endline="115">com.valarmorghulis.music.SongManager.updateSong</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_song_1ac22ace1f4f8c5afa5c3347e52ae1a37f" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>String</type>
+        <definition>String com.valarmorghulis.music.Song.getArtistName</definition>
+        <argsstring>()</argsstring>
+        <name>getArtistName</name>
+        <qualifiedname>com.valarmorghulis.music.Song.getArtistName</qualifiedname>
+        <briefdescription>
+<para>Retrieves the name of the artist. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para>The name of the artist. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/Song.java" line="84" column="19" bodyfile="music-app/src/main/java/com/valarmorghulis/music/Song.java" bodystart="84" bodyend="86"/>
+      </memberdef>
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_song_1aca33934c83ad146cdfa64c34f62cc338" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>String</type>
+        <definition>String com.valarmorghulis.music.Song.getGenreName</definition>
+        <argsstring>()</argsstring>
+        <name>getGenreName</name>
+        <qualifiedname>com.valarmorghulis.music.Song.getGenreName</qualifiedname>
+        <briefdescription>
+<para>Retrieves the genre of the song. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para>The genre of the song. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/Song.java" line="93" column="19" bodyfile="music-app/src/main/java/com/valarmorghulis/music/Song.java" bodystart="93" bodyend="95"/>
+      </memberdef>
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_song_1a36dbd7e28fd90ae42ef6ec1c5a4c6e01" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>String</type>
+        <definition>String com.valarmorghulis.music.Song.getAlbumName</definition>
+        <argsstring>()</argsstring>
+        <name>getAlbumName</name>
+        <qualifiedname>com.valarmorghulis.music.Song.getAlbumName</qualifiedname>
+        <briefdescription>
+<para>Retrieves the album of the song. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para>The album name. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/Song.java" line="102" column="19" bodyfile="music-app/src/main/java/com/valarmorghulis/music/Song.java" bodystart="102" bodyend="104"/>
+      </memberdef>
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_song_1a2c118da39dd6cf42c72b147cb02f15ff" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>int</type>
+        <definition>int com.valarmorghulis.music.Song.getPlayCount</definition>
+        <argsstring>()</argsstring>
+        <name>getPlayCount</name>
+        <qualifiedname>com.valarmorghulis.music.Song.getPlayCount</qualifiedname>
+        <briefdescription>
+<para>Retrieves the play count of the song. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para>The number of times the song has been played. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/Song.java" line="111" column="16" bodyfile="music-app/src/main/java/com/valarmorghulis/music/Song.java" bodystart="111" bodyend="113"/>
+      </memberdef>
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_song_1af0f6d111eab0d3a977e9922942dea8c4" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void com.valarmorghulis.music.Song.setSongName</definition>
+        <argsstring>(String songName)</argsstring>
+        <name>setSongName</name>
+        <qualifiedname>com.valarmorghulis.music.Song.setSongName</qualifiedname>
+        <param>
+          <type>String</type>
+          <declname>songName</declname>
+        </param>
+        <briefdescription>
+<para>Sets the name of the song. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>songName</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The new name of the song. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/Song.java" line="120" column="17" bodyfile="music-app/src/main/java/com/valarmorghulis/music/Song.java" bodystart="120" bodyend="122"/>
+        <referencedby refid="classcom_1_1valarmorghulis_1_1music_1_1_song_manager_1af7733bb0af3d320c37ff6b40960503f3" compoundref="_song_manager_8java" startline="182" endline="204">com.valarmorghulis.music.SongManager.loadCompressedSongs</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_song_1adfbfb75378d9c4e3cbe40f2424d6210b" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void com.valarmorghulis.music.Song.setArtistName</definition>
+        <argsstring>(String artistName)</argsstring>
+        <name>setArtistName</name>
+        <qualifiedname>com.valarmorghulis.music.Song.setArtistName</qualifiedname>
+        <param>
+          <type>String</type>
+          <declname>artistName</declname>
+        </param>
+        <briefdescription>
+<para>Sets the name of the artist. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>artistName</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The new name of the artist. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/Song.java" line="129" column="17" bodyfile="music-app/src/main/java/com/valarmorghulis/music/Song.java" bodystart="129" bodyend="131"/>
+      </memberdef>
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_song_1aa925d07486dd96046f954150e3b35a51" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void com.valarmorghulis.music.Song.setGenreName</definition>
+        <argsstring>(String genreName)</argsstring>
+        <name>setGenreName</name>
+        <qualifiedname>com.valarmorghulis.music.Song.setGenreName</qualifiedname>
+        <param>
+          <type>String</type>
+          <declname>genreName</declname>
+        </param>
+        <briefdescription>
+<para>Sets the genre of the song. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>genreName</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The new genre of the song. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/Song.java" line="138" column="17" bodyfile="music-app/src/main/java/com/valarmorghulis/music/Song.java" bodystart="138" bodyend="140"/>
+      </memberdef>
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_song_1a3c5f246d215b21655e1a2a786544449e" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void com.valarmorghulis.music.Song.setAlbumName</definition>
+        <argsstring>(String albumName)</argsstring>
+        <name>setAlbumName</name>
+        <qualifiedname>com.valarmorghulis.music.Song.setAlbumName</qualifiedname>
+        <param>
+          <type>String</type>
+          <declname>albumName</declname>
+        </param>
+        <briefdescription>
+<para>Sets the album name of the song. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>albumName</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The new album name. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/Song.java" line="147" column="17" bodyfile="music-app/src/main/java/com/valarmorghulis/music/Song.java" bodystart="147" bodyend="149"/>
+      </memberdef>
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_song_1a7fb475d82ac730b3ffd67654621a49c2" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void com.valarmorghulis.music.Song.incrementPlayCount</definition>
+        <argsstring>()</argsstring>
+        <name>incrementPlayCount</name>
+        <qualifiedname>com.valarmorghulis.music.Song.incrementPlayCount</qualifiedname>
+        <briefdescription>
+<para>Increments the play count of the song by one. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/Song.java" line="154" column="17" bodyfile="music-app/src/main/java/com/valarmorghulis/music/Song.java" bodystart="154" bodyend="156"/>
+        <referencedby refid="classcom_1_1valarmorghulis_1_1music_1_1_song_manager_1ab4a7ffe5f7f457a12459a931f83c2d1f" compoundref="_song_manager_8java" startline="122" endline="130">com.valarmorghulis.music.SongManager.playSong</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_song_1a4ae3cf8fbfbc9ce25c98c4175d5147d3" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void com.valarmorghulis.music.Song.setPlayCount</definition>
+        <argsstring>(int playCount)</argsstring>
+        <name>setPlayCount</name>
+        <qualifiedname>com.valarmorghulis.music.Song.setPlayCount</qualifiedname>
+        <param>
+          <type>int</type>
+          <declname>playCount</declname>
+        </param>
+        <briefdescription>
+<para>Sets the play count of the song. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>playCount</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The new play count. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/Song.java" line="163" column="17" bodyfile="music-app/src/main/java/com/valarmorghulis/music/Song.java" bodystart="163" bodyend="165"/>
+      </memberdef>
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_song_1aedf8acbd7a595b88b4fe98d21ff409cf" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>String</type>
+        <definition>String com.valarmorghulis.music.Song.toString</definition>
+        <argsstring>()</argsstring>
+        <name>toString</name>
+        <qualifiedname>com.valarmorghulis.music.Song.toString</qualifiedname>
+        <briefdescription>
+<para>Returns a string representation of the song. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para>A formatted string with song details. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/Song.java" line="173" column="19" bodyfile="music-app/src/main/java/com/valarmorghulis/music/Song.java" bodystart="173" bodyend="175"/>
+      </memberdef>
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_song_1a52bc4be189102b453fbb2b8f28baa266" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>boolean</type>
+        <definition>boolean com.valarmorghulis.music.Song.equals</definition>
+        <argsstring>(Object o)</argsstring>
+        <name>equals</name>
+        <qualifiedname>com.valarmorghulis.music.Song.equals</qualifiedname>
+        <param>
+          <type>Object</type>
+          <declname>o</declname>
+        </param>
+        <briefdescription>
+<para>Checks if two songs are equal based on their name. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>o</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The object to compare. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>True if the songs have the same name, false otherwise. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/Song.java" line="184" column="20" bodyfile="music-app/src/main/java/com/valarmorghulis/music/Song.java" bodystart="184" bodyend="191"/>
+        <references refid="classcom_1_1valarmorghulis_1_1music_1_1_song_1a56330021df91ee80250ee155f389f421" compoundref="_song_8java" startline="48" endline="54">com.valarmorghulis.music.Song.Song</references>
+      </memberdef>
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_song_1a58a788b7b56f47e116aeae574b97fe3c" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>int</type>
+        <definition>int com.valarmorghulis.music.Song.hashCode</definition>
+        <argsstring>()</argsstring>
+        <name>hashCode</name>
+        <qualifiedname>com.valarmorghulis.music.Song.hashCode</qualifiedname>
+        <briefdescription>
+<para>Generates the hash code for the song based on its name. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para>The hash code of the song. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/Song.java" line="199" column="16" bodyfile="music-app/src/main/java/com/valarmorghulis/music/Song.java" bodystart="199" bodyend="201"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>Represents a song with details such as name, artist, genre, album, and play count. </para>
+    </briefdescription>
+    <detaileddescription>
+<para>This class manages song attributes and provides methods to access and modify them. It also supports play count tracking and comparison based on the song name. </para>
+    </detaileddescription>
+    <inheritancegraph>
+      <node id="1">
+        <label>com.valarmorghulis.music.Song</label>
+        <link refid="classcom_1_1valarmorghulis_1_1music_1_1_song"/>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>Serializable</label>
+      </node>
+    </inheritancegraph>
+    <collaborationgraph>
+      <node id="1">
+        <label>com.valarmorghulis.music.Song</label>
+        <link refid="classcom_1_1valarmorghulis_1_1music_1_1_song"/>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>Serializable</label>
+      </node>
+    </collaborationgraph>
+    <location file="music-app/src/main/java/com/valarmorghulis/music/Song.java" line="12" column="7" bodyfile="music-app/src/main/java/com/valarmorghulis/music/Song.java" bodystart="12" bodyend="202"/>
+    <listofallmembers>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_song_1ab9bdf197804386fb39d196d2184aeee7" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::Song</scope><name>albumName</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_song_1ab06af2e4c8b2be2ab282693ebee0216d" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::Song</scope><name>artistName</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_song_1a52bc4be189102b453fbb2b8f28baa266" prot="public" virt="non-virtual"><scope>com::valarmorghulis::music::Song</scope><name>equals</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_song_1afb7f379b6242a071215a9772524d2d94" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::Song</scope><name>genreName</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_song_1a36dbd7e28fd90ae42ef6ec1c5a4c6e01" prot="public" virt="non-virtual"><scope>com::valarmorghulis::music::Song</scope><name>getAlbumName</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_song_1ac22ace1f4f8c5afa5c3347e52ae1a37f" prot="public" virt="non-virtual"><scope>com::valarmorghulis::music::Song</scope><name>getArtistName</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_song_1aca33934c83ad146cdfa64c34f62cc338" prot="public" virt="non-virtual"><scope>com::valarmorghulis::music::Song</scope><name>getGenreName</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_song_1a2c118da39dd6cf42c72b147cb02f15ff" prot="public" virt="non-virtual"><scope>com::valarmorghulis::music::Song</scope><name>getPlayCount</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_song_1a89b32e679680864e36ba52b5619a4f26" prot="public" virt="non-virtual"><scope>com::valarmorghulis::music::Song</scope><name>getSongName</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_song_1a58a788b7b56f47e116aeae574b97fe3c" prot="public" virt="non-virtual"><scope>com::valarmorghulis::music::Song</scope><name>hashCode</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_song_1a7fb475d82ac730b3ffd67654621a49c2" prot="public" virt="non-virtual"><scope>com::valarmorghulis::music::Song</scope><name>incrementPlayCount</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_song_1a46f0ba47adf8fabd6f6269ff1aaa0b4c" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::Song</scope><name>playCount</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_song_1a653e4c58929118f94be88bd200372d9d" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::Song</scope><name>serialVersionUID</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_song_1a3c5f246d215b21655e1a2a786544449e" prot="public" virt="non-virtual"><scope>com::valarmorghulis::music::Song</scope><name>setAlbumName</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_song_1adfbfb75378d9c4e3cbe40f2424d6210b" prot="public" virt="non-virtual"><scope>com::valarmorghulis::music::Song</scope><name>setArtistName</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_song_1aa925d07486dd96046f954150e3b35a51" prot="public" virt="non-virtual"><scope>com::valarmorghulis::music::Song</scope><name>setGenreName</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_song_1a4ae3cf8fbfbc9ce25c98c4175d5147d3" prot="public" virt="non-virtual"><scope>com::valarmorghulis::music::Song</scope><name>setPlayCount</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_song_1af0f6d111eab0d3a977e9922942dea8c4" prot="public" virt="non-virtual"><scope>com::valarmorghulis::music::Song</scope><name>setSongName</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_song_1a56330021df91ee80250ee155f389f421" prot="public" virt="non-virtual"><scope>com::valarmorghulis::music::Song</scope><name>Song</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_song_1a12ef86e85fd8cc4e71781f600301d52b" prot="public" virt="non-virtual"><scope>com::valarmorghulis::music::Song</scope><name>Song</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_song_1a643ea1c28a8b62703ed1394450a16b97" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::Song</scope><name>songName</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_song_1aedf8acbd7a595b88b4fe98d21ff409cf" prot="public" virt="non-virtual"><scope>com::valarmorghulis::music::Song</scope><name>toString</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

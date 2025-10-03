@@ -1,0 +1,209 @@
+\doxysection{com.\+valarmorghulis.\+music.\+Compression\+Manager Class Reference}
+\hypertarget{classcom_1_1valarmorghulis_1_1music_1_1_compression_manager}{}\label{classcom_1_1valarmorghulis_1_1music_1_1_compression_manager}\index{com.valarmorghulis.music.CompressionManager@{com.valarmorghulis.music.CompressionManager}}
+
+
+Provides methods for compressing and decompressing text and files.  
+
+
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+byte\mbox{[}$\,$\mbox{]} \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_compression_manager_a5c94dcba821ea410f6885a31be95f505}{compress\+Text}} (String data)  throws IOException 
+\begin{DoxyCompactList}\small\item\em Compresses the given text data into a byte array using Deflater. \end{DoxyCompactList}\item 
+String \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_compression_manager_a4c73d66354bdfdb397b2fb19ea103be4}{decompress\+Text}} (byte\mbox{[}$\,$\mbox{]} compressed\+Data)  throws IOException 
+\begin{DoxyCompactList}\small\item\em Decompresses the given byte array back into a string using Inflater. \end{DoxyCompactList}\item 
+byte\mbox{[}$\,$\mbox{]} \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_compression_manager_ab8b06e51138a7263e8fe331ade169f38}{compress\+File}} (String file\+Path)  throws IOException 
+\begin{DoxyCompactList}\small\item\em Compresses a file located at the given file path. \end{DoxyCompactList}\item 
+String \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_compression_manager_a10d435a8f3bc2eee22d3baa8826efa39}{decompress\+File}} (byte\mbox{[}$\,$\mbox{]} compressed\+Data)  throws IOException 
+\begin{DoxyCompactList}\small\item\em Decompresses the given byte array back into a string. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Provides methods for compressing and decompressing text and files. 
+
+This class utilizes Java\textquotesingle{}s built-\/in compression libraries to perform text and file compression using the Deflater and Inflater streams. It supports compressing strings into byte arrays and decompressing byte arrays back into strings. Additionally, it includes methods for compressing and decompressing files, specifically text files in this implementation. 
+
+Definition at line \mbox{\hyperlink{_compression_manager_8java_source_l00018}{18}} of file \mbox{\hyperlink{_compression_manager_8java_source}{Compression\+Manager.\+java}}.
+
+
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classcom_1_1valarmorghulis_1_1music_1_1_compression_manager_ab8b06e51138a7263e8fe331ade169f38}\index{com.valarmorghulis.music.CompressionManager@{com.valarmorghulis.music.CompressionManager}!compressFile@{compressFile}}
+\index{compressFile@{compressFile}!com.valarmorghulis.music.CompressionManager@{com.valarmorghulis.music.CompressionManager}}
+\doxysubsubsection{\texorpdfstring{compressFile()}{compressFile()}}
+{\footnotesize\ttfamily \label{classcom_1_1valarmorghulis_1_1music_1_1_compression_manager_ab8b06e51138a7263e8fe331ade169f38} 
+byte\mbox{[}$\,$\mbox{]} com.\+valarmorghulis.\+music.\+Compression\+Manager.\+compress\+File (\begin{DoxyParamCaption}\item[{String}]{file\+Path}{}\end{DoxyParamCaption}) throws IOException}
+
+
+
+Compresses a file located at the given file path. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em file\+Path} & The path to the file to compress. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+A byte array representing the compressed file data. 
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em IOException} & If an I/O error occurs during file reading or compression.\\
+\hline
+\end{DoxyExceptions}
+This method reads the entire content of the specified file as a UTF-\/8 string, then compresses it using the {\ttfamily compress\+Text} method. Note that this implementation is currently only valid for text files. 
+
+Definition at line \mbox{\hyperlink{_compression_manager_8java_source_l00078}{78}} of file \mbox{\hyperlink{_compression_manager_8java_source}{Compression\+Manager.\+java}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00078\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00079\ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ File\ reading\ and\ compression\ operations}}
+\DoxyCodeLine{00080\ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ This\ example\ is\ only\ valid\ for\ text\ files}}
+\DoxyCodeLine{00081\ \ \ \ \ \ \ \ \ String\ data\ =\ \textcolor{keyword}{new}\ String(java.nio.file.Files.readAllBytes(java.nio.file.Paths.get(filePath)),\ \textcolor{stringliteral}{"{}UTF-\/8"{}});}
+\DoxyCodeLine{00082\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_compression_manager_a5c94dcba821ea410f6885a31be95f505}{compressText}}(data);}
+\DoxyCodeLine{00083\ \ \ \ \ \}}
+
+\end{DoxyCode}
+
+
+References \mbox{\hyperlink{_compression_manager_8java_source_l00030}{com.\+valarmorghulis.\+music.\+Compression\+Manager.\+compress\+Text()}}.
+
+\Hypertarget{classcom_1_1valarmorghulis_1_1music_1_1_compression_manager_a5c94dcba821ea410f6885a31be95f505}\index{com.valarmorghulis.music.CompressionManager@{com.valarmorghulis.music.CompressionManager}!compressText@{compressText}}
+\index{compressText@{compressText}!com.valarmorghulis.music.CompressionManager@{com.valarmorghulis.music.CompressionManager}}
+\doxysubsubsection{\texorpdfstring{compressText()}{compressText()}}
+{\footnotesize\ttfamily \label{classcom_1_1valarmorghulis_1_1music_1_1_compression_manager_a5c94dcba821ea410f6885a31be95f505} 
+byte\mbox{[}$\,$\mbox{]} com.\+valarmorghulis.\+music.\+Compression\+Manager.\+compress\+Text (\begin{DoxyParamCaption}\item[{String}]{data}{}\end{DoxyParamCaption}) throws IOException}
+
+
+
+Compresses the given text data into a byte array using Deflater. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em data} & The string data to compress. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+A byte array representing the compressed data, or null if input is invalid. 
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em IOException} & If an I/O error occurs during compression.\\
+\hline
+\end{DoxyExceptions}
+This method checks if the input data is valid, then uses a Deflater\+Output\+Stream with the best compression level to compress the UTF-\/8 encoded bytes of the input string. 
+
+Definition at line \mbox{\hyperlink{_compression_manager_8java_source_l00030}{30}} of file \mbox{\hyperlink{_compression_manager_8java_source}{Compression\+Manager.\+java}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00030\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00031\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (data\ ==\ \textcolor{keyword}{null}\ ||\ data.length()\ ==\ 0)\ \{}
+\DoxyCodeLine{00032\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \textcolor{keyword}{null};}
+\DoxyCodeLine{00033\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00034\ \ \ \ \ \ \ \ \ ByteArrayOutputStream\ bos\ =\ \textcolor{keyword}{new}\ ByteArrayOutputStream();}
+\DoxyCodeLine{00035\ \ \ \ \ \ \ \ \ DeflaterOutputStream\ dos\ =\ \textcolor{keyword}{new}\ DeflaterOutputStream(bos,\ \textcolor{keyword}{new}\ Deflater(Deflater.BEST\_COMPRESSION));}
+\DoxyCodeLine{00036\ \ \ \ \ \ \ \ \ dos.write(data.getBytes(\textcolor{stringliteral}{"{}UTF-\/8"{}}));}
+\DoxyCodeLine{00037\ \ \ \ \ \ \ \ \ dos.close();}
+\DoxyCodeLine{00038\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ bos.toByteArray();}
+\DoxyCodeLine{00039\ \ \ \ \ \}}
+
+\end{DoxyCode}
+
+
+Referenced by \mbox{\hyperlink{_compression_manager_8java_source_l00078}{com.\+valarmorghulis.\+music.\+Compression\+Manager.\+compress\+File()}}, \mbox{\hyperlink{_song_manager_8java_source_l00146}{com.\+valarmorghulis.\+music.\+Song\+Manager.\+compress\+Song\+Name()}}, and \mbox{\hyperlink{_song_manager_8java_source_l00164}{com.\+valarmorghulis.\+music.\+Song\+Manager.\+save\+Compressed\+Songs()}}.
+
+\Hypertarget{classcom_1_1valarmorghulis_1_1music_1_1_compression_manager_a10d435a8f3bc2eee22d3baa8826efa39}\index{com.valarmorghulis.music.CompressionManager@{com.valarmorghulis.music.CompressionManager}!decompressFile@{decompressFile}}
+\index{decompressFile@{decompressFile}!com.valarmorghulis.music.CompressionManager@{com.valarmorghulis.music.CompressionManager}}
+\doxysubsubsection{\texorpdfstring{decompressFile()}{decompressFile()}}
+{\footnotesize\ttfamily \label{classcom_1_1valarmorghulis_1_1music_1_1_compression_manager_a10d435a8f3bc2eee22d3baa8826efa39} 
+String com.\+valarmorghulis.\+music.\+Compression\+Manager.\+decompress\+File (\begin{DoxyParamCaption}\item[{byte\mbox{[}$\,$\mbox{]}}]{compressed\+Data}{}\end{DoxyParamCaption}) throws IOException}
+
+
+
+Decompresses the given byte array back into a string. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em compressed\+Data} & The byte array containing compressed file data. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+The decompressed string representing the original file content. 
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em IOException} & If an I/O error occurs during decompression.\\
+\hline
+\end{DoxyExceptions}
+This method uses the {\ttfamily decompress\+Text} method to convert the compressed byte array back into the original string data. 
+
+Definition at line \mbox{\hyperlink{_compression_manager_8java_source_l00095}{95}} of file \mbox{\hyperlink{_compression_manager_8java_source}{Compression\+Manager.\+java}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00095\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00096\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_compression_manager_a4c73d66354bdfdb397b2fb19ea103be4}{decompressText}}(compressedData);}
+\DoxyCodeLine{00097\ \ \ \ \ \}}
+
+\end{DoxyCode}
+
+
+References \mbox{\hyperlink{_compression_manager_8java_source_l00051}{com.\+valarmorghulis.\+music.\+Compression\+Manager.\+decompress\+Text()}}.
+
+\Hypertarget{classcom_1_1valarmorghulis_1_1music_1_1_compression_manager_a4c73d66354bdfdb397b2fb19ea103be4}\index{com.valarmorghulis.music.CompressionManager@{com.valarmorghulis.music.CompressionManager}!decompressText@{decompressText}}
+\index{decompressText@{decompressText}!com.valarmorghulis.music.CompressionManager@{com.valarmorghulis.music.CompressionManager}}
+\doxysubsubsection{\texorpdfstring{decompressText()}{decompressText()}}
+{\footnotesize\ttfamily \label{classcom_1_1valarmorghulis_1_1music_1_1_compression_manager_a4c73d66354bdfdb397b2fb19ea103be4} 
+String com.\+valarmorghulis.\+music.\+Compression\+Manager.\+decompress\+Text (\begin{DoxyParamCaption}\item[{byte\mbox{[}$\,$\mbox{]}}]{compressed\+Data}{}\end{DoxyParamCaption}) throws IOException}
+
+
+
+Decompresses the given byte array back into a string using Inflater. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em compressed\+Data} & The byte array containing compressed data. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+The decompressed string, or null if input is invalid. 
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em IOException} & If an I/O error occurs during decompression.\\
+\hline
+\end{DoxyExceptions}
+This method checks if the input byte array is valid, then uses an Inflater\+Input\+Stream to decompress the data. The decompressed bytes are then converted back into a UTF-\/8 string. 
+
+Definition at line \mbox{\hyperlink{_compression_manager_8java_source_l00051}{51}} of file \mbox{\hyperlink{_compression_manager_8java_source}{Compression\+Manager.\+java}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00051\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00052\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (compressedData\ ==\ \textcolor{keyword}{null}\ ||\ compressedData.length\ ==\ 0)\ \{}
+\DoxyCodeLine{00053\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \textcolor{keyword}{null};}
+\DoxyCodeLine{00054\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00055\ \ \ \ \ \ \ \ \ ByteArrayInputStream\ bis\ =\ \textcolor{keyword}{new}\ ByteArrayInputStream(compressedData);}
+\DoxyCodeLine{00056\ \ \ \ \ \ \ \ \ InflaterInputStream\ iis\ =\ \textcolor{keyword}{new}\ InflaterInputStream(bis,\ \textcolor{keyword}{new}\ Inflater());}
+\DoxyCodeLine{00057\ \ \ \ \ \ \ \ \ ByteArrayOutputStream\ bos\ =\ \textcolor{keyword}{new}\ ByteArrayOutputStream();}
+\DoxyCodeLine{00058\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{byte}[]\ buffer\ =\ \textcolor{keyword}{new}\ \textcolor{keywordtype}{byte}[1024];}
+\DoxyCodeLine{00059\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ len;}
+\DoxyCodeLine{00060\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{while}\ ((len\ =\ iis.read(buffer))\ >\ 0)\ \{}
+\DoxyCodeLine{00061\ \ \ \ \ \ \ \ \ \ \ \ \ bos.write(buffer,\ 0,\ len);}
+\DoxyCodeLine{00062\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00063\ \ \ \ \ \ \ \ \ iis.close();}
+\DoxyCodeLine{00064\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \textcolor{keyword}{new}\ String(bos.toByteArray(),\ \textcolor{stringliteral}{"{}UTF-\/8"{}});}
+\DoxyCodeLine{00065\ \ \ \ \ \}}
+
+\end{DoxyCode}
+
+
+Referenced by \mbox{\hyperlink{_compression_manager_8java_source_l00095}{com.\+valarmorghulis.\+music.\+Compression\+Manager.\+decompress\+File()}}, \mbox{\hyperlink{_song_manager_8java_source_l00156}{com.\+valarmorghulis.\+music.\+Song\+Manager.\+decompress\+Song\+Name()}}, and \mbox{\hyperlink{_song_manager_8java_source_l00182}{com.\+valarmorghulis.\+music.\+Song\+Manager.\+load\+Compressed\+Songs()}}.
+
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+music-\/app/src/main/java/com/valarmorghulis/music/\mbox{\hyperlink{_compression_manager_8java}{Compression\+Manager.\+java}}\end{DoxyCompactItemize}

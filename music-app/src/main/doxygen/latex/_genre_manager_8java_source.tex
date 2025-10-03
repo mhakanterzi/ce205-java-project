@@ -1,0 +1,98 @@
+\doxysection{Genre\+Manager.\+java}
+\hypertarget{_genre_manager_8java_source}{}\label{_genre_manager_8java_source}\index{music-\/app/src/main/java/com/valarmorghulis/music/GenreManager.java@{music-\/app/src/main/java/com/valarmorghulis/music/GenreManager.java}}
+\mbox{\hyperlink{_genre_manager_8java}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\Hypertarget{_genre_manager_8java_source_l00001}00001\ }
+\DoxyCodeLine{\Hypertarget{_genre_manager_8java_source_l00006}00006\ \textcolor{keyword}{package\ }com.valarmorghulis.music;}
+\DoxyCodeLine{\Hypertarget{_genre_manager_8java_source_l00007}00007\ }
+\DoxyCodeLine{\Hypertarget{_genre_manager_8java_source_l00008}00008\ \textcolor{keyword}{import}\ java.io.*;}
+\DoxyCodeLine{\Hypertarget{_genre_manager_8java_source_l00009}00009\ \textcolor{keyword}{import}\ java.util.Collection;}
+\DoxyCodeLine{\Hypertarget{_genre_manager_8java_source_l00010}00010\ }
+\DoxyCodeLine{\Hypertarget{_genre_manager_8java_source_l00016}\mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_genre_manager}{00016}}\ \textcolor{keyword}{public}\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_genre_manager}{GenreManager}}\ \{}
+\DoxyCodeLine{\Hypertarget{_genre_manager_8java_source_l00020}00020\ \ \ \ \ \textcolor{keyword}{private}\ \textcolor{keyword}{static}\ \textcolor{keyword}{final}\ String\ GENRE\_FILE\ =\ \textcolor{stringliteral}{"{}Genres.bin"{}};}
+\DoxyCodeLine{\Hypertarget{_genre_manager_8java_source_l00021}00021\ \ \ \ \ }
+\DoxyCodeLine{\Hypertarget{_genre_manager_8java_source_l00025}00025\ \ \ \ \ \textcolor{keyword}{private}\ \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_hash_table}{HashTable<String,\ Genre>}}\ genreTable;}
+\DoxyCodeLine{\Hypertarget{_genre_manager_8java_source_l00026}00026\ \ \ \ \ }
+\DoxyCodeLine{\Hypertarget{_genre_manager_8java_source_l00030}00030\ \ \ \ \ \textcolor{keyword}{private}\ \textcolor{keywordtype}{int}\ tableSize\ =\ 100;\ \textcolor{comment}{//\ Hash\ tablosu\ boyutu}}
+\DoxyCodeLine{\Hypertarget{_genre_manager_8java_source_l00031}00031\ }
+\DoxyCodeLine{\Hypertarget{_genre_manager_8java_source_l00035}\mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_genre_manager_ae55ddeec21fbbbb3f97dcef49ebfeec1}{00035}}\ \ \ \ \ \textcolor{keyword}{public}\ \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_genre_manager_ae55ddeec21fbbbb3f97dcef49ebfeec1}{GenreManager}}()\ \{}
+\DoxyCodeLine{\Hypertarget{_genre_manager_8java_source_l00036}00036\ \ \ \ \ \ \ \ \ genreTable\ =\ loadGenres();}
+\DoxyCodeLine{\Hypertarget{_genre_manager_8java_source_l00037}00037\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_genre_manager_8java_source_l00038}00038\ }
+\DoxyCodeLine{\Hypertarget{_genre_manager_8java_source_l00043}00043\ \ \ \ \ @SuppressWarnings(\textcolor{stringliteral}{"{}unchecked"{}})}
+\DoxyCodeLine{\Hypertarget{_genre_manager_8java_source_l00044}00044\ \ \ \ \ private\ \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_hash_table}{HashTable}}<String,\ Genre>\ loadGenres()\ \{}
+\DoxyCodeLine{\Hypertarget{_genre_manager_8java_source_l00045}00045\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_hash_table}{HashTable<String,\ Genre>}}\ table\ =\ \textcolor{keyword}{new}\ \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_hash_table}{HashTable<>}}(tableSize);}
+\DoxyCodeLine{\Hypertarget{_genre_manager_8java_source_l00046}00046\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{try}\ (ObjectInputStream\ ois\ =\ \textcolor{keyword}{new}\ ObjectInputStream(\textcolor{keyword}{new}\ FileInputStream(GENRE\_FILE)))\ \{}
+\DoxyCodeLine{\Hypertarget{_genre_manager_8java_source_l00047}00047\ \ \ \ \ \ \ \ \ \ \ \ \ Object\ obj\ =\ ois.readObject();}
+\DoxyCodeLine{\Hypertarget{_genre_manager_8java_source_l00048}00048\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ Java\ 16\ Type\ Pattern\ yerine\ klasik\ instanceof}}
+\DoxyCodeLine{\Hypertarget{_genre_manager_8java_source_l00049}00049\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (obj\ instanceof\ \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_hash_table}{HashTable<?,\ ?>}})\ \{}
+\DoxyCodeLine{\Hypertarget{_genre_manager_8java_source_l00050}00050\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ table\ =\ (\mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_hash_table}{HashTable<String,\ Genre>}})\ obj;}
+\DoxyCodeLine{\Hypertarget{_genre_manager_8java_source_l00051}00051\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_genre_manager_8java_source_l00052}00052\ \ \ \ \ \ \ \ \ \}\ \textcolor{keywordflow}{catch}\ (FileNotFoundException\ e)\ \{}
+\DoxyCodeLine{\Hypertarget{_genre_manager_8java_source_l00053}00053\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ Dosya\ yoksa,\ boş\ bir\ tablo\ oluştur}}
+\DoxyCodeLine{\Hypertarget{_genre_manager_8java_source_l00054}00054\ \ \ \ \ \ \ \ \ \ \ \ \ table\ =\ \textcolor{keyword}{new}\ HashTable<>(tableSize);}
+\DoxyCodeLine{\Hypertarget{_genre_manager_8java_source_l00055}00055\ \ \ \ \ \ \ \ \ \}\ \textcolor{keywordflow}{catch}\ (IOException\ |\ ClassNotFoundException\ e)\ \{}
+\DoxyCodeLine{\Hypertarget{_genre_manager_8java_source_l00056}00056\ \ \ \ \ \ \ \ \ \ \ \ \ e.printStackTrace();}
+\DoxyCodeLine{\Hypertarget{_genre_manager_8java_source_l00057}00057\ \ \ \ \ \ \ \ \ \ \ \ \ table\ =\ \textcolor{keyword}{new}\ HashTable<>(tableSize);}
+\DoxyCodeLine{\Hypertarget{_genre_manager_8java_source_l00058}00058\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_genre_manager_8java_source_l00059}00059\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ table;}
+\DoxyCodeLine{\Hypertarget{_genre_manager_8java_source_l00060}00060\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_genre_manager_8java_source_l00061}00061\ }
+\DoxyCodeLine{\Hypertarget{_genre_manager_8java_source_l00065}00065\ \ \ \ \ \textcolor{keyword}{private}\ \textcolor{keywordtype}{void}\ saveGenres()\ \{}
+\DoxyCodeLine{\Hypertarget{_genre_manager_8java_source_l00066}00066\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{try}\ (ObjectOutputStream\ oos\ =\ \textcolor{keyword}{new}\ ObjectOutputStream(\textcolor{keyword}{new}\ FileOutputStream(GENRE\_FILE)))\ \{}
+\DoxyCodeLine{\Hypertarget{_genre_manager_8java_source_l00067}00067\ \ \ \ \ \ \ \ \ \ \ \ \ oos.writeObject(genreTable);}
+\DoxyCodeLine{\Hypertarget{_genre_manager_8java_source_l00068}00068\ \ \ \ \ \ \ \ \ \}\ \textcolor{keywordflow}{catch}\ (IOException\ e)\ \{}
+\DoxyCodeLine{\Hypertarget{_genre_manager_8java_source_l00069}00069\ \ \ \ \ \ \ \ \ \ \ \ \ e.printStackTrace();}
+\DoxyCodeLine{\Hypertarget{_genre_manager_8java_source_l00070}00070\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_genre_manager_8java_source_l00071}00071\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_genre_manager_8java_source_l00072}00072\ }
+\DoxyCodeLine{\Hypertarget{_genre_manager_8java_source_l00078}\mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_genre_manager_ade6b60ac4d4f7475862950839cf49871}{00078}}\ \ \ \ \ \textcolor{keyword}{public}\ \textcolor{keywordtype}{boolean}\ \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_genre_manager_ade6b60ac4d4f7475862950839cf49871}{addGenre}}(String\ genreName)\ \{}
+\DoxyCodeLine{\Hypertarget{_genre_manager_8java_source_l00079}00079\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (genreName\ ==\ \textcolor{keyword}{null}\ ||\ genreName.trim().isEmpty()\ ||\ genreTable.\mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_hash_table_a77c0de6adb803c49ab2f5965ad462f96}{get}}(genreName.trim().toLowerCase())\ !=\ \textcolor{keyword}{null})\ \{}
+\DoxyCodeLine{\Hypertarget{_genre_manager_8java_source_l00080}00080\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \textcolor{keyword}{false};}
+\DoxyCodeLine{\Hypertarget{_genre_manager_8java_source_l00081}00081\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_genre_manager_8java_source_l00082}00082\ \ \ \ \ \ \ \ \ Genre\ newGenre\ =\ \textcolor{keyword}{new}\ Genre(genreName.trim());}
+\DoxyCodeLine{\Hypertarget{_genre_manager_8java_source_l00083}00083\ \ \ \ \ \ \ \ \ genreTable.\mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_hash_table_a1dffd5f8847fc809c3d8509cee99fed0}{put}}(newGenre.getGenreName().toLowerCase(),\ newGenre);}
+\DoxyCodeLine{\Hypertarget{_genre_manager_8java_source_l00084}00084\ \ \ \ \ \ \ \ \ saveGenres();}
+\DoxyCodeLine{\Hypertarget{_genre_manager_8java_source_l00085}00085\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \textcolor{keyword}{true};}
+\DoxyCodeLine{\Hypertarget{_genre_manager_8java_source_l00086}00086\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_genre_manager_8java_source_l00087}00087\ }
+\DoxyCodeLine{\Hypertarget{_genre_manager_8java_source_l00093}\mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_genre_manager_ac45d8a07ffe77751c0b6cabe68acdd51}{00093}}\ \ \ \ \ \textcolor{keyword}{public}\ \textcolor{keywordtype}{boolean}\ \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_genre_manager_ac45d8a07ffe77751c0b6cabe68acdd51}{removeGenre}}(String\ genreName)\ \{}
+\DoxyCodeLine{\Hypertarget{_genre_manager_8java_source_l00094}00094\ \ \ \ \ \ \ \ \ Genre\ genre\ =\ genreTable.\mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_hash_table_a77c0de6adb803c49ab2f5965ad462f96}{get}}(genreName.trim().toLowerCase());}
+\DoxyCodeLine{\Hypertarget{_genre_manager_8java_source_l00095}00095\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (genre\ !=\ \textcolor{keyword}{null})\ \{}
+\DoxyCodeLine{\Hypertarget{_genre_manager_8java_source_l00096}00096\ \ \ \ \ \ \ \ \ \ \ \ \ genreTable.\mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_hash_table_a9a4cedb8519f3f2543082e6081ab1bb2}{remove}}(genreName.trim().toLowerCase());}
+\DoxyCodeLine{\Hypertarget{_genre_manager_8java_source_l00097}00097\ \ \ \ \ \ \ \ \ \ \ \ \ saveGenres();}
+\DoxyCodeLine{\Hypertarget{_genre_manager_8java_source_l00098}00098\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \textcolor{keyword}{true};}
+\DoxyCodeLine{\Hypertarget{_genre_manager_8java_source_l00099}00099\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_genre_manager_8java_source_l00100}00100\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \textcolor{keyword}{false};}
+\DoxyCodeLine{\Hypertarget{_genre_manager_8java_source_l00101}00101\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_genre_manager_8java_source_l00102}00102\ }
+\DoxyCodeLine{\Hypertarget{_genre_manager_8java_source_l00109}\mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_genre_manager_ab48d5ab588b8ddf48c297a23e0406136}{00109}}\ \ \ \ \ \textcolor{keyword}{public}\ \textcolor{keywordtype}{boolean}\ \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_genre_manager_ab48d5ab588b8ddf48c297a23e0406136}{updateGenre}}(String\ oldName,\ String\ newName)\ \{}
+\DoxyCodeLine{\Hypertarget{_genre_manager_8java_source_l00110}00110\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (newName\ ==\ \textcolor{keyword}{null}\ ||\ newName.trim().isEmpty())\ \{}
+\DoxyCodeLine{\Hypertarget{_genre_manager_8java_source_l00111}00111\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \textcolor{keyword}{false};}
+\DoxyCodeLine{\Hypertarget{_genre_manager_8java_source_l00112}00112\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_genre_manager_8java_source_l00113}00113\ \ \ \ \ \ \ \ \ oldName\ =\ oldName.trim();}
+\DoxyCodeLine{\Hypertarget{_genre_manager_8java_source_l00114}00114\ \ \ \ \ \ \ \ \ newName\ =\ newName.trim();}
+\DoxyCodeLine{\Hypertarget{_genre_manager_8java_source_l00115}00115\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (!oldName.equalsIgnoreCase(newName)\ \&\&\ genreTable.\mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_hash_table_a77c0de6adb803c49ab2f5965ad462f96}{get}}(newName.toLowerCase())\ !=\ \textcolor{keyword}{null})\ \{}
+\DoxyCodeLine{\Hypertarget{_genre_manager_8java_source_l00116}00116\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \textcolor{keyword}{false};\ \textcolor{comment}{//\ Yeni\ isimde\ bir\ tür\ zaten\ var}}
+\DoxyCodeLine{\Hypertarget{_genre_manager_8java_source_l00117}00117\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_genre_manager_8java_source_l00118}00118\ \ \ \ \ \ \ \ \ Genre\ genre\ =\ genreTable.\mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_hash_table_a77c0de6adb803c49ab2f5965ad462f96}{get}}(oldName.toLowerCase());}
+\DoxyCodeLine{\Hypertarget{_genre_manager_8java_source_l00119}00119\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (genre\ !=\ \textcolor{keyword}{null})\ \{}
+\DoxyCodeLine{\Hypertarget{_genre_manager_8java_source_l00120}00120\ \ \ \ \ \ \ \ \ \ \ \ \ genre.setGenreName(newName);}
+\DoxyCodeLine{\Hypertarget{_genre_manager_8java_source_l00121}00121\ \ \ \ \ \ \ \ \ \ \ \ \ genreTable.\mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_hash_table_a9a4cedb8519f3f2543082e6081ab1bb2}{remove}}(oldName.toLowerCase());}
+\DoxyCodeLine{\Hypertarget{_genre_manager_8java_source_l00122}00122\ \ \ \ \ \ \ \ \ \ \ \ \ genreTable.\mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_hash_table_a1dffd5f8847fc809c3d8509cee99fed0}{put}}(newName.toLowerCase(),\ genre);}
+\DoxyCodeLine{\Hypertarget{_genre_manager_8java_source_l00123}00123\ \ \ \ \ \ \ \ \ \ \ \ \ saveGenres();}
+\DoxyCodeLine{\Hypertarget{_genre_manager_8java_source_l00124}00124\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \textcolor{keyword}{true};}
+\DoxyCodeLine{\Hypertarget{_genre_manager_8java_source_l00125}00125\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_genre_manager_8java_source_l00126}00126\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \textcolor{keyword}{false};}
+\DoxyCodeLine{\Hypertarget{_genre_manager_8java_source_l00127}00127\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_genre_manager_8java_source_l00128}00128\ }
+\DoxyCodeLine{\Hypertarget{_genre_manager_8java_source_l00133}\mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_genre_manager_ac847d0a7c66c5afd92405c6f6e6dca1d}{00133}}\ \ \ \ \ \textcolor{keyword}{public}\ Collection<Genre>\ \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_genre_manager_ac847d0a7c66c5afd92405c6f6e6dca1d}{getAllGenres}}()\ \{}
+\DoxyCodeLine{\Hypertarget{_genre_manager_8java_source_l00134}00134\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ genreTable.\mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_hash_table_adeca40c03d74b51c19ff51d1a61825dd}{values}}();}
+\DoxyCodeLine{\Hypertarget{_genre_manager_8java_source_l00135}00135\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_genre_manager_8java_source_l00136}00136\ }
+\DoxyCodeLine{\Hypertarget{_genre_manager_8java_source_l00142}\mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_genre_manager_a08afb657e584b29ccb3fac8454968f91}{00142}}\ \ \ \ \ \textcolor{keyword}{public}\ Genre\ \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_genre_manager_a08afb657e584b29ccb3fac8454968f91}{getGenre}}(String\ genreName)\ \{}
+\DoxyCodeLine{\Hypertarget{_genre_manager_8java_source_l00143}00143\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ genreTable.\mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_hash_table_a77c0de6adb803c49ab2f5965ad462f96}{get}}(genreName.trim().toLowerCase());}
+\DoxyCodeLine{\Hypertarget{_genre_manager_8java_source_l00144}00144\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_genre_manager_8java_source_l00145}00145\ \}}
+
+\end{DoxyCode}

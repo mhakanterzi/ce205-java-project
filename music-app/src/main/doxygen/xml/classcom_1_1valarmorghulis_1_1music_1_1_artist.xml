@@ -1,0 +1,342 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.12.0" xml:lang="en-US">
+  <compounddef id="classcom_1_1valarmorghulis_1_1music_1_1_artist" kind="class" language="Java" prot="public">
+    <compoundname>com::valarmorghulis::music::Artist</compoundname>
+    <basecompoundref prot="public" virt="non-virtual">Serializable</basecompoundref>
+    <sectiondef kind="private-static-attrib">
+      <memberdef kind="variable" id="classcom_1_1valarmorghulis_1_1music_1_1_artist_1a69d6d7e6bdb3bd941eaaf53e13647fb1" prot="private" static="yes" mutable="no">
+        <type>final long</type>
+        <definition>final long com.valarmorghulis.music.Artist.serialVersionUID</definition>
+        <argsstring></argsstring>
+        <name>serialVersionUID</name>
+        <qualifiedname>com.valarmorghulis.music.Artist.serialVersionUID</qualifiedname>
+        <initializer>= 1L</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/Artist.java" line="15" column="31" bodyfile="music-app/src/main/java/com/valarmorghulis/music/Artist.java" bodystart="15" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="classcom_1_1valarmorghulis_1_1music_1_1_artist_1a9e5188baa19e6dfc03ce28b6e9c3f56b" prot="private" static="no" mutable="no">
+        <type>String</type>
+        <definition>String com.valarmorghulis.music.Artist.artistName</definition>
+        <argsstring></argsstring>
+        <name>artistName</name>
+        <qualifiedname>com.valarmorghulis.music.Artist.artistName</qualifiedname>
+        <briefdescription>
+<para>The name of the artist. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/Artist.java" line="20" column="20" bodyfile="music-app/src/main/java/com/valarmorghulis/music/Artist.java" bodystart="20" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classcom_1_1valarmorghulis_1_1music_1_1_artist_1a4d6f0e9e28b2907da67776ae50959683" prot="private" static="no" mutable="no">
+        <type>Set&lt; <ref refid="classcom_1_1valarmorghulis_1_1music_1_1_artist" kindref="compound">Artist</ref> &gt;</type>
+        <definition>Set&lt;Artist&gt; com.valarmorghulis.music.Artist.collaborations</definition>
+        <argsstring></argsstring>
+        <name>collaborations</name>
+        <qualifiedname>com.valarmorghulis.music.Artist.collaborations</qualifiedname>
+        <briefdescription>
+<para>A set containing the artist&apos;s collaborations with other artists. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/Artist.java" line="25" column="17" bodyfile="music-app/src/main/java/com/valarmorghulis/music/Artist.java" bodystart="25" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_artist_1accd01e46f28b142d6885be79d69fdf08" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>com.valarmorghulis.music.Artist.Artist</definition>
+        <argsstring>(String artistName)</argsstring>
+        <name>Artist</name>
+        <qualifiedname>com.valarmorghulis.music.Artist.Artist</qualifiedname>
+        <param>
+          <type>String</type>
+          <declname>artistName</declname>
+        </param>
+        <briefdescription>
+<para>Constructor for the <ref refid="classcom_1_1valarmorghulis_1_1music_1_1_artist" kindref="compound">Artist</ref> class. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>artistName</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The name of the artist. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/Artist.java" line="32" column="12" bodyfile="music-app/src/main/java/com/valarmorghulis/music/Artist.java" bodystart="32" bodyend="35"/>
+        <referencedby refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_1a04da30a6c10111754501ab35f8c8a103" compoundref="_artist_8java" startline="110" endline="117">com.valarmorghulis.music.Artist.equals</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_artist_1aa482d33795c4a0794ac7b16a40ae97c0" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>String</type>
+        <definition>String com.valarmorghulis.music.Artist.getArtistName</definition>
+        <argsstring>()</argsstring>
+        <name>getArtistName</name>
+        <qualifiedname>com.valarmorghulis.music.Artist.getArtistName</qualifiedname>
+        <briefdescription>
+<para>Gets the name of the artist. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para>The name of the artist. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/Artist.java" line="42" column="19" bodyfile="music-app/src/main/java/com/valarmorghulis/music/Artist.java" bodystart="42" bodyend="44"/>
+        <referencedby refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_1ab79f4c8806bcb5f2518f527c0ec91a42" compoundref="_artist_manager_8java" startline="91" endline="99">com.valarmorghulis.music.ArtistManager.addArtist</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_artist_1a5ebc9b702a5fdf7ef017fc3239b0bf5a" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void com.valarmorghulis.music.Artist.setArtistName</definition>
+        <argsstring>(String artistName)</argsstring>
+        <name>setArtistName</name>
+        <qualifiedname>com.valarmorghulis.music.Artist.setArtistName</qualifiedname>
+        <param>
+          <type>String</type>
+          <declname>artistName</declname>
+        </param>
+        <briefdescription>
+<para>Sets the name of the artist. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>artistName</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The new name of the artist. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/Artist.java" line="51" column="17" bodyfile="music-app/src/main/java/com/valarmorghulis/music/Artist.java" bodystart="51" bodyend="53"/>
+        <referencedby refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_1a6cc49e79d2857a089539ecccd49e6bdb" compoundref="_artist_manager_8java" startline="135" endline="153">com.valarmorghulis.music.ArtistManager.updateArtist</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_artist_1a039597d60e8f7ee520210bfe291fb4a6" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>Set&lt; <ref refid="classcom_1_1valarmorghulis_1_1music_1_1_artist" kindref="compound">Artist</ref> &gt;</type>
+        <definition>Set&lt; Artist &gt; com.valarmorghulis.music.Artist.getCollaborations</definition>
+        <argsstring>()</argsstring>
+        <name>getCollaborations</name>
+        <qualifiedname>com.valarmorghulis.music.Artist.getCollaborations</qualifiedname>
+        <briefdescription>
+<para>Gets the set of collaborations for the artist. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para>A set containing the artist&apos;s collaborations. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/Artist.java" line="60" column="16" bodyfile="music-app/src/main/java/com/valarmorghulis/music/Artist.java" bodystart="60" bodyend="62"/>
+        <referencedby refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_1ac9d8247f0695f35a1ee3c48e0795f975" compoundref="_artist_8java" startline="72" endline="77">com.valarmorghulis.music.Artist.addCollaboration</referencedby>
+        <referencedby refid="classcom_1_1valarmorghulis_1_1music_1_1_graph_traversal_1acebd9df9c79603badcb85245f9c75bf5" compoundref="_graph_traversal_8java" startline="35" endline="70">com.valarmorghulis.music.GraphTraversal.bfs</referencedby>
+        <referencedby refid="classcom_1_1valarmorghulis_1_1music_1_1_graph_traversal_1a432a7506cac0b6d21f9a2d28efe24b33" compoundref="_graph_traversal_8java" startline="122" endline="149">com.valarmorghulis.music.GraphTraversal.bfsTraversal</referencedby>
+        <referencedby refid="classcom_1_1valarmorghulis_1_1music_1_1_graph_traversal_1aed79f18685f5740a1428fad0b699fa27" compoundref="_graph_traversal_8java" startline="79" endline="114">com.valarmorghulis.music.GraphTraversal.dfs</referencedby>
+        <referencedby refid="classcom_1_1valarmorghulis_1_1music_1_1_graph_traversal_1a0af37dc649233854ba1f0863fbd55414" compoundref="_graph_traversal_8java" startline="157" endline="184">com.valarmorghulis.music.GraphTraversal.dfsTraversal</referencedby>
+        <referencedby refid="classcom_1_1valarmorghulis_1_1music_1_1_graph_traversal_1a01825a792fa50190e118d7e1dd9c9387" compoundref="_graph_traversal_8java" startline="191" endline="220">com.valarmorghulis.music.GraphTraversal.findConnectedComponents</referencedby>
+        <referencedby refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_1aa5e6470919f0043d2df7371397e73874" compoundref="_artist_manager_8java" startline="111" endline="123">com.valarmorghulis.music.ArtistManager.removeArtist</referencedby>
+        <referencedby refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_1aa1e2a7ee80ccb0bfd6929e5c35f01e64" compoundref="_artist_8java" startline="86" endline="91">com.valarmorghulis.music.Artist.removeCollaboration</referencedby>
+        <referencedby refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_1aceb49ce68824e74100bc6fac6d0dbe79" compoundref="_artist_manager_8java" startline="186" endline="195">com.valarmorghulis.music.ArtistManager.removeCollaboration</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_artist_1ac9d8247f0695f35a1ee3c48e0795f975" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void com.valarmorghulis.music.Artist.addCollaboration</definition>
+        <argsstring>(Artist artist)</argsstring>
+        <name>addCollaboration</name>
+        <qualifiedname>com.valarmorghulis.music.Artist.addCollaboration</qualifiedname>
+        <param>
+          <type><ref refid="classcom_1_1valarmorghulis_1_1music_1_1_artist" kindref="compound">Artist</ref></type>
+          <declname>artist</declname>
+        </param>
+        <briefdescription>
+<para>Adds a collaboration with another artist. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>artist</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The artist to collaborate with.</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+If the provided artist is valid and not equal to this artist, the collaboration is added mutually. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/Artist.java" line="72" column="17" bodyfile="music-app/src/main/java/com/valarmorghulis/music/Artist.java" bodystart="72" bodyend="77"/>
+        <references refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_1a04da30a6c10111754501ab35f8c8a103" compoundref="_artist_8java" startline="110" endline="117">com.valarmorghulis.music.Artist.equals</references>
+        <references refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_1a039597d60e8f7ee520210bfe291fb4a6" compoundref="_artist_8java" startline="60" endline="62">com.valarmorghulis.music.Artist.getCollaborations</references>
+        <referencedby refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_1a741cbd63a9990017d296e99479eaa886" compoundref="_artist_manager_8java" startline="165" endline="174">com.valarmorghulis.music.ArtistManager.addCollaboration</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_artist_1aa1e2a7ee80ccb0bfd6929e5c35f01e64" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void com.valarmorghulis.music.Artist.removeCollaboration</definition>
+        <argsstring>(Artist artist)</argsstring>
+        <name>removeCollaboration</name>
+        <qualifiedname>com.valarmorghulis.music.Artist.removeCollaboration</qualifiedname>
+        <param>
+          <type><ref refid="classcom_1_1valarmorghulis_1_1music_1_1_artist" kindref="compound">Artist</ref></type>
+          <declname>artist</declname>
+        </param>
+        <briefdescription>
+<para>Removes a collaboration with another artist. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>artist</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The artist to remove from collaborations.</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+If the provided artist is valid, the collaboration is removed mutually. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/Artist.java" line="86" column="17" bodyfile="music-app/src/main/java/com/valarmorghulis/music/Artist.java" bodystart="86" bodyend="91"/>
+        <references refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_1a039597d60e8f7ee520210bfe291fb4a6" compoundref="_artist_8java" startline="60" endline="62">com.valarmorghulis.music.Artist.getCollaborations</references>
+        <referencedby refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_1aceb49ce68824e74100bc6fac6d0dbe79" compoundref="_artist_manager_8java" startline="186" endline="195">com.valarmorghulis.music.ArtistManager.removeCollaboration</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_artist_1afbec2ebe9c2e04baa63230a98f5b1dab" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>String</type>
+        <definition>String com.valarmorghulis.music.Artist.toString</definition>
+        <argsstring>()</argsstring>
+        <name>toString</name>
+        <qualifiedname>com.valarmorghulis.music.Artist.toString</qualifiedname>
+        <briefdescription>
+<para>Returns the name of the artist as a string. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para>The name of the artist. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/Artist.java" line="99" column="19" bodyfile="music-app/src/main/java/com/valarmorghulis/music/Artist.java" bodystart="99" bodyend="101"/>
+      </memberdef>
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_artist_1a04da30a6c10111754501ab35f8c8a103" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>boolean</type>
+        <definition>boolean com.valarmorghulis.music.Artist.equals</definition>
+        <argsstring>(Object o)</argsstring>
+        <name>equals</name>
+        <qualifiedname>com.valarmorghulis.music.Artist.equals</qualifiedname>
+        <param>
+          <type>Object</type>
+          <declname>o</declname>
+        </param>
+        <briefdescription>
+<para>Checks if two artist objects are equal. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>o</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The object to compare. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>True if the artists are equal, otherwise false. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/Artist.java" line="110" column="20" bodyfile="music-app/src/main/java/com/valarmorghulis/music/Artist.java" bodystart="110" bodyend="117"/>
+        <references refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_1accd01e46f28b142d6885be79d69fdf08" compoundref="_artist_8java" startline="32" endline="35">com.valarmorghulis.music.Artist.Artist</references>
+        <referencedby refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_1ac9d8247f0695f35a1ee3c48e0795f975" compoundref="_artist_8java" startline="72" endline="77">com.valarmorghulis.music.Artist.addCollaboration</referencedby>
+        <referencedby refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_1a741cbd63a9990017d296e99479eaa886" compoundref="_artist_manager_8java" startline="165" endline="174">com.valarmorghulis.music.ArtistManager.addCollaboration</referencedby>
+        <referencedby refid="classcom_1_1valarmorghulis_1_1music_1_1_graph_traversal_1acebd9df9c79603badcb85245f9c75bf5" compoundref="_graph_traversal_8java" startline="35" endline="70">com.valarmorghulis.music.GraphTraversal.bfs</referencedby>
+        <referencedby refid="classcom_1_1valarmorghulis_1_1music_1_1_graph_traversal_1aed79f18685f5740a1428fad0b699fa27" compoundref="_graph_traversal_8java" startline="79" endline="114">com.valarmorghulis.music.GraphTraversal.dfs</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_artist_1ae39d0b96c196d2f0f63fc078ce6093de" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>int</type>
+        <definition>int com.valarmorghulis.music.Artist.hashCode</definition>
+        <argsstring>()</argsstring>
+        <name>hashCode</name>
+        <qualifiedname>com.valarmorghulis.music.Artist.hashCode</qualifiedname>
+        <briefdescription>
+<para>Returns the hash code of the artist. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para>The hash code of the artist. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/Artist.java" line="125" column="16" bodyfile="music-app/src/main/java/com/valarmorghulis/music/Artist.java" bodystart="125" bodyend="127"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>Represents a music artist. </para>
+    </briefdescription>
+    <detaileddescription>
+<para>This class manages an artist&apos;s name and collaborations. It includes functionality to add and remove collaborations. </para>
+    </detaileddescription>
+    <inheritancegraph>
+      <node id="1">
+        <label>com.valarmorghulis.music.Artist</label>
+        <link refid="classcom_1_1valarmorghulis_1_1music_1_1_artist"/>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>Serializable</label>
+      </node>
+    </inheritancegraph>
+    <collaborationgraph>
+      <node id="1">
+        <label>com.valarmorghulis.music.Artist</label>
+        <link refid="classcom_1_1valarmorghulis_1_1music_1_1_artist"/>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>Serializable</label>
+      </node>
+    </collaborationgraph>
+    <location file="music-app/src/main/java/com/valarmorghulis/music/Artist.java" line="14" column="7" bodyfile="music-app/src/main/java/com/valarmorghulis/music/Artist.java" bodystart="14" bodyend="128"/>
+    <listofallmembers>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_1ac9d8247f0695f35a1ee3c48e0795f975" prot="public" virt="non-virtual"><scope>com::valarmorghulis::music::Artist</scope><name>addCollaboration</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_1accd01e46f28b142d6885be79d69fdf08" prot="public" virt="non-virtual"><scope>com::valarmorghulis::music::Artist</scope><name>Artist</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_1a9e5188baa19e6dfc03ce28b6e9c3f56b" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::Artist</scope><name>artistName</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_1a4d6f0e9e28b2907da67776ae50959683" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::Artist</scope><name>collaborations</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_1a04da30a6c10111754501ab35f8c8a103" prot="public" virt="non-virtual"><scope>com::valarmorghulis::music::Artist</scope><name>equals</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_1aa482d33795c4a0794ac7b16a40ae97c0" prot="public" virt="non-virtual"><scope>com::valarmorghulis::music::Artist</scope><name>getArtistName</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_1a039597d60e8f7ee520210bfe291fb4a6" prot="public" virt="non-virtual"><scope>com::valarmorghulis::music::Artist</scope><name>getCollaborations</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_1ae39d0b96c196d2f0f63fc078ce6093de" prot="public" virt="non-virtual"><scope>com::valarmorghulis::music::Artist</scope><name>hashCode</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_1aa1e2a7ee80ccb0bfd6929e5c35f01e64" prot="public" virt="non-virtual"><scope>com::valarmorghulis::music::Artist</scope><name>removeCollaboration</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_1a69d6d7e6bdb3bd941eaaf53e13647fb1" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::Artist</scope><name>serialVersionUID</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_1a5ebc9b702a5fdf7ef017fc3239b0bf5a" prot="public" virt="non-virtual"><scope>com::valarmorghulis::music::Artist</scope><name>setArtistName</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_1afbec2ebe9c2e04baa63230a98f5b1dab" prot="public" virt="non-virtual"><scope>com::valarmorghulis::music::Artist</scope><name>toString</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

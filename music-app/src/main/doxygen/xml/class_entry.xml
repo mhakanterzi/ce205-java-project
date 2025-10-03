@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.12.0" xml:lang="en-US">
+  <compounddef id="class_entry" kind="class" language="Java" prot="package">
+    <compoundname>Entry</compoundname>
+    <briefdescription>
+<para>Represents a key-value pair in the hash table. </para>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="music-app/src/main/java/com/valarmorghulis/music/HashTable.java" line="42" column="1"/>
+    <listofallmembers>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

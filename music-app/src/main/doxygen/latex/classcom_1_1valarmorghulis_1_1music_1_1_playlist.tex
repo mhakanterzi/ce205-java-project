@@ -1,0 +1,273 @@
+\doxysection{com.\+valarmorghulis.\+music.\+Playlist Class Reference}
+\hypertarget{classcom_1_1valarmorghulis_1_1music_1_1_playlist}{}\label{classcom_1_1valarmorghulis_1_1music_1_1_playlist}\index{com.valarmorghulis.music.Playlist@{com.valarmorghulis.music.Playlist}}
+
+
+Represents a music playlist containing a list of songs.  
+
+
+Inheritance diagram for com.\+valarmorghulis.\+music.\+Playlist\+:\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[height=2.000000cm]{classcom_1_1valarmorghulis_1_1music_1_1_playlist}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_playlist_ad76bd00a7f75a226e5dd4147b5d911e4}{Playlist}} (String name)
+\begin{DoxyCompactList}\small\item\em Constructor for the \doxylink{classcom_1_1valarmorghulis_1_1music_1_1_playlist}{Playlist} class. \end{DoxyCompactList}\item 
+String \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_playlist_a5f2dbe61d172e6e5b32bb239523303a3}{get\+Name}} ()
+\begin{DoxyCompactList}\small\item\em Retrieves the name of the playlist. \end{DoxyCompactList}\item 
+List$<$ \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_song}{Song}} $>$ \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_playlist_a821c8f01f375061cd802d5be0acdce38}{get\+Songs}} ()
+\begin{DoxyCompactList}\small\item\em Retrieves the list of songs in the playlist. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_playlist_a1d9aec764d51152a4569b6570999bcab}{set\+Name}} (String name)
+\begin{DoxyCompactList}\small\item\em Sets the name of the playlist. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_playlist_ac0c8f0e95c8c86e9af1ca6f8e4872ece}{set\+Songs}} (List$<$ \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_song}{Song}} $>$ songs)
+\begin{DoxyCompactList}\small\item\em Sets the list of songs in the playlist. \end{DoxyCompactList}\item 
+String \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_playlist_aa8e849c6979390669deda99cf3a78016}{to\+String}} ()
+\begin{DoxyCompactList}\small\item\em Returns a string representation of the playlist. \end{DoxyCompactList}\item 
+boolean \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_playlist_a2a42c3690e6ea169d8b2ed634dd9b9ee}{equals}} (Object o)
+\begin{DoxyCompactList}\small\item\em Checks if two playlists are equal based on their name. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_playlist_a3300cb1173d8b68db0fde7bd41d64c2d}{hash\+Code}} ()
+\begin{DoxyCompactList}\small\item\em Generates the hash code for the playlist based on its name. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Represents a music playlist containing a list of songs. 
+
+This class manages the playlist name and the collection of songs within it. It provides methods to retrieve, modify, and display playlist details. 
+
+Definition at line \mbox{\hyperlink{_playlist_8java_source_l00014}{14}} of file \mbox{\hyperlink{_playlist_8java_source}{Playlist.\+java}}.
+
+
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{classcom_1_1valarmorghulis_1_1music_1_1_playlist_ad76bd00a7f75a226e5dd4147b5d911e4}\index{com.valarmorghulis.music.Playlist@{com.valarmorghulis.music.Playlist}!Playlist@{Playlist}}
+\index{Playlist@{Playlist}!com.valarmorghulis.music.Playlist@{com.valarmorghulis.music.Playlist}}
+\doxysubsubsection{\texorpdfstring{Playlist()}{Playlist()}}
+{\footnotesize\ttfamily \label{classcom_1_1valarmorghulis_1_1music_1_1_playlist_ad76bd00a7f75a226e5dd4147b5d911e4} 
+com.\+valarmorghulis.\+music.\+Playlist.\+Playlist (\begin{DoxyParamCaption}\item[{String}]{name}{}\end{DoxyParamCaption})}
+
+
+
+Constructor for the \doxylink{classcom_1_1valarmorghulis_1_1music_1_1_playlist}{Playlist} class. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em name} & The name of the playlist. \\
+\hline
+\end{DoxyParams}
+
+
+Definition at line \mbox{\hyperlink{_playlist_8java_source_l00032}{32}} of file \mbox{\hyperlink{_playlist_8java_source}{Playlist.\+java}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00032\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00033\ \ \ \ \ \ \ \ \ this.name\ =\ name;}
+\DoxyCodeLine{00034\ \ \ \ \ \ \ \ \ this.songs\ =\ \textcolor{keyword}{new}\ ArrayList<>();}
+\DoxyCodeLine{00035\ \ \ \ \ \}}
+
+\end{DoxyCode}
+
+
+Referenced by \mbox{\hyperlink{_playlist_8java_source_l00090}{com.\+valarmorghulis.\+music.\+Playlist.\+equals()}}.
+
+
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classcom_1_1valarmorghulis_1_1music_1_1_playlist_a2a42c3690e6ea169d8b2ed634dd9b9ee}\index{com.valarmorghulis.music.Playlist@{com.valarmorghulis.music.Playlist}!equals@{equals}}
+\index{equals@{equals}!com.valarmorghulis.music.Playlist@{com.valarmorghulis.music.Playlist}}
+\doxysubsubsection{\texorpdfstring{equals()}{equals()}}
+{\footnotesize\ttfamily \label{classcom_1_1valarmorghulis_1_1music_1_1_playlist_a2a42c3690e6ea169d8b2ed634dd9b9ee} 
+boolean com.\+valarmorghulis.\+music.\+Playlist.\+equals (\begin{DoxyParamCaption}\item[{Object}]{o}{}\end{DoxyParamCaption})}
+
+
+
+Checks if two playlists are equal based on their name. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em o} & The object to compare. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+True if the playlists have the same name, false otherwise. 
+\end{DoxyReturn}
+
+
+Definition at line \mbox{\hyperlink{_playlist_8java_source_l00090}{90}} of file \mbox{\hyperlink{_playlist_8java_source}{Playlist.\+java}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00090\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00091\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (\textcolor{keyword}{this}\ ==\ o)\ \textcolor{keywordflow}{return}\ \textcolor{keyword}{true};}
+\DoxyCodeLine{00092\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (o\ ==\ \textcolor{keyword}{null}\ ||\ getClass()\ !=\ o.getClass())\ \textcolor{keywordflow}{return}\ \textcolor{keyword}{false};}
+\DoxyCodeLine{00093\ }
+\DoxyCodeLine{00094\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_playlist_ad76bd00a7f75a226e5dd4147b5d911e4}{Playlist}}\ playlist\ =\ (\mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_playlist_ad76bd00a7f75a226e5dd4147b5d911e4}{Playlist}})\ o;}
+\DoxyCodeLine{00095\ }
+\DoxyCodeLine{00096\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ name.equalsIgnoreCase(playlist.name);}
+\DoxyCodeLine{00097\ \ \ \ \ \}}
+
+\end{DoxyCode}
+
+
+References \mbox{\hyperlink{_playlist_8java_source_l00032}{com.\+valarmorghulis.\+music.\+Playlist.\+Playlist()}}.
+
+\Hypertarget{classcom_1_1valarmorghulis_1_1music_1_1_playlist_a5f2dbe61d172e6e5b32bb239523303a3}\index{com.valarmorghulis.music.Playlist@{com.valarmorghulis.music.Playlist}!getName@{getName}}
+\index{getName@{getName}!com.valarmorghulis.music.Playlist@{com.valarmorghulis.music.Playlist}}
+\doxysubsubsection{\texorpdfstring{getName()}{getName()}}
+{\footnotesize\ttfamily \label{classcom_1_1valarmorghulis_1_1music_1_1_playlist_a5f2dbe61d172e6e5b32bb239523303a3} 
+String com.\+valarmorghulis.\+music.\+Playlist.\+get\+Name (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Retrieves the name of the playlist. 
+
+\begin{DoxyReturn}{Returns}
+The name of the playlist. 
+\end{DoxyReturn}
+
+
+Definition at line \mbox{\hyperlink{_playlist_8java_source_l00042}{42}} of file \mbox{\hyperlink{_playlist_8java_source}{Playlist.\+java}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00042\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00043\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ name;}
+\DoxyCodeLine{00044\ \ \ \ \ \}}
+
+\end{DoxyCode}
+
+
+Referenced by \mbox{\hyperlink{_playlist_manager_8java_source_l00064}{com.\+valarmorghulis.\+music.\+Playlist\+Manager.\+add\+Playlist()}}, and \mbox{\hyperlink{_playlist_manager_8java_source_l00094}{com.\+valarmorghulis.\+music.\+Playlist\+Manager.\+update\+Playlist()}}.
+
+\Hypertarget{classcom_1_1valarmorghulis_1_1music_1_1_playlist_a821c8f01f375061cd802d5be0acdce38}\index{com.valarmorghulis.music.Playlist@{com.valarmorghulis.music.Playlist}!getSongs@{getSongs}}
+\index{getSongs@{getSongs}!com.valarmorghulis.music.Playlist@{com.valarmorghulis.music.Playlist}}
+\doxysubsubsection{\texorpdfstring{getSongs()}{getSongs()}}
+{\footnotesize\ttfamily \label{classcom_1_1valarmorghulis_1_1music_1_1_playlist_a821c8f01f375061cd802d5be0acdce38} 
+List$<$ \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_song}{Song}} $>$ com.\+valarmorghulis.\+music.\+Playlist.\+get\+Songs (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Retrieves the list of songs in the playlist. 
+
+\begin{DoxyReturn}{Returns}
+A list of songs in the playlist. 
+\end{DoxyReturn}
+
+
+Definition at line \mbox{\hyperlink{_playlist_8java_source_l00051}{51}} of file \mbox{\hyperlink{_playlist_8java_source}{Playlist.\+java}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00051\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00052\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ songs;}
+\DoxyCodeLine{00053\ \ \ \ \ \}}
+
+\end{DoxyCode}
+\Hypertarget{classcom_1_1valarmorghulis_1_1music_1_1_playlist_a3300cb1173d8b68db0fde7bd41d64c2d}\index{com.valarmorghulis.music.Playlist@{com.valarmorghulis.music.Playlist}!hashCode@{hashCode}}
+\index{hashCode@{hashCode}!com.valarmorghulis.music.Playlist@{com.valarmorghulis.music.Playlist}}
+\doxysubsubsection{\texorpdfstring{hashCode()}{hashCode()}}
+{\footnotesize\ttfamily \label{classcom_1_1valarmorghulis_1_1music_1_1_playlist_a3300cb1173d8b68db0fde7bd41d64c2d} 
+int com.\+valarmorghulis.\+music.\+Playlist.\+hash\+Code (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Generates the hash code for the playlist based on its name. 
+
+\begin{DoxyReturn}{Returns}
+The hash code of the playlist. 
+\end{DoxyReturn}
+
+
+Definition at line \mbox{\hyperlink{_playlist_8java_source_l00105}{105}} of file \mbox{\hyperlink{_playlist_8java_source}{Playlist.\+java}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00105\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00106\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ name.toLowerCase().hashCode();}
+\DoxyCodeLine{00107\ \ \ \ \ \}}
+
+\end{DoxyCode}
+\Hypertarget{classcom_1_1valarmorghulis_1_1music_1_1_playlist_a1d9aec764d51152a4569b6570999bcab}\index{com.valarmorghulis.music.Playlist@{com.valarmorghulis.music.Playlist}!setName@{setName}}
+\index{setName@{setName}!com.valarmorghulis.music.Playlist@{com.valarmorghulis.music.Playlist}}
+\doxysubsubsection{\texorpdfstring{setName()}{setName()}}
+{\footnotesize\ttfamily \label{classcom_1_1valarmorghulis_1_1music_1_1_playlist_a1d9aec764d51152a4569b6570999bcab} 
+void com.\+valarmorghulis.\+music.\+Playlist.\+set\+Name (\begin{DoxyParamCaption}\item[{String}]{name}{}\end{DoxyParamCaption})}
+
+
+
+Sets the name of the playlist. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em name} & The new name for the playlist. \\
+\hline
+\end{DoxyParams}
+
+
+Definition at line \mbox{\hyperlink{_playlist_8java_source_l00060}{60}} of file \mbox{\hyperlink{_playlist_8java_source}{Playlist.\+java}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00060\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00061\ \ \ \ \ \ \ \ \ this.name\ =\ name;}
+\DoxyCodeLine{00062\ \ \ \ \ \}}
+
+\end{DoxyCode}
+\Hypertarget{classcom_1_1valarmorghulis_1_1music_1_1_playlist_ac0c8f0e95c8c86e9af1ca6f8e4872ece}\index{com.valarmorghulis.music.Playlist@{com.valarmorghulis.music.Playlist}!setSongs@{setSongs}}
+\index{setSongs@{setSongs}!com.valarmorghulis.music.Playlist@{com.valarmorghulis.music.Playlist}}
+\doxysubsubsection{\texorpdfstring{setSongs()}{setSongs()}}
+{\footnotesize\ttfamily \label{classcom_1_1valarmorghulis_1_1music_1_1_playlist_ac0c8f0e95c8c86e9af1ca6f8e4872ece} 
+void com.\+valarmorghulis.\+music.\+Playlist.\+set\+Songs (\begin{DoxyParamCaption}\item[{List$<$ \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_song}{Song}} $>$}]{songs}{}\end{DoxyParamCaption})}
+
+
+
+Sets the list of songs in the playlist. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em songs} & A list of songs to be added to the playlist. \\
+\hline
+\end{DoxyParams}
+
+
+Definition at line \mbox{\hyperlink{_playlist_8java_source_l00069}{69}} of file \mbox{\hyperlink{_playlist_8java_source}{Playlist.\+java}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00069\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00070\ \ \ \ \ \ \ \ \ this.songs\ =\ songs;}
+\DoxyCodeLine{00071\ \ \ \ \ \}}
+
+\end{DoxyCode}
+\Hypertarget{classcom_1_1valarmorghulis_1_1music_1_1_playlist_aa8e849c6979390669deda99cf3a78016}\index{com.valarmorghulis.music.Playlist@{com.valarmorghulis.music.Playlist}!toString@{toString}}
+\index{toString@{toString}!com.valarmorghulis.music.Playlist@{com.valarmorghulis.music.Playlist}}
+\doxysubsubsection{\texorpdfstring{toString()}{toString()}}
+{\footnotesize\ttfamily \label{classcom_1_1valarmorghulis_1_1music_1_1_playlist_aa8e849c6979390669deda99cf3a78016} 
+String com.\+valarmorghulis.\+music.\+Playlist.\+to\+String (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Returns a string representation of the playlist. 
+
+\begin{DoxyReturn}{Returns}
+The name of the playlist along with the number of songs it contains. 
+\end{DoxyReturn}
+
+
+Definition at line \mbox{\hyperlink{_playlist_8java_source_l00079}{79}} of file \mbox{\hyperlink{_playlist_8java_source}{Playlist.\+java}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00079\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00080\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ name\ +\ \textcolor{stringliteral}{"{}\ ("{}}\ +\ songs.size()\ +\ \textcolor{stringliteral}{"{}\ songs)"{}};}
+\DoxyCodeLine{00081\ \ \ \ \ \}}
+
+\end{DoxyCode}
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+music-\/app/src/main/java/com/valarmorghulis/music/\mbox{\hyperlink{_playlist_8java}{Playlist.\+java}}\end{DoxyCompactItemize}

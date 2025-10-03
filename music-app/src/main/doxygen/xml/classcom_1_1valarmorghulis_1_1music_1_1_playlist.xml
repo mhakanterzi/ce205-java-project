@@ -1,0 +1,294 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.12.0" xml:lang="en-US">
+  <compounddef id="classcom_1_1valarmorghulis_1_1music_1_1_playlist" kind="class" language="Java" prot="public">
+    <compoundname>com::valarmorghulis::music::Playlist</compoundname>
+    <basecompoundref prot="public" virt="non-virtual">Serializable</basecompoundref>
+    <sectiondef kind="private-static-attrib">
+      <memberdef kind="variable" id="classcom_1_1valarmorghulis_1_1music_1_1_playlist_1a499e7b0867c85cadbe5039f4c90d3a88" prot="private" static="yes" mutable="no">
+        <type>final long</type>
+        <definition>final long com.valarmorghulis.music.Playlist.serialVersionUID</definition>
+        <argsstring></argsstring>
+        <name>serialVersionUID</name>
+        <qualifiedname>com.valarmorghulis.music.Playlist.serialVersionUID</qualifiedname>
+        <initializer>= 1L</initializer>
+        <briefdescription>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/Playlist.java" line="15" column="31" bodyfile="music-app/src/main/java/com/valarmorghulis/music/Playlist.java" bodystart="15" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="classcom_1_1valarmorghulis_1_1music_1_1_playlist_1a349cda8e6a4cbc9084ada75893c6ae3b" prot="private" static="no" mutable="no">
+        <type>String</type>
+        <definition>String com.valarmorghulis.music.Playlist.name</definition>
+        <argsstring></argsstring>
+        <name>name</name>
+        <qualifiedname>com.valarmorghulis.music.Playlist.name</qualifiedname>
+        <briefdescription>
+<para>The name of the playlist. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/Playlist.java" line="20" column="20" bodyfile="music-app/src/main/java/com/valarmorghulis/music/Playlist.java" bodystart="20" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classcom_1_1valarmorghulis_1_1music_1_1_playlist_1ae5a0ea016b700ba77db3639ce9aadfe0" prot="private" static="no" mutable="no">
+        <type>List&lt; <ref refid="classcom_1_1valarmorghulis_1_1music_1_1_song" kindref="compound">Song</ref> &gt;</type>
+        <definition>List&lt;Song&gt; com.valarmorghulis.music.Playlist.songs</definition>
+        <argsstring></argsstring>
+        <name>songs</name>
+        <qualifiedname>com.valarmorghulis.music.Playlist.songs</qualifiedname>
+        <briefdescription>
+<para>The list of songs in the playlist. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/Playlist.java" line="25" column="18" bodyfile="music-app/src/main/java/com/valarmorghulis/music/Playlist.java" bodystart="25" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_playlist_1ad76bd00a7f75a226e5dd4147b5d911e4" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>com.valarmorghulis.music.Playlist.Playlist</definition>
+        <argsstring>(String name)</argsstring>
+        <name>Playlist</name>
+        <qualifiedname>com.valarmorghulis.music.Playlist.Playlist</qualifiedname>
+        <param>
+          <type>String</type>
+          <declname>name</declname>
+        </param>
+        <briefdescription>
+<para>Constructor for the <ref refid="classcom_1_1valarmorghulis_1_1music_1_1_playlist" kindref="compound">Playlist</ref> class. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>name</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The name of the playlist. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/Playlist.java" line="32" column="12" bodyfile="music-app/src/main/java/com/valarmorghulis/music/Playlist.java" bodystart="32" bodyend="35"/>
+        <referencedby refid="classcom_1_1valarmorghulis_1_1music_1_1_playlist_1a2a42c3690e6ea169d8b2ed634dd9b9ee" compoundref="_playlist_8java" startline="90" endline="97">com.valarmorghulis.music.Playlist.equals</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_playlist_1a5f2dbe61d172e6e5b32bb239523303a3" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>String</type>
+        <definition>String com.valarmorghulis.music.Playlist.getName</definition>
+        <argsstring>()</argsstring>
+        <name>getName</name>
+        <qualifiedname>com.valarmorghulis.music.Playlist.getName</qualifiedname>
+        <briefdescription>
+<para>Retrieves the name of the playlist. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para>The name of the playlist. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/Playlist.java" line="42" column="19" bodyfile="music-app/src/main/java/com/valarmorghulis/music/Playlist.java" bodystart="42" bodyend="44"/>
+        <referencedby refid="classcom_1_1valarmorghulis_1_1music_1_1_playlist_manager_1a49bbf0b15aaf5dce19ba43b2ef04c9a5" compoundref="_playlist_manager_8java" startline="64" endline="72">com.valarmorghulis.music.PlaylistManager.addPlaylist</referencedby>
+        <referencedby refid="classcom_1_1valarmorghulis_1_1music_1_1_playlist_manager_1a9a508f8f332d7bb9508aa76886baf109" compoundref="_playlist_manager_8java" startline="94" endline="113">com.valarmorghulis.music.PlaylistManager.updatePlaylist</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_playlist_1a821c8f01f375061cd802d5be0acdce38" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>List&lt; <ref refid="classcom_1_1valarmorghulis_1_1music_1_1_song" kindref="compound">Song</ref> &gt;</type>
+        <definition>List&lt; Song &gt; com.valarmorghulis.music.Playlist.getSongs</definition>
+        <argsstring>()</argsstring>
+        <name>getSongs</name>
+        <qualifiedname>com.valarmorghulis.music.Playlist.getSongs</qualifiedname>
+        <briefdescription>
+<para>Retrieves the list of songs in the playlist. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para>A list of songs in the playlist. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/Playlist.java" line="51" column="17" bodyfile="music-app/src/main/java/com/valarmorghulis/music/Playlist.java" bodystart="51" bodyend="53"/>
+      </memberdef>
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_playlist_1a1d9aec764d51152a4569b6570999bcab" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void com.valarmorghulis.music.Playlist.setName</definition>
+        <argsstring>(String name)</argsstring>
+        <name>setName</name>
+        <qualifiedname>com.valarmorghulis.music.Playlist.setName</qualifiedname>
+        <param>
+          <type>String</type>
+          <declname>name</declname>
+        </param>
+        <briefdescription>
+<para>Sets the name of the playlist. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>name</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The new name for the playlist. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/Playlist.java" line="60" column="17" bodyfile="music-app/src/main/java/com/valarmorghulis/music/Playlist.java" bodystart="60" bodyend="62"/>
+      </memberdef>
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_playlist_1ac0c8f0e95c8c86e9af1ca6f8e4872ece" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void com.valarmorghulis.music.Playlist.setSongs</definition>
+        <argsstring>(List&lt; Song &gt; songs)</argsstring>
+        <name>setSongs</name>
+        <qualifiedname>com.valarmorghulis.music.Playlist.setSongs</qualifiedname>
+        <param>
+          <type>List&lt; <ref refid="classcom_1_1valarmorghulis_1_1music_1_1_song" kindref="compound">Song</ref> &gt;</type>
+          <declname>songs</declname>
+        </param>
+        <briefdescription>
+<para>Sets the list of songs in the playlist. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>songs</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>A list of songs to be added to the playlist. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/Playlist.java" line="69" column="17" bodyfile="music-app/src/main/java/com/valarmorghulis/music/Playlist.java" bodystart="69" bodyend="71"/>
+      </memberdef>
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_playlist_1aa8e849c6979390669deda99cf3a78016" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>String</type>
+        <definition>String com.valarmorghulis.music.Playlist.toString</definition>
+        <argsstring>()</argsstring>
+        <name>toString</name>
+        <qualifiedname>com.valarmorghulis.music.Playlist.toString</qualifiedname>
+        <briefdescription>
+<para>Returns a string representation of the playlist. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para>The name of the playlist along with the number of songs it contains. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/Playlist.java" line="79" column="19" bodyfile="music-app/src/main/java/com/valarmorghulis/music/Playlist.java" bodystart="79" bodyend="81"/>
+      </memberdef>
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_playlist_1a2a42c3690e6ea169d8b2ed634dd9b9ee" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>boolean</type>
+        <definition>boolean com.valarmorghulis.music.Playlist.equals</definition>
+        <argsstring>(Object o)</argsstring>
+        <name>equals</name>
+        <qualifiedname>com.valarmorghulis.music.Playlist.equals</qualifiedname>
+        <param>
+          <type>Object</type>
+          <declname>o</declname>
+        </param>
+        <briefdescription>
+<para>Checks if two playlists are equal based on their name. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>o</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The object to compare. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>True if the playlists have the same name, false otherwise. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/Playlist.java" line="90" column="20" bodyfile="music-app/src/main/java/com/valarmorghulis/music/Playlist.java" bodystart="90" bodyend="97"/>
+        <references refid="classcom_1_1valarmorghulis_1_1music_1_1_playlist_1ad76bd00a7f75a226e5dd4147b5d911e4" compoundref="_playlist_8java" startline="32" endline="35">com.valarmorghulis.music.Playlist.Playlist</references>
+      </memberdef>
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_playlist_1a3300cb1173d8b68db0fde7bd41d64c2d" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>int</type>
+        <definition>int com.valarmorghulis.music.Playlist.hashCode</definition>
+        <argsstring>()</argsstring>
+        <name>hashCode</name>
+        <qualifiedname>com.valarmorghulis.music.Playlist.hashCode</qualifiedname>
+        <briefdescription>
+<para>Generates the hash code for the playlist based on its name. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para>The hash code of the playlist. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/Playlist.java" line="105" column="16" bodyfile="music-app/src/main/java/com/valarmorghulis/music/Playlist.java" bodystart="105" bodyend="107"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>Represents a music playlist containing a list of songs. </para>
+    </briefdescription>
+    <detaileddescription>
+<para>This class manages the playlist name and the collection of songs within it. It provides methods to retrieve, modify, and display playlist details. </para>
+    </detaileddescription>
+    <inheritancegraph>
+      <node id="1">
+        <label>com.valarmorghulis.music.Playlist</label>
+        <link refid="classcom_1_1valarmorghulis_1_1music_1_1_playlist"/>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>Serializable</label>
+      </node>
+    </inheritancegraph>
+    <collaborationgraph>
+      <node id="1">
+        <label>com.valarmorghulis.music.Playlist</label>
+        <link refid="classcom_1_1valarmorghulis_1_1music_1_1_playlist"/>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>Serializable</label>
+      </node>
+    </collaborationgraph>
+    <location file="music-app/src/main/java/com/valarmorghulis/music/Playlist.java" line="14" column="7" bodyfile="music-app/src/main/java/com/valarmorghulis/music/Playlist.java" bodystart="14" bodyend="108"/>
+    <listofallmembers>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_playlist_1a2a42c3690e6ea169d8b2ed634dd9b9ee" prot="public" virt="non-virtual"><scope>com::valarmorghulis::music::Playlist</scope><name>equals</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_playlist_1a5f2dbe61d172e6e5b32bb239523303a3" prot="public" virt="non-virtual"><scope>com::valarmorghulis::music::Playlist</scope><name>getName</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_playlist_1a821c8f01f375061cd802d5be0acdce38" prot="public" virt="non-virtual"><scope>com::valarmorghulis::music::Playlist</scope><name>getSongs</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_playlist_1a3300cb1173d8b68db0fde7bd41d64c2d" prot="public" virt="non-virtual"><scope>com::valarmorghulis::music::Playlist</scope><name>hashCode</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_playlist_1a349cda8e6a4cbc9084ada75893c6ae3b" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::Playlist</scope><name>name</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_playlist_1ad76bd00a7f75a226e5dd4147b5d911e4" prot="public" virt="non-virtual"><scope>com::valarmorghulis::music::Playlist</scope><name>Playlist</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_playlist_1a499e7b0867c85cadbe5039f4c90d3a88" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::Playlist</scope><name>serialVersionUID</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_playlist_1a1d9aec764d51152a4569b6570999bcab" prot="public" virt="non-virtual"><scope>com::valarmorghulis::music::Playlist</scope><name>setName</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_playlist_1ac0c8f0e95c8c86e9af1ca6f8e4872ece" prot="public" virt="non-virtual"><scope>com::valarmorghulis::music::Playlist</scope><name>setSongs</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_playlist_1ae5a0ea016b700ba77db3639ce9aadfe0" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::Playlist</scope><name>songs</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_playlist_1aa8e849c6979390669deda99cf3a78016" prot="public" virt="non-virtual"><scope>com::valarmorghulis::music::Playlist</scope><name>toString</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

@@ -1,0 +1,291 @@
+\doxysection{com.\+valarmorghulis.\+music.\+Hash\+Table\texorpdfstring{$<$}{<} K, V \texorpdfstring{$>$}{>} Class Template Reference}
+\hypertarget{classcom_1_1valarmorghulis_1_1music_1_1_hash_table}{}\label{classcom_1_1valarmorghulis_1_1music_1_1_hash_table}\index{com.valarmorghulis.music.HashTable$<$ K, V $>$@{com.valarmorghulis.music.HashTable$<$ K, V $>$}}
+
+
+A generic hash table implementation with chaining for collision handling.  
+
+
+Inheritance diagram for com.\+valarmorghulis.\+music.\+Hash\+Table\texorpdfstring{$<$}{<} K, V \texorpdfstring{$>$}{>}\+:\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[height=2.000000cm]{classcom_1_1valarmorghulis_1_1music_1_1_hash_table}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_hash_table_ab3a6ff02c8ee66b0f49ec8bcc8b26725}{Hash\+Table}} (int initial\+Size)
+\begin{DoxyCompactList}\small\item\em Constructor for the \doxylink{classcom_1_1valarmorghulis_1_1music_1_1_hash_table}{Hash\+Table} class. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_hash_table_a1dffd5f8847fc809c3d8509cee99fed0}{put}} (K key, V value)
+\begin{DoxyCompactList}\small\item\em Inserts or updates a key-\/value pair in the hash table. \end{DoxyCompactList}\item 
+V \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_hash_table_a77c0de6adb803c49ab2f5965ad462f96}{get}} (K key)
+\begin{DoxyCompactList}\small\item\em Retrieves the value associated with a given key. \end{DoxyCompactList}\item 
+boolean \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_hash_table_a9a4cedb8519f3f2543082e6081ab1bb2}{remove}} (K key)
+\begin{DoxyCompactList}\small\item\em Removes a key-\/value pair from the hash table. \end{DoxyCompactList}\item 
+List$<$ K $>$ \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_hash_table_afab280aaf7f9710bbd2334fdfa0439c6}{keys}} ()
+\begin{DoxyCompactList}\small\item\em Retrieves all keys in the hash table. \end{DoxyCompactList}\item 
+List$<$ V $>$ \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_hash_table_adeca40c03d74b51c19ff51d1a61825dd}{values}} ()
+\begin{DoxyCompactList}\small\item\em Retrieves all values in the hash table. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+A generic hash table implementation with chaining for collision handling. 
+
+This hash table provides basic operations such as put, get, and remove, as well as methods to retrieve all keys and values. It automatically resizes when the load factor exceeds a certain threshold.
+
+
+\begin{DoxyTemplParams}{Template Parameters}
+{\em K} & The type of keys maintained by this hash table. \\
+\hline
+{\em V} & The type of mapped values. \\
+\hline
+\end{DoxyTemplParams}
+
+
+Definition at line \mbox{\hyperlink{_hash_table_8java_source_l00018}{18}} of file \mbox{\hyperlink{_hash_table_8java_source}{Hash\+Table.\+java}}.
+
+
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{classcom_1_1valarmorghulis_1_1music_1_1_hash_table_ab3a6ff02c8ee66b0f49ec8bcc8b26725}\index{com.valarmorghulis.music.HashTable$<$ K, V $>$@{com.valarmorghulis.music.HashTable$<$ K, V $>$}!HashTable@{HashTable}}
+\index{HashTable@{HashTable}!com.valarmorghulis.music.HashTable$<$ K, V $>$@{com.valarmorghulis.music.HashTable$<$ K, V $>$}}
+\doxysubsubsection{\texorpdfstring{HashTable()}{HashTable()}}
+{\footnotesize\ttfamily \label{classcom_1_1valarmorghulis_1_1music_1_1_hash_table_ab3a6ff02c8ee66b0f49ec8bcc8b26725} 
+\mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_hash_table}{com.\+valarmorghulis.\+music.\+Hash\+Table}}$<$ K, V $>$.\mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_hash_table}{Hash\+Table}} (\begin{DoxyParamCaption}\item[{int}]{initial\+Size}{}\end{DoxyParamCaption})}
+
+
+
+Constructor for the \doxylink{classcom_1_1valarmorghulis_1_1music_1_1_hash_table}{Hash\+Table} class. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em initial\+Size} & The initial size of the hash table. \\
+\hline
+\end{DoxyParams}
+
+
+Definition at line \mbox{\hyperlink{_hash_table_8java_source_l00075}{75}} of file \mbox{\hyperlink{_hash_table_8java_source}{Hash\+Table.\+java}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00075\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00076\ \ \ \ \ \ \ \ \ this.size\ =\ initialSize;}
+\DoxyCodeLine{00077\ \ \ \ \ \ \ \ \ this.count\ =\ 0;}
+\DoxyCodeLine{00078\ \ \ \ \ \ \ \ \ table\ =\ \textcolor{keyword}{new}\ LinkedList<>();}
+\DoxyCodeLine{00079\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{for}\ (\textcolor{keywordtype}{int}\ i\ =\ 0;\ i\ <\ size;\ i++)\ \{}
+\DoxyCodeLine{00080\ \ \ \ \ \ \ \ \ \ \ \ \ table.add(\textcolor{keyword}{new}\ LinkedList<>());}
+\DoxyCodeLine{00081\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00082\ \ \ \ \ \}}
+
+\end{DoxyCode}
+
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classcom_1_1valarmorghulis_1_1music_1_1_hash_table_a77c0de6adb803c49ab2f5965ad462f96}\index{com.valarmorghulis.music.HashTable$<$ K, V $>$@{com.valarmorghulis.music.HashTable$<$ K, V $>$}!get@{get}}
+\index{get@{get}!com.valarmorghulis.music.HashTable$<$ K, V $>$@{com.valarmorghulis.music.HashTable$<$ K, V $>$}}
+\doxysubsubsection{\texorpdfstring{get()}{get()}}
+{\footnotesize\ttfamily \label{classcom_1_1valarmorghulis_1_1music_1_1_hash_table_a77c0de6adb803c49ab2f5965ad462f96} 
+V \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_hash_table}{com.\+valarmorghulis.\+music.\+Hash\+Table}}$<$ K, V $>$.get (\begin{DoxyParamCaption}\item[{K}]{key}{}\end{DoxyParamCaption})}
+
+
+
+Retrieves the value associated with a given key. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em key} & The key to search for. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+The value associated with the key, or null if the key is not found. 
+\end{DoxyReturn}
+
+
+Definition at line \mbox{\hyperlink{_hash_table_8java_source_l00123}{123}} of file \mbox{\hyperlink{_hash_table_8java_source}{Hash\+Table.\+java}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00123\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00124\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ index\ =\ hash(key);}
+\DoxyCodeLine{00125\ \ \ \ \ \ \ \ \ LinkedList<Entry<K,\ V>>\ chain\ =\ table.get(index);}
+\DoxyCodeLine{00126\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{for}\ (Entry<K,\ V>\ entry\ :\ chain)\ \{}
+\DoxyCodeLine{00127\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (entry.key.equals(key))\ \{}
+\DoxyCodeLine{00128\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ entry.value;}
+\DoxyCodeLine{00129\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00130\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00131\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \textcolor{keyword}{null};\ \textcolor{comment}{//\ Key\ not\ found}}
+\DoxyCodeLine{00132\ \ \ \ \ \}}
+
+\end{DoxyCode}
+
+
+Referenced by \mbox{\hyperlink{_artist_manager_8java_source_l00091}{com.\+valarmorghulis.\+music.\+Artist\+Manager.\+add\+Artist()}}, \mbox{\hyperlink{_artist_manager_8java_source_l00165}{com.\+valarmorghulis.\+music.\+Artist\+Manager.\+add\+Collaboration()}}, \mbox{\hyperlink{_genre_manager_8java_source_l00078}{com.\+valarmorghulis.\+music.\+Genre\+Manager.\+add\+Genre()}}, \mbox{\hyperlink{_song_manager_8java_source_l00079}{com.\+valarmorghulis.\+music.\+Song\+Manager.\+add\+Song()}}, \mbox{\hyperlink{_artist_manager_8java_source_l00216}{com.\+valarmorghulis.\+music.\+Artist\+Manager.\+get\+Artist()}}, \mbox{\hyperlink{_genre_manager_8java_source_l00142}{com.\+valarmorghulis.\+music.\+Genre\+Manager.\+get\+Genre()}}, \mbox{\hyperlink{_song_manager_8java_source_l00182}{com.\+valarmorghulis.\+music.\+Song\+Manager.\+load\+Compressed\+Songs()}}, \mbox{\hyperlink{_song_manager_8java_source_l00122}{com.\+valarmorghulis.\+music.\+Song\+Manager.\+play\+Song()}}, \mbox{\hyperlink{_artist_manager_8java_source_l00111}{com.\+valarmorghulis.\+music.\+Artist\+Manager.\+remove\+Artist()}}, \mbox{\hyperlink{_artist_manager_8java_source_l00186}{com.\+valarmorghulis.\+music.\+Artist\+Manager.\+remove\+Collaboration()}}, \mbox{\hyperlink{_genre_manager_8java_source_l00093}{com.\+valarmorghulis.\+music.\+Genre\+Manager.\+remove\+Genre()}}, \mbox{\hyperlink{_artist_manager_8java_source_l00135}{com.\+valarmorghulis.\+music.\+Artist\+Manager.\+update\+Artist()}}, \mbox{\hyperlink{_genre_manager_8java_source_l00109}{com.\+valarmorghulis.\+music.\+Genre\+Manager.\+update\+Genre()}}, and \mbox{\hyperlink{_song_manager_8java_source_l00107}{com.\+valarmorghulis.\+music.\+Song\+Manager.\+update\+Song()}}.
+
+\Hypertarget{classcom_1_1valarmorghulis_1_1music_1_1_hash_table_afab280aaf7f9710bbd2334fdfa0439c6}\index{com.valarmorghulis.music.HashTable$<$ K, V $>$@{com.valarmorghulis.music.HashTable$<$ K, V $>$}!keys@{keys}}
+\index{keys@{keys}!com.valarmorghulis.music.HashTable$<$ K, V $>$@{com.valarmorghulis.music.HashTable$<$ K, V $>$}}
+\doxysubsubsection{\texorpdfstring{keys()}{keys()}}
+{\footnotesize\ttfamily \label{classcom_1_1valarmorghulis_1_1music_1_1_hash_table_afab280aaf7f9710bbd2334fdfa0439c6} 
+List$<$ K $>$ \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_hash_table}{com.\+valarmorghulis.\+music.\+Hash\+Table}}$<$ K, V $>$.keys (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Retrieves all keys in the hash table. 
+
+\begin{DoxyReturn}{Returns}
+A list of all keys. 
+\end{DoxyReturn}
+
+
+Definition at line \mbox{\hyperlink{_hash_table_8java_source_l00181}{181}} of file \mbox{\hyperlink{_hash_table_8java_source}{Hash\+Table.\+java}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00181\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00182\ \ \ \ \ \ \ \ \ List<K>\ \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_hash_table_afab280aaf7f9710bbd2334fdfa0439c6}{keys}}\ =\ \textcolor{keyword}{new}\ LinkedList<>();}
+\DoxyCodeLine{00183\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{for}\ (LinkedList<Entry<K,\ V>>\ chain\ :\ table)\ \{}
+\DoxyCodeLine{00184\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{for}\ (Entry<K,\ V>\ entry\ :\ chain)\ \{}
+\DoxyCodeLine{00185\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_hash_table_afab280aaf7f9710bbd2334fdfa0439c6}{keys}}.add(entry.key);}
+\DoxyCodeLine{00186\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00187\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00188\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_hash_table_afab280aaf7f9710bbd2334fdfa0439c6}{keys}};}
+\DoxyCodeLine{00189\ \ \ \ \ \}}
+
+\end{DoxyCode}
+
+
+References \mbox{\hyperlink{_hash_table_8java_source_l00181}{com.\+valarmorghulis.\+music.\+Hash\+Table$<$ K, V $>$.\+keys()}}.
+
+
+
+Referenced by \mbox{\hyperlink{_hash_table_8java_source_l00181}{com.\+valarmorghulis.\+music.\+Hash\+Table$<$ K, V $>$.\+keys()}}, and \mbox{\hyperlink{_song_manager_8java_source_l00182}{com.\+valarmorghulis.\+music.\+Song\+Manager.\+load\+Compressed\+Songs()}}.
+
+\Hypertarget{classcom_1_1valarmorghulis_1_1music_1_1_hash_table_a1dffd5f8847fc809c3d8509cee99fed0}\index{com.valarmorghulis.music.HashTable$<$ K, V $>$@{com.valarmorghulis.music.HashTable$<$ K, V $>$}!put@{put}}
+\index{put@{put}!com.valarmorghulis.music.HashTable$<$ K, V $>$@{com.valarmorghulis.music.HashTable$<$ K, V $>$}}
+\doxysubsubsection{\texorpdfstring{put()}{put()}}
+{\footnotesize\ttfamily \label{classcom_1_1valarmorghulis_1_1music_1_1_hash_table_a1dffd5f8847fc809c3d8509cee99fed0} 
+void \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_hash_table}{com.\+valarmorghulis.\+music.\+Hash\+Table}}$<$ K, V $>$.put (\begin{DoxyParamCaption}\item[{K}]{key}{, }\item[{V}]{value}{}\end{DoxyParamCaption})}
+
+
+
+Inserts or updates a key-\/value pair in the hash table. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em key} & The key to insert or update. \\
+\hline
+{\em value} & The value associated with the key. \\
+\hline
+\end{DoxyParams}
+
+
+Definition at line \mbox{\hyperlink{_hash_table_8java_source_l00100}{100}} of file \mbox{\hyperlink{_hash_table_8java_source}{Hash\+Table.\+java}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00100\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00101\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ ((\textcolor{keywordtype}{double})\ count\ /\ size\ >=\ LOAD\_FACTOR\_THRESHOLD)\ \{}
+\DoxyCodeLine{00102\ \ \ \ \ \ \ \ \ \ \ \ \ resize();}
+\DoxyCodeLine{00103\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00104\ }
+\DoxyCodeLine{00105\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ index\ =\ hash(key);}
+\DoxyCodeLine{00106\ \ \ \ \ \ \ \ \ LinkedList<Entry<K,\ V>>\ chain\ =\ table.get(index);}
+\DoxyCodeLine{00107\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{for}\ (Entry<K,\ V>\ entry\ :\ chain)\ \{}
+\DoxyCodeLine{00108\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (entry.key.equals(key))\ \{}
+\DoxyCodeLine{00109\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ entry.value\ =\ value;\ \textcolor{comment}{//\ Update\ value\ if\ key\ exists}}
+\DoxyCodeLine{00110\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return};}
+\DoxyCodeLine{00111\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00112\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00113\ \ \ \ \ \ \ \ \ chain.add(\textcolor{keyword}{new}\ Entry<>(key,\ value));\ \textcolor{comment}{//\ Add\ new\ entry}}
+\DoxyCodeLine{00114\ \ \ \ \ \ \ \ \ count++;}
+\DoxyCodeLine{00115\ \ \ \ \ \}}
+
+\end{DoxyCode}
+
+
+Referenced by \mbox{\hyperlink{_artist_manager_8java_source_l00091}{com.\+valarmorghulis.\+music.\+Artist\+Manager.\+add\+Artist()}}, \mbox{\hyperlink{_genre_manager_8java_source_l00078}{com.\+valarmorghulis.\+music.\+Genre\+Manager.\+add\+Genre()}}, \mbox{\hyperlink{_song_manager_8java_source_l00079}{com.\+valarmorghulis.\+music.\+Song\+Manager.\+add\+Song()}}, \mbox{\hyperlink{_song_manager_8java_source_l00164}{com.\+valarmorghulis.\+music.\+Song\+Manager.\+save\+Compressed\+Songs()}}, \mbox{\hyperlink{_artist_manager_8java_source_l00135}{com.\+valarmorghulis.\+music.\+Artist\+Manager.\+update\+Artist()}}, \mbox{\hyperlink{_genre_manager_8java_source_l00109}{com.\+valarmorghulis.\+music.\+Genre\+Manager.\+update\+Genre()}}, and \mbox{\hyperlink{_song_manager_8java_source_l00107}{com.\+valarmorghulis.\+music.\+Song\+Manager.\+update\+Song()}}.
+
+\Hypertarget{classcom_1_1valarmorghulis_1_1music_1_1_hash_table_a9a4cedb8519f3f2543082e6081ab1bb2}\index{com.valarmorghulis.music.HashTable$<$ K, V $>$@{com.valarmorghulis.music.HashTable$<$ K, V $>$}!remove@{remove}}
+\index{remove@{remove}!com.valarmorghulis.music.HashTable$<$ K, V $>$@{com.valarmorghulis.music.HashTable$<$ K, V $>$}}
+\doxysubsubsection{\texorpdfstring{remove()}{remove()}}
+{\footnotesize\ttfamily \label{classcom_1_1valarmorghulis_1_1music_1_1_hash_table_a9a4cedb8519f3f2543082e6081ab1bb2} 
+boolean \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_hash_table}{com.\+valarmorghulis.\+music.\+Hash\+Table}}$<$ K, V $>$.remove (\begin{DoxyParamCaption}\item[{K}]{key}{}\end{DoxyParamCaption})}
+
+
+
+Removes a key-\/value pair from the hash table. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em key} & The key to remove. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+True if the key was successfully removed, false otherwise. 
+\end{DoxyReturn}
+
+
+Definition at line \mbox{\hyperlink{_hash_table_8java_source_l00140}{140}} of file \mbox{\hyperlink{_hash_table_8java_source}{Hash\+Table.\+java}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00140\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00141\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ index\ =\ hash(key);}
+\DoxyCodeLine{00142\ \ \ \ \ \ \ \ \ LinkedList<Entry<K,\ V>>\ chain\ =\ table.get(index);}
+\DoxyCodeLine{00143\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{for}\ (Entry<K,\ V>\ entry\ :\ chain)\ \{}
+\DoxyCodeLine{00144\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (entry.key.equals(key))\ \{}
+\DoxyCodeLine{00145\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ chain.remove(entry);}
+\DoxyCodeLine{00146\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ count-\/-\/;}
+\DoxyCodeLine{00147\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \textcolor{keyword}{true};}
+\DoxyCodeLine{00148\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00149\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00150\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \textcolor{keyword}{false};\ \textcolor{comment}{//\ Key\ not\ found}}
+\DoxyCodeLine{00151\ \ \ \ \ \}}
+
+\end{DoxyCode}
+
+
+Referenced by \mbox{\hyperlink{_artist_manager_8java_source_l00111}{com.\+valarmorghulis.\+music.\+Artist\+Manager.\+remove\+Artist()}}, \mbox{\hyperlink{_genre_manager_8java_source_l00093}{com.\+valarmorghulis.\+music.\+Genre\+Manager.\+remove\+Genre()}}, \mbox{\hyperlink{_song_manager_8java_source_l00093}{com.\+valarmorghulis.\+music.\+Song\+Manager.\+remove\+Song()}}, \mbox{\hyperlink{_artist_manager_8java_source_l00135}{com.\+valarmorghulis.\+music.\+Artist\+Manager.\+update\+Artist()}}, \mbox{\hyperlink{_genre_manager_8java_source_l00109}{com.\+valarmorghulis.\+music.\+Genre\+Manager.\+update\+Genre()}}, and \mbox{\hyperlink{_song_manager_8java_source_l00107}{com.\+valarmorghulis.\+music.\+Song\+Manager.\+update\+Song()}}.
+
+\Hypertarget{classcom_1_1valarmorghulis_1_1music_1_1_hash_table_adeca40c03d74b51c19ff51d1a61825dd}\index{com.valarmorghulis.music.HashTable$<$ K, V $>$@{com.valarmorghulis.music.HashTable$<$ K, V $>$}!values@{values}}
+\index{values@{values}!com.valarmorghulis.music.HashTable$<$ K, V $>$@{com.valarmorghulis.music.HashTable$<$ K, V $>$}}
+\doxysubsubsection{\texorpdfstring{values()}{values()}}
+{\footnotesize\ttfamily \label{classcom_1_1valarmorghulis_1_1music_1_1_hash_table_adeca40c03d74b51c19ff51d1a61825dd} 
+List$<$ V $>$ \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_hash_table}{com.\+valarmorghulis.\+music.\+Hash\+Table}}$<$ K, V $>$.values (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Retrieves all values in the hash table. 
+
+\begin{DoxyReturn}{Returns}
+A list of all values. 
+\end{DoxyReturn}
+
+
+Definition at line \mbox{\hyperlink{_hash_table_8java_source_l00196}{196}} of file \mbox{\hyperlink{_hash_table_8java_source}{Hash\+Table.\+java}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00196\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00197\ \ \ \ \ \ \ \ \ List<V>\ \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_hash_table_adeca40c03d74b51c19ff51d1a61825dd}{values}}\ =\ \textcolor{keyword}{new}\ LinkedList<>();}
+\DoxyCodeLine{00198\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{for}\ (LinkedList<Entry<K,\ V>>\ chain\ :\ table)\ \{}
+\DoxyCodeLine{00199\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{for}\ (Entry<K,\ V>\ entry\ :\ chain)\ \{}
+\DoxyCodeLine{00200\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_hash_table_adeca40c03d74b51c19ff51d1a61825dd}{values}}.add(entry.value);}
+\DoxyCodeLine{00201\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00202\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00203\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_hash_table_adeca40c03d74b51c19ff51d1a61825dd}{values}};}
+\DoxyCodeLine{00204\ \ \ \ \ \}}
+
+\end{DoxyCode}
+
+
+References \mbox{\hyperlink{_hash_table_8java_source_l00196}{com.\+valarmorghulis.\+music.\+Hash\+Table$<$ K, V $>$.\+values()}}.
+
+
+
+Referenced by \mbox{\hyperlink{_artist_manager_8java_source_l00204}{com.\+valarmorghulis.\+music.\+Artist\+Manager.\+get\+All\+Artists()}}, \mbox{\hyperlink{_genre_manager_8java_source_l00133}{com.\+valarmorghulis.\+music.\+Genre\+Manager.\+get\+All\+Genres()}}, \mbox{\hyperlink{_song_manager_8java_source_l00136}{com.\+valarmorghulis.\+music.\+Song\+Manager.\+get\+All\+Songs()}}, \mbox{\hyperlink{_song_manager_8java_source_l00164}{com.\+valarmorghulis.\+music.\+Song\+Manager.\+save\+Compressed\+Songs()}}, and \mbox{\hyperlink{_hash_table_8java_source_l00196}{com.\+valarmorghulis.\+music.\+Hash\+Table$<$ K, V $>$.\+values()}}.
+
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+music-\/app/src/main/java/com/valarmorghulis/music/\mbox{\hyperlink{_hash_table_8java}{Hash\+Table.\+java}}\end{DoxyCompactItemize}

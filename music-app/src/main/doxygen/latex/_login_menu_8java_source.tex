@@ -1,0 +1,172 @@
+\doxysection{Login\+Menu.\+java}
+\hypertarget{_login_menu_8java_source}{}\label{_login_menu_8java_source}\index{music-\/app/src/main/java/com/valarmorghulis/music/LoginMenu.java@{music-\/app/src/main/java/com/valarmorghulis/music/LoginMenu.java}}
+\mbox{\hyperlink{_login_menu_8java}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00001}00001\ }
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00006}00006\ \textcolor{keyword}{package\ }com.valarmorghulis.music;}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00007}00007\ }
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00008}00008\ \textcolor{keyword}{import}\ javax.swing.*;}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00009}00009\ \textcolor{keyword}{import}\ java.awt.*;}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00010}00010\ \textcolor{keyword}{import}\ java.io.*;}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00011}00011\ \textcolor{keyword}{import}\ java.util.ArrayList;}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00012}00012\ }
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00018}\mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_login_menu}{00018}}\ \textcolor{keyword}{public}\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_login_menu}{LoginMenu}}\ \textcolor{keyword}{extends}\ JFrame\ \{}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00022}00022\ \ \ \ \ \textcolor{keyword}{private}\ \textcolor{keyword}{static}\ \textcolor{keyword}{final}\ String\ USER\_FILE\ =\ \textcolor{stringliteral}{"{}UserInfo.bin"{}};}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00023}00023\ \ \ \ \ }
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00027}00027\ \ \ \ \ \textcolor{keyword}{private}\ \textcolor{keyword}{static}\ \textcolor{keyword}{final}\ String\ ADMIN\_USERNAME\ =\ \textcolor{stringliteral}{"{}admin"{}};}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00028}00028\ \ \ \ \ }
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00032}00032\ \ \ \ \ \textcolor{keyword}{private}\ \textcolor{keyword}{static}\ \textcolor{keyword}{final}\ String\ ADMIN\_PASSWORD\ =\ \textcolor{stringliteral}{"{}1234"{}};}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00033}00033\ }
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00038}\mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_login_menu_a9b6ee7f341d8ac7076489439c456bd97}{00038}}\ \ \ \ \ \textcolor{keyword}{public}\ \textcolor{keyword}{static}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_login_menu_a9b6ee7f341d8ac7076489439c456bd97}{main}}(String[]\ args)\ \{}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00039}00039\ \ \ \ \ \ \ \ \ \textcolor{keyword}{new}\ \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_login_menu_ac51e9cf1d9a577c2dced9be7285e0d14}{LoginMenu}}();}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00040}00040\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00041}00041\ }
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00045}\mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_login_menu_ac51e9cf1d9a577c2dced9be7285e0d14}{00045}}\ \ \ \ \ \textcolor{keyword}{public}\ \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_login_menu_ac51e9cf1d9a577c2dced9be7285e0d14}{LoginMenu}}()\ \{}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00046}00046\ \ \ \ \ \ \ \ \ getContentPane().setBackground(Color.BLACK);}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00047}00047\ \ \ \ \ \ \ \ \ setTitle(\textcolor{stringliteral}{"{}Login\ Menu"{}});}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00048}00048\ \ \ \ \ \ \ \ \ setSize(675,\ 468);}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00049}00049\ \ \ \ \ \ \ \ \ setDefaultCloseOperation(JFrame.EXIT\_ON\_CLOSE);}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00050}00050\ }
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00051}00051\ \ \ \ \ \ \ \ \ JButton\ loginButton\ =\ \textcolor{keyword}{new}\ JButton(\textcolor{stringliteral}{"{}Login"{}});}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00052}00052\ \ \ \ \ \ \ \ \ loginButton.setFont(\textcolor{keyword}{new}\ Font(\textcolor{stringliteral}{"{}Bookman\ Old\ Style"{}},\ Font.BOLD,\ 20));}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00053}00053\ \ \ \ \ \ \ \ \ loginButton.setBackground(\textcolor{keyword}{new}\ Color(216,\ 191,\ 216));}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00054}00054\ \ \ \ \ \ \ \ \ loginButton.setBorderPainted(\textcolor{keyword}{false});}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00055}00055\ \ \ \ \ \ \ \ \ loginButton.setBounds(30,\ 298,\ 189,\ 49);}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00056}00056\ \ \ \ \ \ \ \ \ loginButton.addActionListener(e\ -\/>\ login());}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00057}00057\ }
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00058}00058\ \ \ \ \ \ \ \ \ JButton\ registerButton\ =\ \textcolor{keyword}{new}\ JButton(\textcolor{stringliteral}{"{}Register"{}});}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00059}00059\ \ \ \ \ \ \ \ \ registerButton.setFont(\textcolor{keyword}{new}\ Font(\textcolor{stringliteral}{"{}Bookman\ Old\ Style"{}},\ Font.BOLD,\ 20));}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00060}00060\ \ \ \ \ \ \ \ \ registerButton.setBackground(\textcolor{keyword}{new}\ Color(216,\ 191,\ 216));}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00061}00061\ \ \ \ \ \ \ \ \ registerButton.setBorderPainted(\textcolor{keyword}{false});}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00062}00062\ \ \ \ \ \ \ \ \ registerButton.setBounds(240,\ 298,\ 189,\ 49);}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00063}00063\ \ \ \ \ \ \ \ \ registerButton.addActionListener(e\ -\/>\ register());}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00064}00064\ }
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00065}00065\ \ \ \ \ \ \ \ \ JButton\ adminLoginButton\ =\ \textcolor{keyword}{new}\ JButton(\textcolor{stringliteral}{"{}Admin\ Login"{}});}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00066}00066\ \ \ \ \ \ \ \ \ adminLoginButton.setFont(\textcolor{keyword}{new}\ Font(\textcolor{stringliteral}{"{}Bookman\ Old\ Style"{}},\ Font.BOLD,\ 20));}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00067}00067\ \ \ \ \ \ \ \ \ adminLoginButton.setBackground(\textcolor{keyword}{new}\ Color(216,\ 191,\ 216));}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00068}00068\ \ \ \ \ \ \ \ \ adminLoginButton.setBorderPainted(\textcolor{keyword}{false});}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00069}00069\ \ \ \ \ \ \ \ \ adminLoginButton.setBounds(450,\ 298,\ 189,\ 49);}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00070}00070\ \ \ \ \ \ \ \ \ adminLoginButton.addActionListener(e\ -\/>\ adminLogin());}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00071}00071\ }
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00072}00072\ \ \ \ \ \ \ \ \ JButton\ exitButton\ =\ \textcolor{keyword}{new}\ JButton(\textcolor{stringliteral}{"{}Exit"{}});}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00073}00073\ \ \ \ \ \ \ \ \ exitButton.setFont(\textcolor{keyword}{new}\ Font(\textcolor{stringliteral}{"{}Bookman\ Old\ Style"{}},\ Font.BOLD,\ 20));}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00074}00074\ \ \ \ \ \ \ \ \ exitButton.setBackground(\textcolor{keyword}{new}\ Color(204,\ 153,\ 153));}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00075}00075\ \ \ \ \ \ \ \ \ exitButton.setBorderPainted(\textcolor{keyword}{false});}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00076}00076\ \ \ \ \ \ \ \ \ exitButton.setBounds(265,\ 365,\ 140,\ 38);}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00077}00077\ \ \ \ \ \ \ \ \ exitButton.addActionListener(e\ -\/>\ System.exit(0));}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00078}00078\ \ \ \ \ \ \ \ \ getContentPane().setLayout(\textcolor{keyword}{null});}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00079}00079\ }
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00080}00080\ \ \ \ \ \ \ \ \ getContentPane().add(loginButton);}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00081}00081\ \ \ \ \ \ \ \ \ getContentPane().add(registerButton);}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00082}00082\ \ \ \ \ \ \ \ \ getContentPane().add(adminLoginButton);}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00083}00083\ \ \ \ \ \ \ \ \ getContentPane().add(exitButton);}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00084}00084\ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00085}00085\ \ \ \ \ \ \ \ \ JLabel\ lblNewLabel\ =\ \textcolor{keyword}{new}\ JLabel();}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00086}00086\ \ \ \ \ \ \ \ \ lblNewLabel.setBackground(\textcolor{keyword}{new}\ Color(255,\ 204,\ 153));}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00087}00087\ \ \ \ \ \ \ \ \ lblNewLabel.setIcon(\textcolor{keyword}{new}\ ImageIcon(getClass().getResource(\textcolor{stringliteral}{"{}/assets/logoOnly.JPG"{}})));}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00088}00088\ \ \ \ \ \ \ \ \ lblNewLabel.setBounds(106,\ -\/16,\ 430,\ 325);}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00089}00089\ \ \ \ \ \ \ \ \ getContentPane().add(lblNewLabel);}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00090}00090\ }
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00091}00091\ \ \ \ \ \ \ \ \ setVisible(\textcolor{keyword}{true});}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00092}00092\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00093}00093\ }
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00098}00098\ \ \ \ \ \textcolor{keyword}{private}\ \textcolor{keywordtype}{void}\ login()\ \{}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00099}00099\ \ \ \ \ \ \ \ \ String\ username\ =\ JOptionPane.showInputDialog(\textcolor{keyword}{this},\ \textcolor{stringliteral}{"{}Enter\ Username:"{}});}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00100}00100\ \ \ \ \ \ \ \ \ String\ password\ =\ JOptionPane.showInputDialog(\textcolor{keyword}{this},\ \textcolor{stringliteral}{"{}Enter\ Password:"{}});}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00101}00101\ }
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00102}00102\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (username\ ==\ \textcolor{keyword}{null}\ ||\ password\ ==\ \textcolor{keyword}{null}\ ||\ username.isEmpty()\ ||\ password.isEmpty())\ \{}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00103}00103\ \ \ \ \ \ \ \ \ \ \ \ \ JOptionPane.showMessageDialog(\textcolor{keyword}{this},\ \textcolor{stringliteral}{"{}Username\ and\ password\ cannot\ be\ empty!"{}});}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00104}00104\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return};}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00105}00105\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00106}00106\ }
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00107}00107\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (checkUser(username,\ password))\ \{}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00108}00108\ \ \ \ \ \ \ \ \ \ \ \ \ JOptionPane.showMessageDialog(\textcolor{keyword}{this},\ \textcolor{stringliteral}{"{}Login\ Successful!\ Welcome,\ "{}}\ +\ username);}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00109}00109\ \ \ \ \ \ \ \ \ \ \ \ \ SongManager\ songManager\ =\ \textcolor{keyword}{new}\ SongManager();}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00110}00110\ \ \ \ \ \ \ \ \ \ \ \ \ PlaylistManager\ playlistManager\ =\ \textcolor{keyword}{new}\ PlaylistManager();}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00111}00111\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{new}\ PostLoginMenu(songManager,\ playlistManager);\ \textcolor{comment}{//\ Kullanıcı\ giriş\ sonrası\ menüsü}}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00112}00112\ \ \ \ \ \ \ \ \ \ \ \ \ dispose();\ \textcolor{comment}{//\ Giriş\ menüsünü\ kapat}}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00113}00113\ \ \ \ \ \ \ \ \ \}\ \textcolor{keywordflow}{else}\ \{}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00114}00114\ \ \ \ \ \ \ \ \ \ \ \ \ JOptionPane.showMessageDialog(\textcolor{keyword}{this},\ \textcolor{stringliteral}{"{}Invalid\ username\ or\ password."{}});}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00115}00115\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00116}00116\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00117}00117\ }
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00122}00122\ \ \ \ \ \textcolor{keyword}{private}\ \textcolor{keywordtype}{void}\ register()\ \{}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00123}00123\ \ \ \ \ \ \ \ \ String\ username\ =\ JOptionPane.showInputDialog(\textcolor{keyword}{this},\ \textcolor{stringliteral}{"{}Enter\ Username:"{}});}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00124}00124\ \ \ \ \ \ \ \ \ String\ password\ =\ JOptionPane.showInputDialog(\textcolor{keyword}{this},\ \textcolor{stringliteral}{"{}Enter\ Password:"{}});}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00125}00125\ }
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00126}00126\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (username\ ==\ \textcolor{keyword}{null}\ ||\ password\ ==\ \textcolor{keyword}{null}\ ||\ username.isEmpty()\ ||\ password.isEmpty())\ \{}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00127}00127\ \ \ \ \ \ \ \ \ \ \ \ \ JOptionPane.showMessageDialog(\textcolor{keyword}{this},\ \textcolor{stringliteral}{"{}Username\ and\ password\ cannot\ be\ empty!"{}});}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00128}00128\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return};}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00129}00129\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00130}00130\ }
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00131}00131\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (saveUser(\textcolor{keyword}{new}\ User(username,\ password)))\ \{}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00132}00132\ \ \ \ \ \ \ \ \ \ \ \ \ JOptionPane.showMessageDialog(\textcolor{keyword}{this},\ \textcolor{stringliteral}{"{}Registration\ Successful!"{}});}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00133}00133\ \ \ \ \ \ \ \ \ \}\ \textcolor{keywordflow}{else}\ \{}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00134}00134\ \ \ \ \ \ \ \ \ \ \ \ \ JOptionPane.showMessageDialog(\textcolor{keyword}{this},\ \textcolor{stringliteral}{"{}Error:\ Could\ not\ register\ user."{}});}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00135}00135\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00136}00136\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00137}00137\ }
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00142}00142\ \ \ \ \ \textcolor{keyword}{private}\ \textcolor{keywordtype}{void}\ adminLogin()\ \{}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00143}00143\ \ \ \ \ \ \ \ \ String\ username\ =\ JOptionPane.showInputDialog(\textcolor{keyword}{this},\ \textcolor{stringliteral}{"{}Enter\ Admin\ Username:"{}});}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00144}00144\ \ \ \ \ \ \ \ \ String\ password\ =\ JOptionPane.showInputDialog(\textcolor{keyword}{this},\ \textcolor{stringliteral}{"{}Enter\ Admin\ Password:"{}});}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00145}00145\ }
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00146}00146\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (ADMIN\_USERNAME.equals(username)\ \&\&\ ADMIN\_PASSWORD.equals(password))\ \{}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00147}00147\ \ \ \ \ \ \ \ \ \ \ \ \ JOptionPane.showMessageDialog(\textcolor{keyword}{this},\ \textcolor{stringliteral}{"{}Admin\ Login\ Successful!"{}});}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00148}00148\ \ \ \ \ \ \ \ \ \ \ \ \ GenreManager\ genreManager\ =\ \textcolor{keyword}{new}\ GenreManager();}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00149}00149\ \ \ \ \ \ \ \ \ \ \ \ \ ArtistManager\ artistManager\ =\ \textcolor{keyword}{new}\ ArtistManager();}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00150}00150\ \ \ \ \ \ \ \ \ \ \ \ \ SongManager\ songManager\ =\ \textcolor{keyword}{new}\ SongManager();}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00151}00151\ \ \ \ \ \ \ \ \ \ \ \ \ PlaylistManager\ playlistManager\ =\ \textcolor{keyword}{new}\ PlaylistManager();}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00152}00152\ }
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00153}00153\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ AdminMenu'yu\ başlatmak\ için\ yönetici\ sınıflarını\ ilet}}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00154}00154\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{new}\ AdminMenu(genreManager,\ artistManager,\ songManager,\ playlistManager);\ \textcolor{comment}{//\ Mevcut\ programı\ çalıştır}}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00155}00155\ \ \ \ \ \ \ \ \ \ \ \ \ dispose();\ \textcolor{comment}{//\ Giriş\ menüsünü\ kapat}}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00156}00156\ \ \ \ \ \ \ \ \ \}\ \textcolor{keywordflow}{else}\ \{}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00157}00157\ \ \ \ \ \ \ \ \ \ \ \ \ JOptionPane.showMessageDialog(\textcolor{keyword}{this},\ \textcolor{stringliteral}{"{}Invalid\ admin\ credentials."{}});}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00158}00158\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00159}00159\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00160}00160\ }
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00166}00166\ \ \ \ \ \textcolor{keyword}{private}\ \textcolor{keywordtype}{boolean}\ saveUser(User\ user)\ \{}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00167}00167\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{try}\ (ObjectOutputStream\ oos\ =\ \textcolor{keyword}{new}\ ObjectOutputStream(\textcolor{keyword}{new}\ FileOutputStream(USER\_FILE,\ \textcolor{keyword}{true})))\ \{}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00168}00168\ \ \ \ \ \ \ \ \ \ \ \ \ ArrayList<User>\ users\ =\ loadUsers();}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00169}00169\ \ \ \ \ \ \ \ \ \ \ \ \ users.add(user);}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00170}00170\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{try}\ (ObjectOutputStream\ newOos\ =\ \textcolor{keyword}{new}\ ObjectOutputStream(\textcolor{keyword}{new}\ FileOutputStream(USER\_FILE)))\ \{}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00171}00171\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ newOos.writeObject(users);}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00172}00172\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00173}00173\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \textcolor{keyword}{true};}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00174}00174\ \ \ \ \ \ \ \ \ \}\ \textcolor{keywordflow}{catch}\ (IOException\ e)\ \{}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00175}00175\ \ \ \ \ \ \ \ \ \ \ \ \ e.printStackTrace();}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00176}00176\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \textcolor{keyword}{false};}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00177}00177\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00178}00178\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00179}00179\ }
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00186}00186\ \ \ \ \ \textcolor{keyword}{private}\ \textcolor{keywordtype}{boolean}\ checkUser(String\ username,\ String\ password)\ \{}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00187}00187\ \ \ \ \ \ \ \ \ ArrayList<User>\ users\ =\ loadUsers();}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00188}00188\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{for}\ (User\ user\ :\ users)\ \{}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00189}00189\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (user.username.equals(username)\ \&\&\ user.password.equals(password))\ \{}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00190}00190\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \textcolor{keyword}{true};}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00191}00191\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00192}00192\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00193}00193\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \textcolor{keyword}{false};}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00194}00194\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00195}00195\ }
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00200}00200\ \ \ \ \ \textcolor{keyword}{private}\ ArrayList<User>\ loadUsers()\ \{}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00201}00201\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{try}\ (ObjectInputStream\ ois\ =\ \textcolor{keyword}{new}\ ObjectInputStream(\textcolor{keyword}{new}\ FileInputStream(USER\_FILE)))\ \{}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00202}00202\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ (ArrayList<User>)\ ois.readObject();}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00203}00203\ \ \ \ \ \ \ \ \ \}\ \textcolor{keywordflow}{catch}\ (Exception\ e)\ \{}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00204}00204\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \textcolor{keyword}{new}\ ArrayList<>();}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00205}00205\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00206}00206\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00207}00207\ \}}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00208}00208\ }
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00214}00214\ \textcolor{keyword}{class\ }User\ \textcolor{keyword}{implements}\ Serializable\ \{}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00218}00218\ \ \ \ \ String\ username;}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00219}00219\ \ \ \ \ }
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00223}00223\ \ \ \ \ String\ password;}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00224}00224\ }
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00230}00230\ \ \ \ \ \textcolor{keyword}{public}\ User(String\ username,\ String\ password)\ \{}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00231}00231\ \ \ \ \ \ \ \ \ this.username\ =\ username;}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00232}00232\ \ \ \ \ \ \ \ \ this.password\ =\ password;}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00233}00233\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_login_menu_8java_source_l00234}00234\ \}}
+
+\end{DoxyCode}

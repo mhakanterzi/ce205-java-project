@@ -1,0 +1,222 @@
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"><html xmlns="http://www.w3.org/1999/xhtml" lang="en"><head><meta http-equiv="Content-Type" content="text/html;charset=UTF-8"/><link rel="stylesheet" href="../jacoco-resources/report.css" type="text/css"/><link rel="shortcut icon" href="../jacoco-resources/report.gif" type="image/gif"/><title>GraphTraversal.java</title><link rel="stylesheet" href="../jacoco-resources/prettify.css" type="text/css"/><script type="text/javascript" src="../jacoco-resources/prettify.js"></script></head><body onload="window['PR_TAB_WIDTH']=4;prettyPrint()"><div class="breadcrumb" id="breadcrumb"><span class="info"><a href="../jacoco-sessions.html" class="el_session">Sessions</a></span><a href="../index.html" class="el_report">music-app</a> &gt; <a href="index.source.html" class="el_package">com.valarmorghulis.music</a> &gt; <span class="el_source">GraphTraversal.java</span></div><h1>GraphTraversal.java</h1><pre class="source lang-java linenums">package com.valarmorghulis.music;
+
+import java.util.*;
+
+/**
+ * @class GraphTraversal
+ * @brief Provides methods for graph traversal and analysis based on artist collaborations.
+ *
+ * @details This class includes BFS and DFS implementations to find paths between artists,
+ * explore all connections, and identify connected components in the graph.
+ */
+public class GraphTraversal {
+
+    /**
+     * @brief Manages the artist data used for graph traversal.
+     */
+    private ArtistManager artistManager;
+
+    /**
+     * @brief Constructor for the GraphTraversal class.
+     * 
+     * @param artistManager The manager that provides access to artist data.
+     */
+<span class="fc" id="L24">    public GraphTraversal(ArtistManager artistManager) {</span>
+<span class="fc" id="L25">        this.artistManager = artistManager;</span>
+<span class="fc" id="L26">    }</span>
+
+    /**
+     * @brief Finds the shortest path between two artists using BFS.
+     * 
+     * @param startArtistName The name of the starting artist.
+     * @param targetArtistName The name of the target artist.
+     * @return A list of artists representing the shortest path, or an empty list if no path exists.
+     */
+    public List&lt;Artist&gt; bfs(String startArtistName, String targetArtistName) {
+<span class="fc" id="L36">        Artist start = artistManager.getArtist(startArtistName);</span>
+<span class="fc" id="L37">        Artist target = artistManager.getArtist(targetArtistName);</span>
+
+<span class="fc bfc" id="L39" title="All 4 branches covered.">        if (start == null || target == null) {</span>
+<span class="fc" id="L40">            return Collections.emptyList();</span>
+        }
+
+<span class="fc" id="L43">        Queue&lt;List&lt;Artist&gt;&gt; queue = new LinkedList&lt;&gt;();</span>
+<span class="fc" id="L44">        Set&lt;Artist&gt; visited = new HashSet&lt;&gt;();</span>
+
+<span class="fc" id="L46">        List&lt;Artist&gt; path = new ArrayList&lt;&gt;();</span>
+<span class="fc" id="L47">        path.add(start);</span>
+<span class="fc" id="L48">        queue.add(path);</span>
+<span class="fc" id="L49">        visited.add(start);</span>
+
+<span class="fc bfc" id="L51" title="All 2 branches covered.">        while (!queue.isEmpty()) {</span>
+<span class="fc" id="L52">            List&lt;Artist&gt; currentPath = queue.poll();</span>
+<span class="fc" id="L53">            Artist lastArtist = currentPath.get(currentPath.size() - 1);</span>
+
+<span class="fc bfc" id="L55" title="All 2 branches covered.">            if (lastArtist.equals(target)) {</span>
+<span class="fc" id="L56">                return currentPath;</span>
+            }
+
+<span class="fc bfc" id="L59" title="All 2 branches covered.">            for (Artist neighbor : lastArtist.getCollaborations()) {</span>
+<span class="fc bfc" id="L60" title="All 2 branches covered.">                if (!visited.contains(neighbor)) {</span>
+<span class="fc" id="L61">                    visited.add(neighbor);</span>
+<span class="fc" id="L62">                    List&lt;Artist&gt; newPath = new ArrayList&lt;&gt;(currentPath);</span>
+<span class="fc" id="L63">                    newPath.add(neighbor);</span>
+<span class="fc" id="L64">                    queue.add(newPath);</span>
+                }
+<span class="fc" id="L66">            }</span>
+<span class="fc" id="L67">        }</span>
+
+<span class="fc" id="L69">        return Collections.emptyList(); // No path found</span>
+    }
+
+    /**
+     * @brief Finds a path between two artists using DFS.
+     * 
+     * @param startArtistName The name of the starting artist.
+     * @param targetArtistName The name of the target artist.
+     * @return A list of artists representing the path, or an empty list if no path exists.
+     */
+    public List&lt;Artist&gt; dfs(String startArtistName, String targetArtistName) {
+<span class="fc" id="L80">        Artist start = artistManager.getArtist(startArtistName);</span>
+<span class="fc" id="L81">        Artist target = artistManager.getArtist(targetArtistName);</span>
+
+<span class="fc bfc" id="L83" title="All 4 branches covered.">        if (start == null || target == null) {</span>
+<span class="fc" id="L84">            return Collections.emptyList();</span>
+        }
+
+<span class="fc" id="L87">        Stack&lt;List&lt;Artist&gt;&gt; stack = new Stack&lt;&gt;();</span>
+<span class="fc" id="L88">        Set&lt;Artist&gt; visited = new HashSet&lt;&gt;();</span>
+
+<span class="fc" id="L90">        List&lt;Artist&gt; path = new ArrayList&lt;&gt;();</span>
+<span class="fc" id="L91">        path.add(start);</span>
+<span class="fc" id="L92">        stack.push(path);</span>
+<span class="fc" id="L93">        visited.add(start);</span>
+
+<span class="fc bfc" id="L95" title="All 2 branches covered.">        while (!stack.isEmpty()) {</span>
+<span class="fc" id="L96">            List&lt;Artist&gt; currentPath = stack.pop();</span>
+<span class="fc" id="L97">            Artist lastArtist = currentPath.get(currentPath.size() - 1);</span>
+
+<span class="fc bfc" id="L99" title="All 2 branches covered.">            if (lastArtist.equals(target)) {</span>
+<span class="fc" id="L100">                return currentPath;</span>
+            }
+
+<span class="fc bfc" id="L103" title="All 2 branches covered.">            for (Artist neighbor : lastArtist.getCollaborations()) {</span>
+<span class="fc bfc" id="L104" title="All 2 branches covered.">                if (!visited.contains(neighbor)) {</span>
+<span class="fc" id="L105">                    visited.add(neighbor);</span>
+<span class="fc" id="L106">                    List&lt;Artist&gt; newPath = new ArrayList&lt;&gt;(currentPath);</span>
+<span class="fc" id="L107">                    newPath.add(neighbor);</span>
+<span class="fc" id="L108">                    stack.push(newPath);</span>
+                }
+<span class="fc" id="L110">            }</span>
+<span class="fc" id="L111">        }</span>
+
+<span class="fc" id="L113">        return Collections.emptyList(); // No path found</span>
+    }
+
+    /**
+     * @brief Performs a BFS traversal from the given starting artist.
+     * 
+     * @param startArtistName The name of the starting artist.
+     * @return A list of artists in the order they were visited.
+     */
+    public List&lt;Artist&gt; bfsTraversal(String startArtistName) {
+<span class="fc" id="L123">        Artist start = artistManager.getArtist(startArtistName);</span>
+
+<span class="fc bfc" id="L125" title="All 2 branches covered.">        if (start == null) {</span>
+<span class="fc" id="L126">            return Collections.emptyList();</span>
+        }
+
+<span class="fc" id="L129">        Queue&lt;Artist&gt; queue = new LinkedList&lt;&gt;();</span>
+<span class="fc" id="L130">        Set&lt;Artist&gt; visited = new HashSet&lt;&gt;();</span>
+<span class="fc" id="L131">        List&lt;Artist&gt; traversalOrder = new ArrayList&lt;&gt;();</span>
+
+<span class="fc" id="L133">        queue.add(start);</span>
+<span class="fc" id="L134">        visited.add(start);</span>
+
+<span class="fc bfc" id="L136" title="All 2 branches covered.">        while (!queue.isEmpty()) {</span>
+<span class="fc" id="L137">            Artist current = queue.poll();</span>
+<span class="fc" id="L138">            traversalOrder.add(current);</span>
+
+<span class="fc bfc" id="L140" title="All 2 branches covered.">            for (Artist neighbor : current.getCollaborations()) {</span>
+<span class="fc bfc" id="L141" title="All 2 branches covered.">                if (!visited.contains(neighbor)) {</span>
+<span class="fc" id="L142">                    visited.add(neighbor);</span>
+<span class="fc" id="L143">                    queue.add(neighbor);</span>
+                }
+<span class="fc" id="L145">            }</span>
+<span class="fc" id="L146">        }</span>
+
+<span class="fc" id="L148">        return traversalOrder;</span>
+    }
+
+    /**
+     * @brief Performs a DFS traversal from the given starting artist.
+     * 
+     * @param startArtistName The name of the starting artist.
+     * @return A list of artists in the order they were visited.
+     */
+    public List&lt;Artist&gt; dfsTraversal(String startArtistName) {
+<span class="fc" id="L158">        Artist start = artistManager.getArtist(startArtistName);</span>
+
+<span class="fc bfc" id="L160" title="All 2 branches covered.">        if (start == null) {</span>
+<span class="fc" id="L161">            return Collections.emptyList();</span>
+        }
+
+<span class="fc" id="L164">        Stack&lt;Artist&gt; stack = new Stack&lt;&gt;();</span>
+<span class="fc" id="L165">        Set&lt;Artist&gt; visited = new HashSet&lt;&gt;();</span>
+<span class="fc" id="L166">        List&lt;Artist&gt; traversalOrder = new ArrayList&lt;&gt;();</span>
+
+<span class="fc" id="L168">        stack.push(start);</span>
+<span class="fc" id="L169">        visited.add(start);</span>
+
+<span class="fc bfc" id="L171" title="All 2 branches covered.">        while (!stack.isEmpty()) {</span>
+<span class="fc" id="L172">            Artist current = stack.pop();</span>
+<span class="fc" id="L173">            traversalOrder.add(current);</span>
+
+<span class="fc bfc" id="L175" title="All 2 branches covered.">            for (Artist neighbor : current.getCollaborations()) {</span>
+<span class="fc bfc" id="L176" title="All 2 branches covered.">                if (!visited.contains(neighbor)) {</span>
+<span class="fc" id="L177">                    visited.add(neighbor);</span>
+<span class="fc" id="L178">                    stack.push(neighbor);</span>
+                }
+<span class="fc" id="L180">            }</span>
+<span class="fc" id="L181">        }</span>
+
+<span class="fc" id="L183">        return traversalOrder;</span>
+    }
+
+    /**
+     * @brief Finds all connected components in the artist graph.
+     * 
+     * @return A list of sets, where each set represents a connected component of artists.
+     */
+    public List&lt;Set&lt;Artist&gt;&gt; findConnectedComponents() {
+<span class="fc" id="L192">        Collection&lt;Artist&gt; allArtists = artistManager.getAllArtists();</span>
+<span class="fc" id="L193">        Set&lt;Artist&gt; visited = new HashSet&lt;&gt;();</span>
+<span class="fc" id="L194">        List&lt;Set&lt;Artist&gt;&gt; connectedComponents = new ArrayList&lt;&gt;();</span>
+
+<span class="fc bfc" id="L196" title="All 2 branches covered.">        for (Artist artist : allArtists) {</span>
+<span class="fc bfc" id="L197" title="All 2 branches covered.">            if (!visited.contains(artist)) {</span>
+<span class="fc" id="L198">                Set&lt;Artist&gt; component = new HashSet&lt;&gt;();</span>
+<span class="fc" id="L199">                Queue&lt;Artist&gt; queue = new LinkedList&lt;&gt;();</span>
+<span class="fc" id="L200">                queue.add(artist);</span>
+<span class="fc" id="L201">                visited.add(artist);</span>
+
+<span class="fc bfc" id="L203" title="All 2 branches covered.">                while (!queue.isEmpty()) {</span>
+<span class="fc" id="L204">                    Artist current = queue.poll();</span>
+<span class="fc" id="L205">                    component.add(current);</span>
+
+<span class="fc bfc" id="L207" title="All 2 branches covered.">                    for (Artist neighbor : current.getCollaborations()) {</span>
+<span class="fc bfc" id="L208" title="All 2 branches covered.">                        if (!visited.contains(neighbor)) {</span>
+<span class="fc" id="L209">                            visited.add(neighbor);</span>
+<span class="fc" id="L210">                            queue.add(neighbor);</span>
+                        }
+<span class="fc" id="L212">                    }</span>
+<span class="fc" id="L213">                }</span>
+
+<span class="fc" id="L215">                connectedComponents.add(component);</span>
+            }
+<span class="fc" id="L217">        }</span>
+
+<span class="fc" id="L219">        return connectedComponents;</span>
+    }
+}
+</pre><div class="footer"><span class="right">Created with <a href="http://www.jacoco.org/jacoco">JaCoCo</a> 0.8.7.202105040129</span></div></body></html>

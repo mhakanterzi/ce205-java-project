@@ -1,0 +1,130 @@
+\doxysection{Hash\+Table.\+java}
+\hypertarget{_hash_table_8java_source}{}\label{_hash_table_8java_source}\index{music-\/app/src/main/java/com/valarmorghulis/music/HashTable.java@{music-\/app/src/main/java/com/valarmorghulis/music/HashTable.java}}
+\mbox{\hyperlink{_hash_table_8java}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\Hypertarget{_hash_table_8java_source_l00001}00001\ \textcolor{keyword}{package\ }com.valarmorghulis.music;}
+\DoxyCodeLine{\Hypertarget{_hash_table_8java_source_l00002}00002\ }
+\DoxyCodeLine{\Hypertarget{_hash_table_8java_source_l00003}00003\ \textcolor{keyword}{import}\ java.io.Serializable;}
+\DoxyCodeLine{\Hypertarget{_hash_table_8java_source_l00004}00004\ \textcolor{keyword}{import}\ java.util.LinkedList;}
+\DoxyCodeLine{\Hypertarget{_hash_table_8java_source_l00005}00005\ \textcolor{keyword}{import}\ java.util.List;}
+\DoxyCodeLine{\Hypertarget{_hash_table_8java_source_l00006}00006\ }
+\DoxyCodeLine{\Hypertarget{_hash_table_8java_source_l00018}\mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_hash_table}{00018}}\ \textcolor{keyword}{public}\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_hash_table}{HashTable}}<K,\ V>\ \textcolor{keyword}{implements}\ Serializable\ \{}
+\DoxyCodeLine{\Hypertarget{_hash_table_8java_source_l00019}00019\ \ \ \ \ \textcolor{keyword}{private}\ \textcolor{keyword}{static}\ \textcolor{keyword}{final}\ \textcolor{keywordtype}{long}\ serialVersionUID\ =\ 1L;}
+\DoxyCodeLine{\Hypertarget{_hash_table_8java_source_l00020}00020\ }
+\DoxyCodeLine{\Hypertarget{_hash_table_8java_source_l00024}00024\ \ \ \ \ \textcolor{keyword}{private}\ \textcolor{keywordtype}{int}\ size;}
+\DoxyCodeLine{\Hypertarget{_hash_table_8java_source_l00025}00025\ }
+\DoxyCodeLine{\Hypertarget{_hash_table_8java_source_l00029}00029\ \ \ \ \ \textcolor{keyword}{private}\ \textcolor{keywordtype}{int}\ count;}
+\DoxyCodeLine{\Hypertarget{_hash_table_8java_source_l00030}00030\ }
+\DoxyCodeLine{\Hypertarget{_hash_table_8java_source_l00034}00034\ \ \ \ \ \textcolor{keyword}{private}\ List<LinkedList<Entry<K,\ V>>>\ table;}
+\DoxyCodeLine{\Hypertarget{_hash_table_8java_source_l00035}00035\ }
+\DoxyCodeLine{\Hypertarget{_hash_table_8java_source_l00039}00039\ \ \ \ \ \textcolor{keyword}{private}\ \textcolor{keyword}{static}\ \textcolor{keyword}{final}\ \textcolor{keywordtype}{double}\ LOAD\_FACTOR\_THRESHOLD\ =\ 0.75;}
+\DoxyCodeLine{\Hypertarget{_hash_table_8java_source_l00040}00040\ }
+\DoxyCodeLine{\Hypertarget{_hash_table_8java_source_l00045}00045\ \ \ \ \ \textcolor{keyword}{private}\ \textcolor{keyword}{static}\ \textcolor{keyword}{class\ }Entry<K,\ V>\ \textcolor{keyword}{implements}\ Serializable\ \{}
+\DoxyCodeLine{\Hypertarget{_hash_table_8java_source_l00046}00046\ \ \ \ \ \ \ \ \ \textcolor{keyword}{private}\ \textcolor{keyword}{static}\ \textcolor{keyword}{final}\ \textcolor{keywordtype}{long}\ serialVersionUID\ =\ 1L;}
+\DoxyCodeLine{\Hypertarget{_hash_table_8java_source_l00047}00047\ }
+\DoxyCodeLine{\Hypertarget{_hash_table_8java_source_l00051}00051\ \ \ \ \ \ \ \ \ K\ key;}
+\DoxyCodeLine{\Hypertarget{_hash_table_8java_source_l00052}00052\ }
+\DoxyCodeLine{\Hypertarget{_hash_table_8java_source_l00056}00056\ \ \ \ \ \ \ \ \ V\ value;}
+\DoxyCodeLine{\Hypertarget{_hash_table_8java_source_l00057}00057\ }
+\DoxyCodeLine{\Hypertarget{_hash_table_8java_source_l00064}00064\ \ \ \ \ \ \ \ \ Entry(K\ key,\ V\ value)\ \{}
+\DoxyCodeLine{\Hypertarget{_hash_table_8java_source_l00065}00065\ \ \ \ \ \ \ \ \ \ \ \ \ this.key\ =\ key;}
+\DoxyCodeLine{\Hypertarget{_hash_table_8java_source_l00066}00066\ \ \ \ \ \ \ \ \ \ \ \ \ this.value\ =\ value;}
+\DoxyCodeLine{\Hypertarget{_hash_table_8java_source_l00067}00067\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_hash_table_8java_source_l00068}00068\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_hash_table_8java_source_l00069}00069\ }
+\DoxyCodeLine{\Hypertarget{_hash_table_8java_source_l00075}\mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_hash_table_ab3a6ff02c8ee66b0f49ec8bcc8b26725}{00075}}\ \ \ \ \ \textcolor{keyword}{public}\ \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_hash_table_ab3a6ff02c8ee66b0f49ec8bcc8b26725}{HashTable}}(\textcolor{keywordtype}{int}\ initialSize)\ \{}
+\DoxyCodeLine{\Hypertarget{_hash_table_8java_source_l00076}00076\ \ \ \ \ \ \ \ \ this.size\ =\ initialSize;}
+\DoxyCodeLine{\Hypertarget{_hash_table_8java_source_l00077}00077\ \ \ \ \ \ \ \ \ this.count\ =\ 0;}
+\DoxyCodeLine{\Hypertarget{_hash_table_8java_source_l00078}00078\ \ \ \ \ \ \ \ \ table\ =\ \textcolor{keyword}{new}\ LinkedList<>();}
+\DoxyCodeLine{\Hypertarget{_hash_table_8java_source_l00079}00079\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{for}\ (\textcolor{keywordtype}{int}\ i\ =\ 0;\ i\ <\ size;\ i++)\ \{}
+\DoxyCodeLine{\Hypertarget{_hash_table_8java_source_l00080}00080\ \ \ \ \ \ \ \ \ \ \ \ \ table.add(\textcolor{keyword}{new}\ LinkedList<>());}
+\DoxyCodeLine{\Hypertarget{_hash_table_8java_source_l00081}00081\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_hash_table_8java_source_l00082}00082\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_hash_table_8java_source_l00083}00083\ }
+\DoxyCodeLine{\Hypertarget{_hash_table_8java_source_l00090}00090\ \ \ \ \ \textcolor{keyword}{private}\ \textcolor{keywordtype}{int}\ hash(K\ key)\ \{}
+\DoxyCodeLine{\Hypertarget{_hash_table_8java_source_l00091}00091\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ Math.abs(key.hashCode())\ \%\ size;}
+\DoxyCodeLine{\Hypertarget{_hash_table_8java_source_l00092}00092\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_hash_table_8java_source_l00093}00093\ }
+\DoxyCodeLine{\Hypertarget{_hash_table_8java_source_l00100}\mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_hash_table_a1dffd5f8847fc809c3d8509cee99fed0}{00100}}\ \ \ \ \ \textcolor{keyword}{public}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_hash_table_a1dffd5f8847fc809c3d8509cee99fed0}{put}}(K\ key,\ V\ value)\ \{}
+\DoxyCodeLine{\Hypertarget{_hash_table_8java_source_l00101}00101\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ ((\textcolor{keywordtype}{double})\ count\ /\ size\ >=\ LOAD\_FACTOR\_THRESHOLD)\ \{}
+\DoxyCodeLine{\Hypertarget{_hash_table_8java_source_l00102}00102\ \ \ \ \ \ \ \ \ \ \ \ \ resize();}
+\DoxyCodeLine{\Hypertarget{_hash_table_8java_source_l00103}00103\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_hash_table_8java_source_l00104}00104\ }
+\DoxyCodeLine{\Hypertarget{_hash_table_8java_source_l00105}00105\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ index\ =\ hash(key);}
+\DoxyCodeLine{\Hypertarget{_hash_table_8java_source_l00106}00106\ \ \ \ \ \ \ \ \ LinkedList<Entry<K,\ V>>\ chain\ =\ table.get(index);}
+\DoxyCodeLine{\Hypertarget{_hash_table_8java_source_l00107}00107\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{for}\ (Entry<K,\ V>\ entry\ :\ chain)\ \{}
+\DoxyCodeLine{\Hypertarget{_hash_table_8java_source_l00108}00108\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (entry.key.equals(key))\ \{}
+\DoxyCodeLine{\Hypertarget{_hash_table_8java_source_l00109}00109\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ entry.value\ =\ value;\ \textcolor{comment}{//\ Update\ value\ if\ key\ exists}}
+\DoxyCodeLine{\Hypertarget{_hash_table_8java_source_l00110}00110\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return};}
+\DoxyCodeLine{\Hypertarget{_hash_table_8java_source_l00111}00111\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_hash_table_8java_source_l00112}00112\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_hash_table_8java_source_l00113}00113\ \ \ \ \ \ \ \ \ chain.add(\textcolor{keyword}{new}\ Entry<>(key,\ value));\ \textcolor{comment}{//\ Add\ new\ entry}}
+\DoxyCodeLine{\Hypertarget{_hash_table_8java_source_l00114}00114\ \ \ \ \ \ \ \ \ count++;}
+\DoxyCodeLine{\Hypertarget{_hash_table_8java_source_l00115}00115\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_hash_table_8java_source_l00116}00116\ }
+\DoxyCodeLine{\Hypertarget{_hash_table_8java_source_l00123}\mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_hash_table_a77c0de6adb803c49ab2f5965ad462f96}{00123}}\ \ \ \ \ \textcolor{keyword}{public}\ V\ \textcolor{keyword}{get}(K\ key)\ \{}
+\DoxyCodeLine{\Hypertarget{_hash_table_8java_source_l00124}00124\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ index\ =\ hash(key);}
+\DoxyCodeLine{\Hypertarget{_hash_table_8java_source_l00125}00125\ \ \ \ \ \ \ \ \ LinkedList<Entry<K,\ V>>\ chain\ =\ table.get(index);}
+\DoxyCodeLine{\Hypertarget{_hash_table_8java_source_l00126}00126\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{for}\ (Entry<K,\ V>\ entry\ :\ chain)\ \{}
+\DoxyCodeLine{\Hypertarget{_hash_table_8java_source_l00127}00127\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (entry.key.equals(key))\ \{}
+\DoxyCodeLine{\Hypertarget{_hash_table_8java_source_l00128}00128\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ entry.value;}
+\DoxyCodeLine{\Hypertarget{_hash_table_8java_source_l00129}00129\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_hash_table_8java_source_l00130}00130\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_hash_table_8java_source_l00131}00131\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \textcolor{keyword}{null};\ \textcolor{comment}{//\ Key\ not\ found}}
+\DoxyCodeLine{\Hypertarget{_hash_table_8java_source_l00132}00132\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_hash_table_8java_source_l00133}00133\ }
+\DoxyCodeLine{\Hypertarget{_hash_table_8java_source_l00140}\mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_hash_table_a9a4cedb8519f3f2543082e6081ab1bb2}{00140}}\ \ \ \ \ \textcolor{keyword}{public}\ \textcolor{keywordtype}{boolean}\ \textcolor{keyword}{remove}(K\ key)\ \{}
+\DoxyCodeLine{\Hypertarget{_hash_table_8java_source_l00141}00141\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ index\ =\ hash(key);}
+\DoxyCodeLine{\Hypertarget{_hash_table_8java_source_l00142}00142\ \ \ \ \ \ \ \ \ LinkedList<Entry<K,\ V>>\ chain\ =\ table.get(index);}
+\DoxyCodeLine{\Hypertarget{_hash_table_8java_source_l00143}00143\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{for}\ (Entry<K,\ V>\ entry\ :\ chain)\ \{}
+\DoxyCodeLine{\Hypertarget{_hash_table_8java_source_l00144}00144\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (entry.key.equals(key))\ \{}
+\DoxyCodeLine{\Hypertarget{_hash_table_8java_source_l00145}00145\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ chain.remove(entry);}
+\DoxyCodeLine{\Hypertarget{_hash_table_8java_source_l00146}00146\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ count-\/-\/;}
+\DoxyCodeLine{\Hypertarget{_hash_table_8java_source_l00147}00147\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \textcolor{keyword}{true};}
+\DoxyCodeLine{\Hypertarget{_hash_table_8java_source_l00148}00148\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_hash_table_8java_source_l00149}00149\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_hash_table_8java_source_l00150}00150\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \textcolor{keyword}{false};\ \textcolor{comment}{//\ Key\ not\ found}}
+\DoxyCodeLine{\Hypertarget{_hash_table_8java_source_l00151}00151\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_hash_table_8java_source_l00152}00152\ }
+\DoxyCodeLine{\Hypertarget{_hash_table_8java_source_l00156}00156\ \ \ \ \ \textcolor{keyword}{private}\ \textcolor{keywordtype}{void}\ resize()\ \{}
+\DoxyCodeLine{\Hypertarget{_hash_table_8java_source_l00157}00157\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ newSize\ =\ size\ *\ 2;}
+\DoxyCodeLine{\Hypertarget{_hash_table_8java_source_l00158}00158\ \ \ \ \ \ \ \ \ List<LinkedList<Entry<K,\ V>>>\ newTable\ =\ \textcolor{keyword}{new}\ LinkedList<>();}
+\DoxyCodeLine{\Hypertarget{_hash_table_8java_source_l00159}00159\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{for}\ (\textcolor{keywordtype}{int}\ i\ =\ 0;\ i\ <\ newSize;\ i++)\ \{}
+\DoxyCodeLine{\Hypertarget{_hash_table_8java_source_l00160}00160\ \ \ \ \ \ \ \ \ \ \ \ \ newTable.add(\textcolor{keyword}{new}\ LinkedList<>());}
+\DoxyCodeLine{\Hypertarget{_hash_table_8java_source_l00161}00161\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_hash_table_8java_source_l00162}00162\ }
+\DoxyCodeLine{\Hypertarget{_hash_table_8java_source_l00163}00163\ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ Rehash\ all\ existing\ elements\ into\ the\ new\ table}}
+\DoxyCodeLine{\Hypertarget{_hash_table_8java_source_l00164}00164\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{for}\ (LinkedList<Entry<K,\ V>>\ chain\ :\ table)\ \{}
+\DoxyCodeLine{\Hypertarget{_hash_table_8java_source_l00165}00165\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{for}\ (Entry<K,\ V>\ entry\ :\ chain)\ \{}
+\DoxyCodeLine{\Hypertarget{_hash_table_8java_source_l00166}00166\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ index\ =\ Math.abs(entry.key.hashCode())\ \%\ newSize;}
+\DoxyCodeLine{\Hypertarget{_hash_table_8java_source_l00167}00167\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ newTable.get(index).add(\textcolor{keyword}{new}\ Entry<>(entry.key,\ entry.value));}
+\DoxyCodeLine{\Hypertarget{_hash_table_8java_source_l00168}00168\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_hash_table_8java_source_l00169}00169\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_hash_table_8java_source_l00170}00170\ }
+\DoxyCodeLine{\Hypertarget{_hash_table_8java_source_l00171}00171\ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ Replace\ the\ old\ table\ with\ the\ new\ one}}
+\DoxyCodeLine{\Hypertarget{_hash_table_8java_source_l00172}00172\ \ \ \ \ \ \ \ \ table\ =\ newTable;}
+\DoxyCodeLine{\Hypertarget{_hash_table_8java_source_l00173}00173\ \ \ \ \ \ \ \ \ size\ =\ newSize;}
+\DoxyCodeLine{\Hypertarget{_hash_table_8java_source_l00174}00174\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_hash_table_8java_source_l00175}00175\ }
+\DoxyCodeLine{\Hypertarget{_hash_table_8java_source_l00181}\mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_hash_table_afab280aaf7f9710bbd2334fdfa0439c6}{00181}}\ \ \ \ \ \textcolor{keyword}{public}\ List<K>\ \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_hash_table_afab280aaf7f9710bbd2334fdfa0439c6}{keys}}()\ \{}
+\DoxyCodeLine{\Hypertarget{_hash_table_8java_source_l00182}00182\ \ \ \ \ \ \ \ \ List<K>\ \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_hash_table_afab280aaf7f9710bbd2334fdfa0439c6}{keys}}\ =\ \textcolor{keyword}{new}\ LinkedList<>();}
+\DoxyCodeLine{\Hypertarget{_hash_table_8java_source_l00183}00183\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{for}\ (LinkedList<Entry<K,\ V>>\ chain\ :\ table)\ \{}
+\DoxyCodeLine{\Hypertarget{_hash_table_8java_source_l00184}00184\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{for}\ (Entry<K,\ V>\ entry\ :\ chain)\ \{}
+\DoxyCodeLine{\Hypertarget{_hash_table_8java_source_l00185}00185\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_hash_table_afab280aaf7f9710bbd2334fdfa0439c6}{keys}}.add(entry.key);}
+\DoxyCodeLine{\Hypertarget{_hash_table_8java_source_l00186}00186\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_hash_table_8java_source_l00187}00187\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_hash_table_8java_source_l00188}00188\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_hash_table_afab280aaf7f9710bbd2334fdfa0439c6}{keys}};}
+\DoxyCodeLine{\Hypertarget{_hash_table_8java_source_l00189}00189\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_hash_table_8java_source_l00190}00190\ }
+\DoxyCodeLine{\Hypertarget{_hash_table_8java_source_l00196}\mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_hash_table_adeca40c03d74b51c19ff51d1a61825dd}{00196}}\ \ \ \ \ \textcolor{keyword}{public}\ List<V>\ \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_hash_table_adeca40c03d74b51c19ff51d1a61825dd}{values}}()\ \{}
+\DoxyCodeLine{\Hypertarget{_hash_table_8java_source_l00197}00197\ \ \ \ \ \ \ \ \ List<V>\ \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_hash_table_adeca40c03d74b51c19ff51d1a61825dd}{values}}\ =\ \textcolor{keyword}{new}\ LinkedList<>();}
+\DoxyCodeLine{\Hypertarget{_hash_table_8java_source_l00198}00198\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{for}\ (LinkedList<Entry<K,\ V>>\ chain\ :\ table)\ \{}
+\DoxyCodeLine{\Hypertarget{_hash_table_8java_source_l00199}00199\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{for}\ (Entry<K,\ V>\ entry\ :\ chain)\ \{}
+\DoxyCodeLine{\Hypertarget{_hash_table_8java_source_l00200}00200\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_hash_table_adeca40c03d74b51c19ff51d1a61825dd}{values}}.add(entry.value);}
+\DoxyCodeLine{\Hypertarget{_hash_table_8java_source_l00201}00201\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_hash_table_8java_source_l00202}00202\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_hash_table_8java_source_l00203}00203\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_hash_table_adeca40c03d74b51c19ff51d1a61825dd}{values}};}
+\DoxyCodeLine{\Hypertarget{_hash_table_8java_source_l00204}00204\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_hash_table_8java_source_l00205}00205\ \}}
+
+\end{DoxyCode}

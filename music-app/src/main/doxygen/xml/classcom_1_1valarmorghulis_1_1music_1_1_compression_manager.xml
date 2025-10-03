@@ -1,0 +1,193 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.12.0" xml:lang="en-US">
+  <compounddef id="classcom_1_1valarmorghulis_1_1music_1_1_compression_manager" kind="class" language="Java" prot="public">
+    <compoundname>com::valarmorghulis::music::CompressionManager</compoundname>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_compression_manager_1a5c94dcba821ea410f6885a31be95f505" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>byte[]</type>
+        <definition>byte[] com.valarmorghulis.music.CompressionManager.compressText</definition>
+        <argsstring>(String data)</argsstring>
+        <name>compressText</name>
+        <qualifiedname>com.valarmorghulis.music.CompressionManager.compressText</qualifiedname>
+        <param>
+          <type>String</type>
+          <declname>data</declname>
+        </param>
+        <exceptions> throws IOException </exceptions>
+        <briefdescription>
+<para>Compresses the given text data into a byte array using Deflater. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>data</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The string data to compress. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>A byte array representing the compressed data, or null if input is invalid. </para>
+</simplesect>
+<parameterlist kind="exception"><parameteritem>
+<parameternamelist>
+<parametername>IOException</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>If an I/O error occurs during compression.</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+This method checks if the input data is valid, then uses a DeflaterOutputStream with the best compression level to compress the UTF-8 encoded bytes of the input string. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/CompressionManager.java" line="30" column="17" bodyfile="music-app/src/main/java/com/valarmorghulis/music/CompressionManager.java" bodystart="30" bodyend="39"/>
+        <referencedby refid="classcom_1_1valarmorghulis_1_1music_1_1_compression_manager_1ab8b06e51138a7263e8fe331ade169f38" compoundref="_compression_manager_8java" startline="78" endline="83">com.valarmorghulis.music.CompressionManager.compressFile</referencedby>
+        <referencedby refid="classcom_1_1valarmorghulis_1_1music_1_1_song_manager_1a24a4c17f6fe1728dae8876ecc5b0caf3" compoundref="_song_manager_8java" startline="146" endline="148">com.valarmorghulis.music.SongManager.compressSongName</referencedby>
+        <referencedby refid="classcom_1_1valarmorghulis_1_1music_1_1_song_manager_1a247c5537ade365644a6f3f3f142ca82a" compoundref="_song_manager_8java" startline="164" endline="176">com.valarmorghulis.music.SongManager.saveCompressedSongs</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_compression_manager_1a4c73d66354bdfdb397b2fb19ea103be4" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>String</type>
+        <definition>String com.valarmorghulis.music.CompressionManager.decompressText</definition>
+        <argsstring>(byte[] compressedData)</argsstring>
+        <name>decompressText</name>
+        <qualifiedname>com.valarmorghulis.music.CompressionManager.decompressText</qualifiedname>
+        <param>
+          <type>byte[]</type>
+          <declname>compressedData</declname>
+        </param>
+        <exceptions> throws IOException </exceptions>
+        <briefdescription>
+<para>Decompresses the given byte array back into a string using Inflater. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>compressedData</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The byte array containing compressed data. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>The decompressed string, or null if input is invalid. </para>
+</simplesect>
+<parameterlist kind="exception"><parameteritem>
+<parameternamelist>
+<parametername>IOException</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>If an I/O error occurs during decompression.</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+This method checks if the input byte array is valid, then uses an InflaterInputStream to decompress the data. The decompressed bytes are then converted back into a UTF-8 string. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/CompressionManager.java" line="51" column="19" bodyfile="music-app/src/main/java/com/valarmorghulis/music/CompressionManager.java" bodystart="51" bodyend="65"/>
+        <referencedby refid="classcom_1_1valarmorghulis_1_1music_1_1_compression_manager_1a10d435a8f3bc2eee22d3baa8826efa39" compoundref="_compression_manager_8java" startline="95" endline="97">com.valarmorghulis.music.CompressionManager.decompressFile</referencedby>
+        <referencedby refid="classcom_1_1valarmorghulis_1_1music_1_1_song_manager_1ab51695c402186333e0dcca1aad38a86a" compoundref="_song_manager_8java" startline="156" endline="158">com.valarmorghulis.music.SongManager.decompressSongName</referencedby>
+        <referencedby refid="classcom_1_1valarmorghulis_1_1music_1_1_song_manager_1af7733bb0af3d320c37ff6b40960503f3" compoundref="_song_manager_8java" startline="182" endline="204">com.valarmorghulis.music.SongManager.loadCompressedSongs</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_compression_manager_1ab8b06e51138a7263e8fe331ade169f38" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>byte[]</type>
+        <definition>byte[] com.valarmorghulis.music.CompressionManager.compressFile</definition>
+        <argsstring>(String filePath)</argsstring>
+        <name>compressFile</name>
+        <qualifiedname>com.valarmorghulis.music.CompressionManager.compressFile</qualifiedname>
+        <param>
+          <type>String</type>
+          <declname>filePath</declname>
+        </param>
+        <exceptions> throws IOException </exceptions>
+        <briefdescription>
+<para>Compresses a file located at the given file path. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>filePath</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The path to the file to compress. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>A byte array representing the compressed file data. </para>
+</simplesect>
+<parameterlist kind="exception"><parameteritem>
+<parameternamelist>
+<parametername>IOException</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>If an I/O error occurs during file reading or compression.</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+This method reads the entire content of the specified file as a UTF-8 string, then compresses it using the <computeroutput>compressText</computeroutput> method. Note that this implementation is currently only valid for text files. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/CompressionManager.java" line="78" column="17" bodyfile="music-app/src/main/java/com/valarmorghulis/music/CompressionManager.java" bodystart="78" bodyend="83"/>
+        <references refid="classcom_1_1valarmorghulis_1_1music_1_1_compression_manager_1a5c94dcba821ea410f6885a31be95f505" compoundref="_compression_manager_8java" startline="30" endline="39">com.valarmorghulis.music.CompressionManager.compressText</references>
+      </memberdef>
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_compression_manager_1a10d435a8f3bc2eee22d3baa8826efa39" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>String</type>
+        <definition>String com.valarmorghulis.music.CompressionManager.decompressFile</definition>
+        <argsstring>(byte[] compressedData)</argsstring>
+        <name>decompressFile</name>
+        <qualifiedname>com.valarmorghulis.music.CompressionManager.decompressFile</qualifiedname>
+        <param>
+          <type>byte[]</type>
+          <declname>compressedData</declname>
+        </param>
+        <exceptions> throws IOException </exceptions>
+        <briefdescription>
+<para>Decompresses the given byte array back into a string. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>compressedData</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The byte array containing compressed file data. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>The decompressed string representing the original file content. </para>
+</simplesect>
+<parameterlist kind="exception"><parameteritem>
+<parameternamelist>
+<parametername>IOException</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>If an I/O error occurs during decompression.</para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+This method uses the <computeroutput>decompressText</computeroutput> method to convert the compressed byte array back into the original string data. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/CompressionManager.java" line="95" column="19" bodyfile="music-app/src/main/java/com/valarmorghulis/music/CompressionManager.java" bodystart="95" bodyend="97"/>
+        <references refid="classcom_1_1valarmorghulis_1_1music_1_1_compression_manager_1a4c73d66354bdfdb397b2fb19ea103be4" compoundref="_compression_manager_8java" startline="51" endline="65">com.valarmorghulis.music.CompressionManager.decompressText</references>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>Provides methods for compressing and decompressing text and files. </para>
+    </briefdescription>
+    <detaileddescription>
+<para>This class utilizes Java&apos;s built-in compression libraries to perform text and file compression using the Deflater and Inflater streams. It supports compressing strings into byte arrays and decompressing byte arrays back into strings. Additionally, it includes methods for compressing and decompressing files, specifically text files in this implementation. </para>
+    </detaileddescription>
+    <location file="music-app/src/main/java/com/valarmorghulis/music/CompressionManager.java" line="18" column="7" bodyfile="music-app/src/main/java/com/valarmorghulis/music/CompressionManager.java" bodystart="18" bodyend="98"/>
+    <listofallmembers>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_compression_manager_1ab8b06e51138a7263e8fe331ade169f38" prot="public" virt="non-virtual"><scope>com::valarmorghulis::music::CompressionManager</scope><name>compressFile</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_compression_manager_1a5c94dcba821ea410f6885a31be95f505" prot="public" virt="non-virtual"><scope>com::valarmorghulis::music::CompressionManager</scope><name>compressText</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_compression_manager_1a10d435a8f3bc2eee22d3baa8826efa39" prot="public" virt="non-virtual"><scope>com::valarmorghulis::music::CompressionManager</scope><name>decompressFile</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_compression_manager_1a4c73d66354bdfdb397b2fb19ea103be4" prot="public" virt="non-virtual"><scope>com::valarmorghulis::music::CompressionManager</scope><name>decompressText</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

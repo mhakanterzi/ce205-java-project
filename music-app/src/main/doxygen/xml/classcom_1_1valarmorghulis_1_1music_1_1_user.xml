@@ -1,0 +1,114 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.12.0" xml:lang="en-US">
+  <compounddef id="classcom_1_1valarmorghulis_1_1music_1_1_user" kind="class" language="Java" prot="package">
+    <compoundname>com::valarmorghulis::music::User</compoundname>
+    <basecompoundref prot="public" virt="non-virtual">Serializable</basecompoundref>
+    <sectiondef kind="package-attrib">
+      <memberdef kind="variable" id="classcom_1_1valarmorghulis_1_1music_1_1_user_1acfbbc0a74d2deb00beb025c73edea93f" prot="package" static="no" mutable="no">
+        <type>String</type>
+        <definition>String com.valarmorghulis.music.User.username</definition>
+        <argsstring></argsstring>
+        <name>username</name>
+        <qualifiedname>com.valarmorghulis.music.User.username</qualifiedname>
+        <briefdescription>
+<para>The username of the user. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/LoginMenu.java" line="218" column="12" bodyfile="music-app/src/main/java/com/valarmorghulis/music/LoginMenu.java" bodystart="218" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classcom_1_1valarmorghulis_1_1music_1_1_user_1ad021341ee526f4c9f7a49311cc36abc6" prot="package" static="no" mutable="no">
+        <type>String</type>
+        <definition>String com.valarmorghulis.music.User.password</definition>
+        <argsstring></argsstring>
+        <name>password</name>
+        <qualifiedname>com.valarmorghulis.music.User.password</qualifiedname>
+        <briefdescription>
+<para>The password of the user. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/LoginMenu.java" line="223" column="12" bodyfile="music-app/src/main/java/com/valarmorghulis/music/LoginMenu.java" bodystart="223" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_user_1a5d9d5352b6016aedc28c942b66b3da63" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>com.valarmorghulis.music.User.User</definition>
+        <argsstring>(String username, String password)</argsstring>
+        <name>User</name>
+        <qualifiedname>com.valarmorghulis.music.User.User</qualifiedname>
+        <param>
+          <type>String</type>
+          <declname>username</declname>
+        </param>
+        <param>
+          <type>String</type>
+          <declname>password</declname>
+        </param>
+        <briefdescription>
+<para>Constructs a new <computeroutput><ref refid="_1a5d9d5352b6016aedc28c942b66b3da63" kindref="member">User</ref></computeroutput> with the specified username and password. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>username</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The username of the user. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>password</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The password of the user. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/LoginMenu.java" line="230" column="12" bodyfile="music-app/src/main/java/com/valarmorghulis/music/LoginMenu.java" bodystart="230" bodyend="233"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>Represents a user with a username and password. </para>
+    </briefdescription>
+    <detaileddescription>
+<para>This class implements <computeroutput><ref refid="" kindref="compound">Serializable</ref></computeroutput> to allow user objects to be serialized and saved to a file. </para>
+    </detaileddescription>
+    <inheritancegraph>
+      <node id="1">
+        <label>com.valarmorghulis.music.User</label>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>Serializable</label>
+      </node>
+    </inheritancegraph>
+    <collaborationgraph>
+      <node id="1">
+        <label>com.valarmorghulis.music.User</label>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>Serializable</label>
+      </node>
+    </collaborationgraph>
+    <location file="music-app/src/main/java/com/valarmorghulis/music/LoginMenu.java" line="214" column="1" bodyfile="music-app/src/main/java/com/valarmorghulis/music/LoginMenu.java" bodystart="214" bodyend="234"/>
+    <listofallmembers>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_user_1ad021341ee526f4c9f7a49311cc36abc6" prot="package" virt="non-virtual"><scope>com::valarmorghulis::music::User</scope><name>password</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_user_1a5d9d5352b6016aedc28c942b66b3da63" prot="public" virt="non-virtual"><scope>com::valarmorghulis::music::User</scope><name>User</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_user_1acfbbc0a74d2deb00beb025c73edea93f" prot="package" virt="non-virtual"><scope>com::valarmorghulis::music::User</scope><name>username</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

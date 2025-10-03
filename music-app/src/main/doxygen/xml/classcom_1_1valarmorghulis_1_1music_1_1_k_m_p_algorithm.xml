@@ -1,0 +1,96 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.12.0" xml:lang="en-US">
+  <compounddef id="classcom_1_1valarmorghulis_1_1music_1_1_k_m_p_algorithm" kind="class" language="Java" prot="public">
+    <compoundname>com::valarmorghulis::music::KMPAlgorithm</compoundname>
+    <sectiondef kind="private-func">
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_k_m_p_algorithm_1a519bc1d574cac8c452fef82e8fdb0e1c" prot="private" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>int[]</type>
+        <definition>int[] com.valarmorghulis.music.KMPAlgorithm.computeLPSArray</definition>
+        <argsstring>(String pattern)</argsstring>
+        <name>computeLPSArray</name>
+        <qualifiedname>com.valarmorghulis.music.KMPAlgorithm.computeLPSArray</qualifiedname>
+        <param>
+          <type>String</type>
+          <declname>pattern</declname>
+        </param>
+        <briefdescription>
+<para>Computes the Longest Prefix Suffix (LPS) array for the given pattern. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>The LPS array is used by the KMP algorithm to avoid unnecessary comparisons during the search process.</para>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>pattern</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The pattern for which to compute the LPS array. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>An array representing the LPS values for each character in the pattern. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/KMPAlgorithm.java" line="24" column="17" bodyfile="music-app/src/main/java/com/valarmorghulis/music/KMPAlgorithm.java" bodystart="24" bodyend="48"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_k_m_p_algorithm_1abac187a94ba13977b2280d22b7e7d65f" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>List&lt; Integer &gt;</type>
+        <definition>List&lt; Integer &gt; com.valarmorghulis.music.KMPAlgorithm.KMPSearch</definition>
+        <argsstring>(String text, String pattern)</argsstring>
+        <name>KMPSearch</name>
+        <qualifiedname>com.valarmorghulis.music.KMPAlgorithm.KMPSearch</qualifiedname>
+        <param>
+          <type>String</type>
+          <declname>text</declname>
+        </param>
+        <param>
+          <type>String</type>
+          <declname>pattern</declname>
+        </param>
+        <briefdescription>
+<para>Performs the KMP search algorithm to find occurrences of a pattern in a text. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>text</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The text in which to search for the pattern. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>pattern</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The pattern to search for. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>A list of starting indices where the pattern is found in the text. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/KMPAlgorithm.java" line="57" column="17" bodyfile="music-app/src/main/java/com/valarmorghulis/music/KMPAlgorithm.java" bodystart="57" bodyend="90"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>Implements the Knuth-Morris-Pratt (KMP) algorithm for substring search. </para>
+    </briefdescription>
+    <detaileddescription>
+<para>The KMP algorithm efficiently searches for all occurrences of a pattern within a given text using a precomputed Longest Prefix Suffix (LPS) table. </para>
+    </detaileddescription>
+    <location file="music-app/src/main/java/com/valarmorghulis/music/KMPAlgorithm.java" line="13" column="7" bodyfile="music-app/src/main/java/com/valarmorghulis/music/KMPAlgorithm.java" bodystart="13" bodyend="91"/>
+    <listofallmembers>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_k_m_p_algorithm_1a519bc1d574cac8c452fef82e8fdb0e1c" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::KMPAlgorithm</scope><name>computeLPSArray</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_k_m_p_algorithm_1abac187a94ba13977b2280d22b7e7d65f" prot="public" virt="non-virtual"><scope>com::valarmorghulis::music::KMPAlgorithm</scope><name>KMPSearch</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

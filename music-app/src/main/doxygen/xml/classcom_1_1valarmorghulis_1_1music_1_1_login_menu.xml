@@ -1,0 +1,291 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.12.0" xml:lang="en-US">
+  <compounddef id="classcom_1_1valarmorghulis_1_1music_1_1_login_menu" kind="class" language="Java" prot="public">
+    <compoundname>com::valarmorghulis::music::LoginMenu</compoundname>
+    <basecompoundref prot="public" virt="non-virtual">JFrame</basecompoundref>
+    <sectiondef kind="private-static-attrib">
+      <memberdef kind="variable" id="classcom_1_1valarmorghulis_1_1music_1_1_login_menu_1a7ff7e255967b13a4257d91ba2e96837e" prot="private" static="yes" mutable="no">
+        <type>final String</type>
+        <definition>final String com.valarmorghulis.music.LoginMenu.USER_FILE</definition>
+        <argsstring></argsstring>
+        <name>USER_FILE</name>
+        <qualifiedname>com.valarmorghulis.music.LoginMenu.USER_FILE</qualifiedname>
+        <initializer>= &quot;UserInfo.bin&quot;</initializer>
+        <briefdescription>
+<para>The file path where user information is stored. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/LoginMenu.java" line="22" column="33" bodyfile="music-app/src/main/java/com/valarmorghulis/music/LoginMenu.java" bodystart="22" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classcom_1_1valarmorghulis_1_1music_1_1_login_menu_1aa0390e93f1343111efdbe14ce4a37478" prot="private" static="yes" mutable="no">
+        <type>final String</type>
+        <definition>final String com.valarmorghulis.music.LoginMenu.ADMIN_USERNAME</definition>
+        <argsstring></argsstring>
+        <name>ADMIN_USERNAME</name>
+        <qualifiedname>com.valarmorghulis.music.LoginMenu.ADMIN_USERNAME</qualifiedname>
+        <initializer>= &quot;admin&quot;</initializer>
+        <briefdescription>
+<para>The predefined admin username. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/LoginMenu.java" line="27" column="33" bodyfile="music-app/src/main/java/com/valarmorghulis/music/LoginMenu.java" bodystart="27" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classcom_1_1valarmorghulis_1_1music_1_1_login_menu_1a076ba403506599fe358240e3a1e0494a" prot="private" static="yes" mutable="no">
+        <type>final String</type>
+        <definition>final String com.valarmorghulis.music.LoginMenu.ADMIN_PASSWORD</definition>
+        <argsstring></argsstring>
+        <name>ADMIN_PASSWORD</name>
+        <qualifiedname>com.valarmorghulis.music.LoginMenu.ADMIN_PASSWORD</qualifiedname>
+        <initializer>= &quot;1234&quot;</initializer>
+        <briefdescription>
+<para>The predefined admin password. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/LoginMenu.java" line="32" column="33" bodyfile="music-app/src/main/java/com/valarmorghulis/music/LoginMenu.java" bodystart="32" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-static-func">
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_login_menu_1a9b6ee7f341d8ac7076489439c456bd97" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>static void com.valarmorghulis.music.LoginMenu.main</definition>
+        <argsstring>(String[] args)</argsstring>
+        <name>main</name>
+        <qualifiedname>com.valarmorghulis.music.LoginMenu.main</qualifiedname>
+        <param>
+          <type>String[]</type>
+          <declname>args</declname>
+        </param>
+        <briefdescription>
+<para>The entry point of the application. Initializes the <ref refid="classcom_1_1valarmorghulis_1_1music_1_1_login_menu" kindref="compound">LoginMenu</ref>. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>args</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Command-line arguments (not used). </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/LoginMenu.java" line="38" column="24" bodyfile="music-app/src/main/java/com/valarmorghulis/music/LoginMenu.java" bodystart="38" bodyend="40"/>
+        <references refid="classcom_1_1valarmorghulis_1_1music_1_1_login_menu_1ac51e9cf1d9a577c2dced9be7285e0d14" compoundref="_login_menu_8java" startline="45" endline="92">com.valarmorghulis.music.LoginMenu.LoginMenu</references>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_login_menu_1ac51e9cf1d9a577c2dced9be7285e0d14" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>com.valarmorghulis.music.LoginMenu.LoginMenu</definition>
+        <argsstring>()</argsstring>
+        <name>LoginMenu</name>
+        <qualifiedname>com.valarmorghulis.music.LoginMenu.LoginMenu</qualifiedname>
+        <briefdescription>
+<para>Constructs the <ref refid="classcom_1_1valarmorghulis_1_1music_1_1_login_menu" kindref="compound">LoginMenu</ref> GUI. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/LoginMenu.java" line="45" column="12" bodyfile="music-app/src/main/java/com/valarmorghulis/music/LoginMenu.java" bodystart="45" bodyend="92"/>
+        <referencedby refid="classcom_1_1valarmorghulis_1_1music_1_1_login_menu_1a9b6ee7f341d8ac7076489439c456bd97" compoundref="_login_menu_8java" startline="38" endline="40">com.valarmorghulis.music.LoginMenu.main</referencedby>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-func">
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_login_menu_1a3017efb1ba5bf0543ecccdb47b9f5d10" prot="private" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void com.valarmorghulis.music.LoginMenu.login</definition>
+        <argsstring>()</argsstring>
+        <name>login</name>
+        <qualifiedname>com.valarmorghulis.music.LoginMenu.login</qualifiedname>
+        <briefdescription>
+<para>Handles the user login process. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>Prompts the user for username and password, validates the credentials, and navigates to the post-login menu upon successful authentication. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/LoginMenu.java" line="98" column="18" bodyfile="music-app/src/main/java/com/valarmorghulis/music/LoginMenu.java" bodystart="98" bodyend="116"/>
+      </memberdef>
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_login_menu_1a79af897b284432bc954ed305d01488fb" prot="private" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void com.valarmorghulis.music.LoginMenu.register</definition>
+        <argsstring>()</argsstring>
+        <name>register</name>
+        <qualifiedname>com.valarmorghulis.music.LoginMenu.register</qualifiedname>
+        <briefdescription>
+<para>Handles the user registration process. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>Prompts the user for a new username and password, validates the input, and saves the new user information if valid. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/LoginMenu.java" line="122" column="18" bodyfile="music-app/src/main/java/com/valarmorghulis/music/LoginMenu.java" bodystart="122" bodyend="136"/>
+      </memberdef>
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_login_menu_1a86091d771ce7f69953ab372edcec076c" prot="private" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void com.valarmorghulis.music.LoginMenu.adminLogin</definition>
+        <argsstring>()</argsstring>
+        <name>adminLogin</name>
+        <qualifiedname>com.valarmorghulis.music.LoginMenu.adminLogin</qualifiedname>
+        <briefdescription>
+<para>Handles the admin login process. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>Prompts the admin for username and password, validates the credentials, and navigates to the admin menu upon successful authentication. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/LoginMenu.java" line="142" column="18" bodyfile="music-app/src/main/java/com/valarmorghulis/music/LoginMenu.java" bodystart="142" bodyend="159"/>
+      </memberdef>
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_login_menu_1a7e1ee0ac157efa7327f2c55e2ab32b6e" prot="private" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>boolean</type>
+        <definition>boolean com.valarmorghulis.music.LoginMenu.saveUser</definition>
+        <argsstring>(User user)</argsstring>
+        <name>saveUser</name>
+        <qualifiedname>com.valarmorghulis.music.LoginMenu.saveUser</qualifiedname>
+        <param>
+          <type>User</type>
+          <declname>user</declname>
+        </param>
+        <briefdescription>
+<para>Saves a new user to the user information file. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>user</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The <computeroutput><ref refid="" kindref="compound">User</ref></computeroutput> object containing the username and password. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para><javadoccode>true</javadoccode> if the user was saved successfully; <javadoccode>false</javadoccode> otherwise. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/LoginMenu.java" line="166" column="21" bodyfile="music-app/src/main/java/com/valarmorghulis/music/LoginMenu.java" bodystart="166" bodyend="178"/>
+      </memberdef>
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_login_menu_1a058f35e595fa72dd2841d9b7fb1c0da7" prot="private" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>boolean</type>
+        <definition>boolean com.valarmorghulis.music.LoginMenu.checkUser</definition>
+        <argsstring>(String username, String password)</argsstring>
+        <name>checkUser</name>
+        <qualifiedname>com.valarmorghulis.music.LoginMenu.checkUser</qualifiedname>
+        <param>
+          <type>String</type>
+          <declname>username</declname>
+        </param>
+        <param>
+          <type>String</type>
+          <declname>password</declname>
+        </param>
+        <briefdescription>
+<para>Checks if the provided username and password match an existing user. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>username</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The username to validate. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>password</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The password to validate. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para><javadoccode>true</javadoccode> if the credentials are valid; <javadoccode>false</javadoccode> otherwise. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/LoginMenu.java" line="186" column="21" bodyfile="music-app/src/main/java/com/valarmorghulis/music/LoginMenu.java" bodystart="186" bodyend="194"/>
+      </memberdef>
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_login_menu_1a992c79c8e0a02b3128e78f748664075c" prot="private" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>ArrayList&lt; User &gt;</type>
+        <definition>ArrayList&lt; User &gt; com.valarmorghulis.music.LoginMenu.loadUsers</definition>
+        <argsstring>()</argsstring>
+        <name>loadUsers</name>
+        <qualifiedname>com.valarmorghulis.music.LoginMenu.loadUsers</qualifiedname>
+        <briefdescription>
+<para>Loads the list of users from the user information file. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para>An <computeroutput><ref refid="" kindref="compound">ArrayList</ref></computeroutput> of <computeroutput><ref refid="" kindref="compound">User</ref></computeroutput> objects. Returns an empty list if the file does not exist or an error occurs. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/LoginMenu.java" line="200" column="23" bodyfile="music-app/src/main/java/com/valarmorghulis/music/LoginMenu.java" bodystart="200" bodyend="206"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>Provides a graphical user interface for user login, registration, and admin access. </para>
+    </briefdescription>
+    <detaileddescription>
+<para>This class extends <computeroutput><ref refid="" kindref="compound">JFrame</ref></computeroutput> and allows users to log in with existing credentials, register new accounts, or access the admin panel. It handles user data storage and retrieval using serialization. </para>
+    </detaileddescription>
+    <inheritancegraph>
+      <node id="1">
+        <label>com.valarmorghulis.music.LoginMenu</label>
+        <link refid="classcom_1_1valarmorghulis_1_1music_1_1_login_menu"/>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>JFrame</label>
+      </node>
+    </inheritancegraph>
+    <collaborationgraph>
+      <node id="1">
+        <label>com.valarmorghulis.music.LoginMenu</label>
+        <link refid="classcom_1_1valarmorghulis_1_1music_1_1_login_menu"/>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>JFrame</label>
+      </node>
+    </collaborationgraph>
+    <location file="music-app/src/main/java/com/valarmorghulis/music/LoginMenu.java" line="18" column="7" bodyfile="music-app/src/main/java/com/valarmorghulis/music/LoginMenu.java" bodystart="18" bodyend="207"/>
+    <listofallmembers>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_login_menu_1a076ba403506599fe358240e3a1e0494a" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::LoginMenu</scope><name>ADMIN_PASSWORD</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_login_menu_1aa0390e93f1343111efdbe14ce4a37478" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::LoginMenu</scope><name>ADMIN_USERNAME</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_login_menu_1a86091d771ce7f69953ab372edcec076c" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::LoginMenu</scope><name>adminLogin</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_login_menu_1a058f35e595fa72dd2841d9b7fb1c0da7" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::LoginMenu</scope><name>checkUser</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_login_menu_1a992c79c8e0a02b3128e78f748664075c" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::LoginMenu</scope><name>loadUsers</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_login_menu_1a3017efb1ba5bf0543ecccdb47b9f5d10" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::LoginMenu</scope><name>login</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_login_menu_1ac51e9cf1d9a577c2dced9be7285e0d14" prot="public" virt="non-virtual"><scope>com::valarmorghulis::music::LoginMenu</scope><name>LoginMenu</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_login_menu_1a9b6ee7f341d8ac7076489439c456bd97" prot="public" virt="non-virtual"><scope>com::valarmorghulis::music::LoginMenu</scope><name>main</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_login_menu_1a79af897b284432bc954ed305d01488fb" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::LoginMenu</scope><name>register</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_login_menu_1a7e1ee0ac157efa7327f2c55e2ab32b6e" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::LoginMenu</scope><name>saveUser</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_login_menu_1a7ff7e255967b13a4257d91ba2e96837e" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::LoginMenu</scope><name>USER_FILE</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

@@ -1,0 +1,408 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.12.0" xml:lang="en-US">
+  <compounddef id="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager" kind="class" language="Java" prot="public">
+    <compoundname>com::valarmorghulis::music::ArtistManager</compoundname>
+    <sectiondef kind="private-static-attrib">
+      <memberdef kind="variable" id="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_1a771c0410b611d195b96d71c2316a3e2d" prot="private" static="yes" mutable="no">
+        <type>final String</type>
+        <definition>final String com.valarmorghulis.music.ArtistManager.ARTIST_FILE</definition>
+        <argsstring></argsstring>
+        <name>ARTIST_FILE</name>
+        <qualifiedname>com.valarmorghulis.music.ArtistManager.ARTIST_FILE</qualifiedname>
+        <initializer>= &quot;Artists.bin&quot;</initializer>
+        <briefdescription>
+<para>The file path where artist data is stored. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/ArtistManager.java" line="18" column="33" bodyfile="music-app/src/main/java/com/valarmorghulis/music/ArtistManager.java" bodystart="18" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_1a4b0149b9791d60e2095339ae75d41cb8" prot="private" static="no" mutable="no">
+        <type><ref refid="classcom_1_1valarmorghulis_1_1music_1_1_hash_table" kindref="compound">HashTable</ref>&lt; String, <ref refid="classcom_1_1valarmorghulis_1_1music_1_1_artist" kindref="compound">Artist</ref> &gt;</type>
+        <definition>HashTable&lt;String, Artist&gt; com.valarmorghulis.music.ArtistManager.artistTable</definition>
+        <argsstring></argsstring>
+        <name>artistTable</name>
+        <qualifiedname>com.valarmorghulis.music.ArtistManager.artistTable</qualifiedname>
+        <briefdescription>
+<para>Hash table to store artists with their names as keys. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/ArtistManager.java" line="23" column="23" bodyfile="music-app/src/main/java/com/valarmorghulis/music/ArtistManager.java" bodystart="23" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_1a43b9002794b0597ea77f9c1e5670babb" prot="private" static="no" mutable="no">
+        <type>int</type>
+        <definition>int com.valarmorghulis.music.ArtistManager.tableSize</definition>
+        <argsstring></argsstring>
+        <name>tableSize</name>
+        <qualifiedname>com.valarmorghulis.music.ArtistManager.tableSize</qualifiedname>
+        <initializer>= 100</initializer>
+        <briefdescription>
+<para>The initial size of the hash table. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/ArtistManager.java" line="28" column="17" bodyfile="music-app/src/main/java/com/valarmorghulis/music/ArtistManager.java" bodystart="28" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_1a77da4ce0639384538395c9912ec67f1d" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>com.valarmorghulis.music.ArtistManager.ArtistManager</definition>
+        <argsstring>()</argsstring>
+        <name>ArtistManager</name>
+        <qualifiedname>com.valarmorghulis.music.ArtistManager.ArtistManager</qualifiedname>
+        <briefdescription>
+<para>Constructor for the <ref refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager" kindref="compound">ArtistManager</ref> class. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>Initializes the artist table by loading existing artists from the storage file. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/ArtistManager.java" line="35" column="12" bodyfile="music-app/src/main/java/com/valarmorghulis/music/ArtistManager.java" bodystart="35" bodyend="37"/>
+        <references refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_1a414676edb6aece454521da2f6933edef" compoundref="_artist_manager_8java" startline="49" endline="65">com.valarmorghulis.music.ArtistManager.loadArtists</references>
+      </memberdef>
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_1ab79f4c8806bcb5f2518f527c0ec91a42" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>boolean</type>
+        <definition>boolean com.valarmorghulis.music.ArtistManager.addArtist</definition>
+        <argsstring>(String artistName)</argsstring>
+        <name>addArtist</name>
+        <qualifiedname>com.valarmorghulis.music.ArtistManager.addArtist</qualifiedname>
+        <param>
+          <type>String</type>
+          <declname>artistName</declname>
+        </param>
+        <briefdescription>
+<para>Adds a new artist to the manager. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>artistName</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The name of the artist to add. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>True if the artist was added successfully, false otherwise.</para>
+</simplesect>
+This method trims the artist name, checks for validity and uniqueness, and then adds the artist to the hash table. It also saves the updated table to persistent storage. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/ArtistManager.java" line="91" column="20" bodyfile="music-app/src/main/java/com/valarmorghulis/music/ArtistManager.java" bodystart="91" bodyend="99"/>
+        <references refid="classcom_1_1valarmorghulis_1_1music_1_1_hash_table_1a77c0de6adb803c49ab2f5965ad462f96" compoundref="_hash_table_8java" startline="123" endline="132">com.valarmorghulis.music.HashTable&lt; K, V &gt;.get</references>
+        <references refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_1aa482d33795c4a0794ac7b16a40ae97c0" compoundref="_artist_8java" startline="42" endline="44">com.valarmorghulis.music.Artist.getArtistName</references>
+        <references refid="classcom_1_1valarmorghulis_1_1music_1_1_hash_table_1a1dffd5f8847fc809c3d8509cee99fed0" compoundref="_hash_table_8java" startline="100" endline="115">com.valarmorghulis.music.HashTable&lt; K, V &gt;.put</references>
+        <references refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_1a21a7c907d178d4232b94610f9ef600d3" compoundref="_artist_manager_8java" startline="73" endline="79">com.valarmorghulis.music.ArtistManager.saveArtists</references>
+      </memberdef>
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_1aa5e6470919f0043d2df7371397e73874" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>boolean</type>
+        <definition>boolean com.valarmorghulis.music.ArtistManager.removeArtist</definition>
+        <argsstring>(String artistName)</argsstring>
+        <name>removeArtist</name>
+        <qualifiedname>com.valarmorghulis.music.ArtistManager.removeArtist</qualifiedname>
+        <param>
+          <type>String</type>
+          <declname>artistName</declname>
+        </param>
+        <briefdescription>
+<para>Removes an existing artist from the manager. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>artistName</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The name of the artist to remove. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>True if the artist was removed successfully, false otherwise.</para>
+</simplesect>
+This method retrieves the artist from the hash table, removes all collaborations associated with the artist, and then removes the artist from the hash table. It also saves the updated table to persistent storage. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/ArtistManager.java" line="111" column="20" bodyfile="music-app/src/main/java/com/valarmorghulis/music/ArtistManager.java" bodystart="111" bodyend="123"/>
+        <references refid="classcom_1_1valarmorghulis_1_1music_1_1_hash_table_1a77c0de6adb803c49ab2f5965ad462f96" compoundref="_hash_table_8java" startline="123" endline="132">com.valarmorghulis.music.HashTable&lt; K, V &gt;.get</references>
+        <references refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_1a039597d60e8f7ee520210bfe291fb4a6" compoundref="_artist_8java" startline="60" endline="62">com.valarmorghulis.music.Artist.getCollaborations</references>
+        <references refid="classcom_1_1valarmorghulis_1_1music_1_1_hash_table_1a9a4cedb8519f3f2543082e6081ab1bb2" compoundref="_hash_table_8java" startline="140" endline="151">com.valarmorghulis.music.HashTable&lt; K, V &gt;.remove</references>
+        <references refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_1a21a7c907d178d4232b94610f9ef600d3" compoundref="_artist_manager_8java" startline="73" endline="79">com.valarmorghulis.music.ArtistManager.saveArtists</references>
+      </memberdef>
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_1a6cc49e79d2857a089539ecccd49e6bdb" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>boolean</type>
+        <definition>boolean com.valarmorghulis.music.ArtistManager.updateArtist</definition>
+        <argsstring>(String oldName, String newName)</argsstring>
+        <name>updateArtist</name>
+        <qualifiedname>com.valarmorghulis.music.ArtistManager.updateArtist</qualifiedname>
+        <param>
+          <type>String</type>
+          <declname>oldName</declname>
+        </param>
+        <param>
+          <type>String</type>
+          <declname>newName</declname>
+        </param>
+        <briefdescription>
+<para>Updates the name of an existing artist. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>oldName</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The current name of the artist. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>newName</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The new name to assign to the artist. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>True if the artist was updated successfully, false otherwise.</para>
+</simplesect>
+This method ensures that the new name is valid and not already taken. It then updates the artist&apos;s name in the hash table and saves the changes. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/ArtistManager.java" line="135" column="20" bodyfile="music-app/src/main/java/com/valarmorghulis/music/ArtistManager.java" bodystart="135" bodyend="153"/>
+        <references refid="classcom_1_1valarmorghulis_1_1music_1_1_hash_table_1a77c0de6adb803c49ab2f5965ad462f96" compoundref="_hash_table_8java" startline="123" endline="132">com.valarmorghulis.music.HashTable&lt; K, V &gt;.get</references>
+        <references refid="classcom_1_1valarmorghulis_1_1music_1_1_hash_table_1a1dffd5f8847fc809c3d8509cee99fed0" compoundref="_hash_table_8java" startline="100" endline="115">com.valarmorghulis.music.HashTable&lt; K, V &gt;.put</references>
+        <references refid="classcom_1_1valarmorghulis_1_1music_1_1_hash_table_1a9a4cedb8519f3f2543082e6081ab1bb2" compoundref="_hash_table_8java" startline="140" endline="151">com.valarmorghulis.music.HashTable&lt; K, V &gt;.remove</references>
+        <references refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_1a21a7c907d178d4232b94610f9ef600d3" compoundref="_artist_manager_8java" startline="73" endline="79">com.valarmorghulis.music.ArtistManager.saveArtists</references>
+        <references refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_1a5ebc9b702a5fdf7ef017fc3239b0bf5a" compoundref="_artist_8java" startline="51" endline="53">com.valarmorghulis.music.Artist.setArtistName</references>
+      </memberdef>
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_1a741cbd63a9990017d296e99479eaa886" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>boolean</type>
+        <definition>boolean com.valarmorghulis.music.ArtistManager.addCollaboration</definition>
+        <argsstring>(String artistName1, String artistName2)</argsstring>
+        <name>addCollaboration</name>
+        <qualifiedname>com.valarmorghulis.music.ArtistManager.addCollaboration</qualifiedname>
+        <param>
+          <type>String</type>
+          <declname>artistName1</declname>
+        </param>
+        <param>
+          <type>String</type>
+          <declname>artistName2</declname>
+        </param>
+        <briefdescription>
+<para>Adds a collaboration between two artists. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>artistName1</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The name of the first artist. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>artistName2</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The name of the second artist. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>True if the collaboration was added successfully, false otherwise.</para>
+</simplesect>
+This method ensures that both artists exist and are not the same. It then establishes a mutual collaboration between the two artists and saves the changes. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/ArtistManager.java" line="165" column="20" bodyfile="music-app/src/main/java/com/valarmorghulis/music/ArtistManager.java" bodystart="165" bodyend="174"/>
+        <references refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_1ac9d8247f0695f35a1ee3c48e0795f975" compoundref="_artist_8java" startline="72" endline="77">com.valarmorghulis.music.Artist.addCollaboration</references>
+        <references refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_1a04da30a6c10111754501ab35f8c8a103" compoundref="_artist_8java" startline="110" endline="117">com.valarmorghulis.music.Artist.equals</references>
+        <references refid="classcom_1_1valarmorghulis_1_1music_1_1_hash_table_1a77c0de6adb803c49ab2f5965ad462f96" compoundref="_hash_table_8java" startline="123" endline="132">com.valarmorghulis.music.HashTable&lt; K, V &gt;.get</references>
+        <references refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_1a21a7c907d178d4232b94610f9ef600d3" compoundref="_artist_manager_8java" startline="73" endline="79">com.valarmorghulis.music.ArtistManager.saveArtists</references>
+      </memberdef>
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_1aceb49ce68824e74100bc6fac6d0dbe79" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>boolean</type>
+        <definition>boolean com.valarmorghulis.music.ArtistManager.removeCollaboration</definition>
+        <argsstring>(String artistName1, String artistName2)</argsstring>
+        <name>removeCollaboration</name>
+        <qualifiedname>com.valarmorghulis.music.ArtistManager.removeCollaboration</qualifiedname>
+        <param>
+          <type>String</type>
+          <declname>artistName1</declname>
+        </param>
+        <param>
+          <type>String</type>
+          <declname>artistName2</declname>
+        </param>
+        <briefdescription>
+<para>Removes a collaboration between two artists. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>artistName1</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The name of the first artist. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>artistName2</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The name of the second artist. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>True if the collaboration was removed successfully, false otherwise.</para>
+</simplesect>
+This method ensures that both artists exist and that a collaboration between them exists. It then removes the mutual collaboration and saves the changes. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/ArtistManager.java" line="186" column="20" bodyfile="music-app/src/main/java/com/valarmorghulis/music/ArtistManager.java" bodystart="186" bodyend="195"/>
+        <references refid="classcom_1_1valarmorghulis_1_1music_1_1_hash_table_1a77c0de6adb803c49ab2f5965ad462f96" compoundref="_hash_table_8java" startline="123" endline="132">com.valarmorghulis.music.HashTable&lt; K, V &gt;.get</references>
+        <references refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_1a039597d60e8f7ee520210bfe291fb4a6" compoundref="_artist_8java" startline="60" endline="62">com.valarmorghulis.music.Artist.getCollaborations</references>
+        <references refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_1aa1e2a7ee80ccb0bfd6929e5c35f01e64" compoundref="_artist_8java" startline="86" endline="91">com.valarmorghulis.music.Artist.removeCollaboration</references>
+        <references refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_1a21a7c907d178d4232b94610f9ef600d3" compoundref="_artist_manager_8java" startline="73" endline="79">com.valarmorghulis.music.ArtistManager.saveArtists</references>
+      </memberdef>
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_1a0de26d0002b879f38c3d2d7fa4cea3fd" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>Collection&lt; <ref refid="classcom_1_1valarmorghulis_1_1music_1_1_artist" kindref="compound">Artist</ref> &gt;</type>
+        <definition>Collection&lt; Artist &gt; com.valarmorghulis.music.ArtistManager.getAllArtists</definition>
+        <argsstring>()</argsstring>
+        <name>getAllArtists</name>
+        <qualifiedname>com.valarmorghulis.music.ArtistManager.getAllArtists</qualifiedname>
+        <briefdescription>
+<para>Retrieves all artists managed by the <ref refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager" kindref="compound">ArtistManager</ref>. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para>A collection of all artists.</para>
+</simplesect>
+This method returns all the artist objects stored in the hash table. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/ArtistManager.java" line="204" column="23" bodyfile="music-app/src/main/java/com/valarmorghulis/music/ArtistManager.java" bodystart="204" bodyend="206"/>
+        <references refid="classcom_1_1valarmorghulis_1_1music_1_1_hash_table_1adeca40c03d74b51c19ff51d1a61825dd" compoundref="_hash_table_8java" startline="196" endline="204">com.valarmorghulis.music.HashTable&lt; K, V &gt;.values</references>
+        <referencedby refid="classcom_1_1valarmorghulis_1_1music_1_1_graph_traversal_1a01825a792fa50190e118d7e1dd9c9387" compoundref="_graph_traversal_8java" startline="191" endline="220">com.valarmorghulis.music.GraphTraversal.findConnectedComponents</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_1a9ae562f500df0816598a45216714ec27" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type><ref refid="classcom_1_1valarmorghulis_1_1music_1_1_artist" kindref="compound">Artist</ref></type>
+        <definition>Artist com.valarmorghulis.music.ArtistManager.getArtist</definition>
+        <argsstring>(String artistName)</argsstring>
+        <name>getArtist</name>
+        <qualifiedname>com.valarmorghulis.music.ArtistManager.getArtist</qualifiedname>
+        <param>
+          <type>String</type>
+          <declname>artistName</declname>
+        </param>
+        <briefdescription>
+<para>Retrieves a specific artist by name. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>artistName</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The name of the artist to retrieve. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>The <ref refid="classcom_1_1valarmorghulis_1_1music_1_1_artist" kindref="compound">Artist</ref> object if found, or null otherwise.</para>
+</simplesect>
+This method searches the hash table for an artist with the specified name. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/ArtistManager.java" line="216" column="19" bodyfile="music-app/src/main/java/com/valarmorghulis/music/ArtistManager.java" bodystart="216" bodyend="218"/>
+        <references refid="classcom_1_1valarmorghulis_1_1music_1_1_hash_table_1a77c0de6adb803c49ab2f5965ad462f96" compoundref="_hash_table_8java" startline="123" endline="132">com.valarmorghulis.music.HashTable&lt; K, V &gt;.get</references>
+        <referencedby refid="classcom_1_1valarmorghulis_1_1music_1_1_graph_traversal_1acebd9df9c79603badcb85245f9c75bf5" compoundref="_graph_traversal_8java" startline="35" endline="70">com.valarmorghulis.music.GraphTraversal.bfs</referencedby>
+        <referencedby refid="classcom_1_1valarmorghulis_1_1music_1_1_graph_traversal_1a432a7506cac0b6d21f9a2d28efe24b33" compoundref="_graph_traversal_8java" startline="122" endline="149">com.valarmorghulis.music.GraphTraversal.bfsTraversal</referencedby>
+        <referencedby refid="classcom_1_1valarmorghulis_1_1music_1_1_graph_traversal_1aed79f18685f5740a1428fad0b699fa27" compoundref="_graph_traversal_8java" startline="79" endline="114">com.valarmorghulis.music.GraphTraversal.dfs</referencedby>
+        <referencedby refid="classcom_1_1valarmorghulis_1_1music_1_1_graph_traversal_1a0af37dc649233854ba1f0863fbd55414" compoundref="_graph_traversal_8java" startline="157" endline="184">com.valarmorghulis.music.GraphTraversal.dfsTraversal</referencedby>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="protected-func">
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_1a414676edb6aece454521da2f6933edef" prot="protected" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type><ref refid="classcom_1_1valarmorghulis_1_1music_1_1_hash_table" kindref="compound">HashTable</ref>&lt; String, <ref refid="classcom_1_1valarmorghulis_1_1music_1_1_artist" kindref="compound">Artist</ref> &gt;</type>
+        <definition>HashTable&lt; String, Artist &gt; com.valarmorghulis.music.ArtistManager.loadArtists</definition>
+        <argsstring>()</argsstring>
+        <name>loadArtists</name>
+        <qualifiedname>com.valarmorghulis.music.ArtistManager.loadArtists</qualifiedname>
+        <briefdescription>
+<para>Loads artists from the storage file into the hash table. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para>A hash table containing all loaded artists.</para>
+</simplesect>
+This method attempts to read the artist data from a binary file. If the file does not exist or an error occurs during reading, a new empty hash table is created. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/ArtistManager.java" line="49" column="25" bodyfile="music-app/src/main/java/com/valarmorghulis/music/ArtistManager.java" bodystart="49" bodyend="65"/>
+        <referencedby refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_1a77da4ce0639384538395c9912ec67f1d" compoundref="_artist_manager_8java" startline="35" endline="37">com.valarmorghulis.music.ArtistManager.ArtistManager</referencedby>
+      </memberdef>
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_1a21a7c907d178d4232b94610f9ef600d3" prot="protected" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void com.valarmorghulis.music.ArtistManager.saveArtists</definition>
+        <argsstring>()</argsstring>
+        <name>saveArtists</name>
+        <qualifiedname>com.valarmorghulis.music.ArtistManager.saveArtists</qualifiedname>
+        <briefdescription>
+<para>Saves the current state of artists to the storage file. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This method serializes the hash table containing all artists and writes it to a binary file for persistent storage. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/ArtistManager.java" line="73" column="20" bodyfile="music-app/src/main/java/com/valarmorghulis/music/ArtistManager.java" bodystart="73" bodyend="79"/>
+        <referencedby refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_1ab79f4c8806bcb5f2518f527c0ec91a42" compoundref="_artist_manager_8java" startline="91" endline="99">com.valarmorghulis.music.ArtistManager.addArtist</referencedby>
+        <referencedby refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_1a741cbd63a9990017d296e99479eaa886" compoundref="_artist_manager_8java" startline="165" endline="174">com.valarmorghulis.music.ArtistManager.addCollaboration</referencedby>
+        <referencedby refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_1aa5e6470919f0043d2df7371397e73874" compoundref="_artist_manager_8java" startline="111" endline="123">com.valarmorghulis.music.ArtistManager.removeArtist</referencedby>
+        <referencedby refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_1aceb49ce68824e74100bc6fac6d0dbe79" compoundref="_artist_manager_8java" startline="186" endline="195">com.valarmorghulis.music.ArtistManager.removeCollaboration</referencedby>
+        <referencedby refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_1a6cc49e79d2857a089539ecccd49e6bdb" compoundref="_artist_manager_8java" startline="135" endline="153">com.valarmorghulis.music.ArtistManager.updateArtist</referencedby>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>Manages artists within the music application. </para>
+    </briefdescription>
+    <detaileddescription>
+<para>This class handles operations related to artists, including adding, removing, updating artists, and managing collaborations between artists. It utilizes a hash table for efficient storage and retrieval of artist data. </para>
+    </detaileddescription>
+    <location file="music-app/src/main/java/com/valarmorghulis/music/ArtistManager.java" line="14" column="7" bodyfile="music-app/src/main/java/com/valarmorghulis/music/ArtistManager.java" bodystart="14" bodyend="219"/>
+    <listofallmembers>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_1ab79f4c8806bcb5f2518f527c0ec91a42" prot="public" virt="non-virtual"><scope>com::valarmorghulis::music::ArtistManager</scope><name>addArtist</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_1a741cbd63a9990017d296e99479eaa886" prot="public" virt="non-virtual"><scope>com::valarmorghulis::music::ArtistManager</scope><name>addCollaboration</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_1a771c0410b611d195b96d71c2316a3e2d" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::ArtistManager</scope><name>ARTIST_FILE</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_1a77da4ce0639384538395c9912ec67f1d" prot="public" virt="non-virtual"><scope>com::valarmorghulis::music::ArtistManager</scope><name>ArtistManager</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_1a4b0149b9791d60e2095339ae75d41cb8" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::ArtistManager</scope><name>artistTable</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_1a0de26d0002b879f38c3d2d7fa4cea3fd" prot="public" virt="non-virtual"><scope>com::valarmorghulis::music::ArtistManager</scope><name>getAllArtists</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_1a9ae562f500df0816598a45216714ec27" prot="public" virt="non-virtual"><scope>com::valarmorghulis::music::ArtistManager</scope><name>getArtist</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_1a414676edb6aece454521da2f6933edef" prot="protected" virt="non-virtual"><scope>com::valarmorghulis::music::ArtistManager</scope><name>loadArtists</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_1aa5e6470919f0043d2df7371397e73874" prot="public" virt="non-virtual"><scope>com::valarmorghulis::music::ArtistManager</scope><name>removeArtist</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_1aceb49ce68824e74100bc6fac6d0dbe79" prot="public" virt="non-virtual"><scope>com::valarmorghulis::music::ArtistManager</scope><name>removeCollaboration</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_1a21a7c907d178d4232b94610f9ef600d3" prot="protected" virt="non-virtual"><scope>com::valarmorghulis::music::ArtistManager</scope><name>saveArtists</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_1a43b9002794b0597ea77f9c1e5670babb" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::ArtistManager</scope><name>tableSize</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_1a6cc49e79d2857a089539ecccd49e6bdb" prot="public" virt="non-virtual"><scope>com::valarmorghulis::music::ArtistManager</scope><name>updateArtist</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

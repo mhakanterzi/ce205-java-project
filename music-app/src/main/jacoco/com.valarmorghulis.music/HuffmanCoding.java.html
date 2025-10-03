@@ -1,0 +1,288 @@
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"><html xmlns="http://www.w3.org/1999/xhtml" lang="en"><head><meta http-equiv="Content-Type" content="text/html;charset=UTF-8"/><link rel="stylesheet" href="../jacoco-resources/report.css" type="text/css"/><link rel="shortcut icon" href="../jacoco-resources/report.gif" type="image/gif"/><title>HuffmanCoding.java</title><link rel="stylesheet" href="../jacoco-resources/prettify.css" type="text/css"/><script type="text/javascript" src="../jacoco-resources/prettify.js"></script></head><body onload="window['PR_TAB_WIDTH']=4;prettyPrint()"><div class="breadcrumb" id="breadcrumb"><span class="info"><a href="../jacoco-sessions.html" class="el_session">Sessions</a></span><a href="../index.html" class="el_report">music-app</a> &gt; <a href="index.source.html" class="el_package">com.valarmorghulis.music</a> &gt; <span class="el_source">HuffmanCoding.java</span></div><h1>HuffmanCoding.java</h1><pre class="source lang-java linenums">package com.valarmorghulis.music;
+
+import java.io.*;
+import java.util.*;
+
+/**
+ * @class HuffmanCoding
+ * @brief Implements Huffman coding for data compression and decompression.
+ *
+ * @details This class provides methods to compress and decompress data using the Huffman coding algorithm.
+ * It builds a Huffman tree based on character frequencies and generates Huffman codes for efficient encoding.
+ */
+<span class="fc" id="L13">public class HuffmanCoding {</span>
+
+    /**
+     * @class Node
+     * @brief Represents a node in the Huffman tree.
+     *
+     * @details Each node can represent either a character with a specific frequency or
+     * an internal node that connects two child nodes.
+     */
+    private static class Node implements Comparable&lt;Node&gt;, Serializable {
+        private static final long serialVersionUID = 1L;
+
+        /** @brief The character represented by this node. */
+        char ch;
+
+        /** @brief The frequency of the character. */
+        int freq;
+
+        /** @brief Left child node. */
+        Node left;
+
+        /** @brief Right child node. */
+        Node right;
+
+        /**
+         * @brief Constructor for a leaf node.
+         * @param ch The character.
+         * @param freq The frequency of the character.
+         */
+        Node(char ch, int freq) {
+            this.ch = ch;
+            this.freq = freq;
+        }
+
+        /**
+         * @brief Constructor for an internal node.
+         * @param ch The character (null for internal nodes).
+         * @param freq The combined frequency of child nodes.
+         * @param left The left child node.
+         * @param right The right child node.
+         */
+        Node(char ch, int freq, Node left, Node right) {
+            this.ch = ch;
+            this.freq = freq;
+            this.left = left;
+            this.right = right;
+        }
+
+        /**
+         * @brief Compares two nodes based on their frequency.
+         * @param o The other node to compare.
+         * @return The difference in frequency.
+         */
+        @Override
+        public int compareTo(Node o) {
+            return this.freq - o.freq;
+        }
+
+        /**
+         * @brief Checks if the node is a leaf node.
+         * @return True if the node has no children, false otherwise.
+         */
+        public boolean isLeaf() {
+            return this.left == null &amp;&amp; this.right == null;
+        }
+    }
+
+    /** @brief The root of the Huffman tree. */
+    private Node root;
+
+    /** @brief Maps characters to their Huffman codes. */
+    private Map&lt;Character, String&gt; huffmanCodes;
+
+    /** @brief Maps Huffman codes back to their characters. */
+    private Map&lt;String, Character&gt; reverseCodes;
+
+    /**
+     * @brief Compresses the given string into a byte array using Huffman coding.
+     * @param data The string to compress.
+     * @return The compressed data as a byte array.
+     * @throws IOException If an I/O error occurs.
+     */
+    public byte[] compress(String data) throws IOException {
+<span class="fc bfc" id="L96" title="All 4 branches covered.">        if (data == null || data.isEmpty()) {</span>
+<span class="fc" id="L97">            return new byte[0];</span>
+        }
+
+        // 1. Build frequency map
+<span class="fc" id="L101">        Map&lt;Character, Integer&gt; freqMap = buildFrequencyMap(data);</span>
+
+        // 2. Build Huffman tree
+<span class="fc" id="L104">        buildHuffmanTree(freqMap);</span>
+
+        // 3. Generate Huffman codes
+<span class="fc" id="L107">        buildHuffmanCodes();</span>
+
+        // 4. Encode the data
+<span class="fc" id="L110">        StringBuilder encodedData = new StringBuilder();</span>
+<span class="fc bfc" id="L111" title="All 2 branches covered.">        for (char ch : data.toCharArray()) {</span>
+<span class="fc" id="L112">            encodedData.append(huffmanCodes.get(ch));</span>
+        }
+
+        // 5. Write compressed data
+<span class="fc" id="L116">        ByteArrayOutputStream baos = new ByteArrayOutputStream();</span>
+<span class="fc" id="L117">        DataOutputStream dos = new DataOutputStream(baos);</span>
+
+        // Write frequency map
+<span class="fc" id="L120">        dos.writeInt(freqMap.size());</span>
+<span class="fc bfc" id="L121" title="All 2 branches covered.">        for (Map.Entry&lt;Character, Integer&gt; entry : freqMap.entrySet()) {</span>
+<span class="fc" id="L122">            dos.writeChar(entry.getKey());</span>
+<span class="fc" id="L123">            dos.writeInt(entry.getValue());</span>
+<span class="fc" id="L124">        }</span>
+
+        // Write the length of encoded data
+<span class="fc" id="L127">        dos.writeInt(encodedData.length());</span>
+
+        // Write encoded data as bytes
+<span class="fc" id="L130">        writeBitStringAsBytes(encodedData.toString(), dos);</span>
+
+<span class="fc" id="L132">        dos.flush();</span>
+<span class="fc" id="L133">        return baos.toByteArray();</span>
+    }
+
+    /**
+     * @brief Decompresses the given byte array back into a string using Huffman coding.
+     * @param compressedData The compressed data as a byte array.
+     * @return The decompressed string.
+     * @throws IOException If an I/O error occurs.
+     */
+    public String decompress(byte[] compressedData) throws IOException {
+<span class="pc bpc" id="L143" title="1 of 4 branches missed.">        if (compressedData == null || compressedData.length == 0) {</span>
+<span class="fc" id="L144">            return &quot;&quot;;</span>
+        }
+
+<span class="fc" id="L147">        ByteArrayInputStream bais = new ByteArrayInputStream(compressedData);</span>
+<span class="fc" id="L148">        DataInputStream dis = new DataInputStream(bais);</span>
+
+        // Read frequency map
+<span class="fc" id="L151">        int distinctCharCount = dis.readInt();</span>
+<span class="fc" id="L152">        Map&lt;Character, Integer&gt; freqMap = new HashMap&lt;&gt;();</span>
+<span class="fc bfc" id="L153" title="All 2 branches covered.">        for (int i = 0; i &lt; distinctCharCount; i++) {</span>
+<span class="fc" id="L154">            char c = dis.readChar();</span>
+<span class="fc" id="L155">            int freq = dis.readInt();</span>
+<span class="fc" id="L156">            freqMap.put(c, freq);</span>
+        }
+
+        // Rebuild Huffman tree and codes
+<span class="fc" id="L160">        buildHuffmanTree(freqMap);</span>
+<span class="fc" id="L161">        buildHuffmanCodes();</span>
+
+        // Read encoded data length
+<span class="fc" id="L164">        int encodedLength = dis.readInt();</span>
+
+        // Read the bit string
+<span class="fc" id="L167">        StringBuilder allBits = readRemainingAsBitString(dis);</span>
+
+<span class="fc bfc" id="L169" title="All 2 branches covered.">        if (encodedLength &lt; allBits.length()) {</span>
+<span class="fc" id="L170">            allBits.setLength(encodedLength);</span>
+        }
+
+        // Decode the bit string
+<span class="fc" id="L174">        StringBuilder decodedData = new StringBuilder();</span>
+<span class="fc" id="L175">        StringBuilder currentCode = new StringBuilder();</span>
+
+<span class="fc bfc" id="L177" title="All 2 branches covered.">        for (int i = 0; i &lt; allBits.length(); i++) {</span>
+<span class="fc" id="L178">            currentCode.append(allBits.charAt(i));</span>
+<span class="fc bfc" id="L179" title="All 2 branches covered.">            if (reverseCodes.containsKey(currentCode.toString())) {</span>
+<span class="fc" id="L180">                decodedData.append(reverseCodes.get(currentCode.toString()));</span>
+<span class="fc" id="L181">                currentCode.setLength(0);</span>
+            }
+        }
+<span class="fc" id="L184">        return decodedData.toString();</span>
+    }
+
+    /**
+     * @brief Builds a frequency map from the given data.
+     * @param data The input string.
+     * @return A map of characters to their frequencies.
+     */
+    private Map&lt;Character, Integer&gt; buildFrequencyMap(String data) {
+<span class="fc" id="L193">        Map&lt;Character, Integer&gt; freqMap = new HashMap&lt;&gt;();</span>
+<span class="fc bfc" id="L194" title="All 2 branches covered.">        for (char c : data.toCharArray()) {</span>
+<span class="fc" id="L195">            freqMap.put(c, freqMap.getOrDefault(c, 0) + 1);</span>
+        }
+<span class="fc" id="L197">        return freqMap;</span>
+    }
+
+    /**
+     * @brief Builds a Huffman tree based on the given frequency map.
+     * @param freqMap A map of characters to their frequencies.
+     */
+    private void buildHuffmanTree(Map&lt;Character, Integer&gt; freqMap) {
+<span class="fc" id="L205">        PriorityQueue&lt;Node&gt; pq = new PriorityQueue&lt;&gt;();</span>
+<span class="fc bfc" id="L206" title="All 2 branches covered.">        for (Map.Entry&lt;Character, Integer&gt; entry : freqMap.entrySet()) {</span>
+<span class="fc" id="L207">            pq.add(new Node(entry.getKey(), entry.getValue()));</span>
+<span class="fc" id="L208">        }</span>
+
+<span class="fc bfc" id="L210" title="All 2 branches covered.">        if (pq.size() == 1) {</span>
+<span class="fc" id="L211">            pq.add(new Node('\0', 0));</span>
+        }
+
+<span class="fc bfc" id="L214" title="All 2 branches covered.">        while (pq.size() &gt; 1) {</span>
+<span class="fc" id="L215">            Node left = pq.poll();</span>
+<span class="fc" id="L216">            Node right = pq.poll();</span>
+<span class="fc" id="L217">            Node parent = new Node('\0', left.freq + right.freq, left, right);</span>
+<span class="fc" id="L218">            pq.add(parent);</span>
+<span class="fc" id="L219">        }</span>
+<span class="fc" id="L220">        root = pq.poll();</span>
+<span class="fc" id="L221">    }</span>
+
+    /**
+     * @brief Generates Huffman codes for each character in the tree.
+     */
+    private void buildHuffmanCodes() {
+<span class="fc" id="L227">        huffmanCodes = new HashMap&lt;&gt;();</span>
+<span class="fc" id="L228">        reverseCodes = new HashMap&lt;&gt;();</span>
+<span class="fc" id="L229">        buildCodesRecursive(root, &quot;&quot;);</span>
+<span class="fc" id="L230">    }</span>
+
+    /**
+     * @brief Recursively generates Huffman codes.
+     * @param node The current node in the Huffman tree.
+     * @param code The current Huffman code.
+     */
+    private void buildCodesRecursive(Node node, String code) {
+<span class="pc bpc" id="L238" title="1 of 2 branches missed.">        if (node == null) return;</span>
+
+<span class="fc bfc" id="L240" title="All 2 branches covered.">        if (node.isLeaf()) {</span>
+<span class="fc" id="L241">            huffmanCodes.put(node.ch, code);</span>
+<span class="fc" id="L242">            reverseCodes.put(code, node.ch);</span>
+<span class="fc" id="L243">            return;</span>
+        }
+
+<span class="fc" id="L246">        buildCodesRecursive(node.left, code + &quot;0&quot;);</span>
+<span class="fc" id="L247">        buildCodesRecursive(node.right, code + &quot;1&quot;);</span>
+<span class="fc" id="L248">    }</span>
+
+    /**
+     * @brief Writes a bit string as bytes to the output stream.
+     * @param bitString The bit string to write.
+     * @param dos The output stream.
+     * @throws IOException If an I/O error occurs.
+     */
+    private void writeBitStringAsBytes(String bitString, DataOutputStream dos) throws IOException {
+<span class="fc bfc" id="L257" title="All 2 branches covered.">        for (int i = 0; i &lt; bitString.length(); i += 8) {</span>
+<span class="fc" id="L258">            String byteStr = bitString.substring(i, Math.min(i + 8, bitString.length()));</span>
+<span class="fc bfc" id="L259" title="All 2 branches covered.">            if (byteStr.length() &lt; 8) {</span>
+<span class="fc" id="L260">                byteStr = String.format(&quot;%-8s&quot;, byteStr).replace(' ', '0');</span>
+            }
+<span class="fc" id="L262">            int value = Integer.parseInt(byteStr, 2);</span>
+<span class="fc" id="L263">            dos.writeByte(value);</span>
+        }
+<span class="fc" id="L265">    }</span>
+
+    /**
+     * @brief Reads the remaining bytes and converts them into a bit string.
+     * @param dis The input stream.
+     * @return A bit string representing the remaining data.
+     * @throws IOException If an I/O error occurs.
+     */
+    private StringBuilder readRemainingAsBitString(DataInputStream dis) throws IOException {
+<span class="fc" id="L274">        StringBuilder binaryString = new StringBuilder();</span>
+        while (true) {
+            try {
+<span class="fc" id="L277">                byte b = dis.readByte();</span>
+<span class="fc" id="L278">                String byteStr = String.format(&quot;%8s&quot;, Integer.toBinaryString(b &amp; 0xFF))</span>
+<span class="fc" id="L279">                        .replace(' ', '0');</span>
+<span class="fc" id="L280">                binaryString.append(byteStr);</span>
+<span class="fc" id="L281">            } catch (EOFException e) {</span>
+<span class="fc" id="L282">                break;</span>
+<span class="fc" id="L283">            }</span>
+        }
+<span class="fc" id="L285">        return binaryString;</span>
+    }
+}
+</pre><div class="footer"><span class="right">Created with <a href="http://www.jacoco.org/jacoco">JaCoCo</a> 0.8.7.202105040129</span></div></body></html>

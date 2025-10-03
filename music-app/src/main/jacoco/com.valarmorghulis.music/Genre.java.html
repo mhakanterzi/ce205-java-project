@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"><html xmlns="http://www.w3.org/1999/xhtml" lang="en"><head><meta http-equiv="Content-Type" content="text/html;charset=UTF-8"/><link rel="stylesheet" href="../jacoco-resources/report.css" type="text/css"/><link rel="shortcut icon" href="../jacoco-resources/report.gif" type="image/gif"/><title>Genre.java</title><link rel="stylesheet" href="../jacoco-resources/prettify.css" type="text/css"/><script type="text/javascript" src="../jacoco-resources/prettify.js"></script></head><body onload="window['PR_TAB_WIDTH']=4;prettyPrint()"><div class="breadcrumb" id="breadcrumb"><span class="info"><a href="../jacoco-sessions.html" class="el_session">Sessions</a></span><a href="../index.html" class="el_report">music-app</a> &gt; <a href="index.source.html" class="el_package">com.valarmorghulis.music</a> &gt; <span class="el_source">Genre.java</span></div><h1>Genre.java</h1><pre class="source lang-java linenums">package com.valarmorghulis.music;
+
+import java.io.Serializable;
+
+/**
+ * @class Genre
+ * @brief Represents a music genre.
+ *
+ * @details This class stores the name of a music genre and provides
+ * methods to get and set the genre name.
+ */
+class Genre implements Serializable {
+    private static final long serialVersionUID = 1L;
+
+    /**
+     * @brief The name of the music genre.
+     */
+    private String genreName;
+
+    /**
+     * @brief Constructor for the Genre class.
+     * 
+     * @param genreName The name of the music genre.
+     */
+<span class="fc" id="L25">    public Genre(String genreName) {</span>
+<span class="fc" id="L26">        this.genreName = genreName;</span>
+<span class="fc" id="L27">    }</span>
+
+    /**
+     * @brief Gets the name of the music genre.
+     * 
+     * @return The name of the genre.
+     */
+    public String getGenreName() {
+<span class="fc" id="L35">        return genreName;</span>
+    }
+
+    /**
+     * @brief Sets the name of the music genre.
+     * 
+     * @param genreName The new name of the genre.
+     */
+    public void setGenreName(String genreName) {
+<span class="fc" id="L44">        this.genreName = genreName;</span>
+<span class="fc" id="L45">    }</span>
+
+    /**
+     * @brief Returns the genre name as a string.
+     * 
+     * @return The name of the genre.
+     */
+    @Override
+    public String toString() {
+<span class="fc" id="L54">        return genreName;</span>
+    }
+}
+</pre><div class="footer"><span class="right">Created with <a href="http://www.jacoco.org/jacoco">JaCoCo</a> 0.8.7.202105040129</span></div></body></html>

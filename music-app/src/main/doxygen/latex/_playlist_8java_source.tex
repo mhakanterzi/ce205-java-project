@@ -1,0 +1,60 @@
+\doxysection{Playlist.\+java}
+\hypertarget{_playlist_8java_source}{}\label{_playlist_8java_source}\index{music-\/app/src/main/java/com/valarmorghulis/music/Playlist.java@{music-\/app/src/main/java/com/valarmorghulis/music/Playlist.java}}
+\mbox{\hyperlink{_playlist_8java}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\Hypertarget{_playlist_8java_source_l00001}00001\ \textcolor{keyword}{package\ }com.valarmorghulis.music;}
+\DoxyCodeLine{\Hypertarget{_playlist_8java_source_l00002}00002\ }
+\DoxyCodeLine{\Hypertarget{_playlist_8java_source_l00003}00003\ \textcolor{keyword}{import}\ java.io.Serializable;}
+\DoxyCodeLine{\Hypertarget{_playlist_8java_source_l00004}00004\ \textcolor{keyword}{import}\ java.util.ArrayList;}
+\DoxyCodeLine{\Hypertarget{_playlist_8java_source_l00005}00005\ \textcolor{keyword}{import}\ java.util.List;}
+\DoxyCodeLine{\Hypertarget{_playlist_8java_source_l00006}00006\ }
+\DoxyCodeLine{\Hypertarget{_playlist_8java_source_l00014}\mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_playlist}{00014}}\ \textcolor{keyword}{public}\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_playlist}{Playlist}}\ \textcolor{keyword}{implements}\ Serializable\ \{}
+\DoxyCodeLine{\Hypertarget{_playlist_8java_source_l00015}00015\ \ \ \ \ \textcolor{keyword}{private}\ \textcolor{keyword}{static}\ \textcolor{keyword}{final}\ \textcolor{keywordtype}{long}\ serialVersionUID\ =\ 1L;}
+\DoxyCodeLine{\Hypertarget{_playlist_8java_source_l00016}00016\ }
+\DoxyCodeLine{\Hypertarget{_playlist_8java_source_l00020}00020\ \ \ \ \ \textcolor{keyword}{private}\ String\ name;}
+\DoxyCodeLine{\Hypertarget{_playlist_8java_source_l00021}00021\ }
+\DoxyCodeLine{\Hypertarget{_playlist_8java_source_l00025}00025\ \ \ \ \ \textcolor{keyword}{private}\ List<Song>\ songs;}
+\DoxyCodeLine{\Hypertarget{_playlist_8java_source_l00026}00026\ }
+\DoxyCodeLine{\Hypertarget{_playlist_8java_source_l00032}\mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_playlist_ad76bd00a7f75a226e5dd4147b5d911e4}{00032}}\ \ \ \ \ \textcolor{keyword}{public}\ \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_playlist_ad76bd00a7f75a226e5dd4147b5d911e4}{Playlist}}(String\ name)\ \{}
+\DoxyCodeLine{\Hypertarget{_playlist_8java_source_l00033}00033\ \ \ \ \ \ \ \ \ this.name\ =\ name;}
+\DoxyCodeLine{\Hypertarget{_playlist_8java_source_l00034}00034\ \ \ \ \ \ \ \ \ this.songs\ =\ \textcolor{keyword}{new}\ ArrayList<>();}
+\DoxyCodeLine{\Hypertarget{_playlist_8java_source_l00035}00035\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_playlist_8java_source_l00036}00036\ }
+\DoxyCodeLine{\Hypertarget{_playlist_8java_source_l00042}\mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_playlist_a5f2dbe61d172e6e5b32bb239523303a3}{00042}}\ \ \ \ \ \textcolor{keyword}{public}\ String\ \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_playlist_a5f2dbe61d172e6e5b32bb239523303a3}{getName}}()\ \{}
+\DoxyCodeLine{\Hypertarget{_playlist_8java_source_l00043}00043\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ name;}
+\DoxyCodeLine{\Hypertarget{_playlist_8java_source_l00044}00044\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_playlist_8java_source_l00045}00045\ }
+\DoxyCodeLine{\Hypertarget{_playlist_8java_source_l00051}\mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_playlist_a821c8f01f375061cd802d5be0acdce38}{00051}}\ \ \ \ \ \textcolor{keyword}{public}\ List<Song>\ \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_playlist_a821c8f01f375061cd802d5be0acdce38}{getSongs}}()\ \{}
+\DoxyCodeLine{\Hypertarget{_playlist_8java_source_l00052}00052\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ songs;}
+\DoxyCodeLine{\Hypertarget{_playlist_8java_source_l00053}00053\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_playlist_8java_source_l00054}00054\ }
+\DoxyCodeLine{\Hypertarget{_playlist_8java_source_l00060}\mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_playlist_a1d9aec764d51152a4569b6570999bcab}{00060}}\ \ \ \ \ \textcolor{keyword}{public}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_playlist_a1d9aec764d51152a4569b6570999bcab}{setName}}(String\ name)\ \{}
+\DoxyCodeLine{\Hypertarget{_playlist_8java_source_l00061}00061\ \ \ \ \ \ \ \ \ this.name\ =\ name;}
+\DoxyCodeLine{\Hypertarget{_playlist_8java_source_l00062}00062\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_playlist_8java_source_l00063}00063\ }
+\DoxyCodeLine{\Hypertarget{_playlist_8java_source_l00069}\mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_playlist_ac0c8f0e95c8c86e9af1ca6f8e4872ece}{00069}}\ \ \ \ \ \textcolor{keyword}{public}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_playlist_ac0c8f0e95c8c86e9af1ca6f8e4872ece}{setSongs}}(List<Song>\ songs)\ \{}
+\DoxyCodeLine{\Hypertarget{_playlist_8java_source_l00070}00070\ \ \ \ \ \ \ \ \ this.songs\ =\ songs;}
+\DoxyCodeLine{\Hypertarget{_playlist_8java_source_l00071}00071\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_playlist_8java_source_l00072}00072\ }
+\DoxyCodeLine{\Hypertarget{_playlist_8java_source_l00078}00078\ \ \ \ \ @Override}
+\DoxyCodeLine{\Hypertarget{_playlist_8java_source_l00079}\mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_playlist_aa8e849c6979390669deda99cf3a78016}{00079}}\ \ \ \ \ \textcolor{keyword}{public}\ String\ \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_playlist_aa8e849c6979390669deda99cf3a78016}{toString}}()\ \{}
+\DoxyCodeLine{\Hypertarget{_playlist_8java_source_l00080}00080\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ name\ +\ \textcolor{stringliteral}{"{}\ ("{}}\ +\ songs.size()\ +\ \textcolor{stringliteral}{"{}\ songs)"{}};}
+\DoxyCodeLine{\Hypertarget{_playlist_8java_source_l00081}00081\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_playlist_8java_source_l00082}00082\ }
+\DoxyCodeLine{\Hypertarget{_playlist_8java_source_l00089}00089\ \ \ \ \ @Override}
+\DoxyCodeLine{\Hypertarget{_playlist_8java_source_l00090}\mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_playlist_a2a42c3690e6ea169d8b2ed634dd9b9ee}{00090}}\ \ \ \ \ \textcolor{keyword}{public}\ \textcolor{keywordtype}{boolean}\ \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_playlist_a2a42c3690e6ea169d8b2ed634dd9b9ee}{equals}}(Object\ o)\ \{}
+\DoxyCodeLine{\Hypertarget{_playlist_8java_source_l00091}00091\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (\textcolor{keyword}{this}\ ==\ o)\ \textcolor{keywordflow}{return}\ \textcolor{keyword}{true};}
+\DoxyCodeLine{\Hypertarget{_playlist_8java_source_l00092}00092\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (o\ ==\ \textcolor{keyword}{null}\ ||\ getClass()\ !=\ o.getClass())\ \textcolor{keywordflow}{return}\ \textcolor{keyword}{false};}
+\DoxyCodeLine{\Hypertarget{_playlist_8java_source_l00093}00093\ }
+\DoxyCodeLine{\Hypertarget{_playlist_8java_source_l00094}00094\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_playlist}{Playlist}}\ playlist\ =\ (\mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_playlist_ad76bd00a7f75a226e5dd4147b5d911e4}{Playlist}})\ o;}
+\DoxyCodeLine{\Hypertarget{_playlist_8java_source_l00095}00095\ }
+\DoxyCodeLine{\Hypertarget{_playlist_8java_source_l00096}00096\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ name.equalsIgnoreCase(playlist.name);}
+\DoxyCodeLine{\Hypertarget{_playlist_8java_source_l00097}00097\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_playlist_8java_source_l00098}00098\ }
+\DoxyCodeLine{\Hypertarget{_playlist_8java_source_l00104}00104\ \ \ \ \ @Override}
+\DoxyCodeLine{\Hypertarget{_playlist_8java_source_l00105}\mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_playlist_a3300cb1173d8b68db0fde7bd41d64c2d}{00105}}\ \ \ \ \ \textcolor{keyword}{public}\ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_playlist_a3300cb1173d8b68db0fde7bd41d64c2d}{hashCode}}()\ \{}
+\DoxyCodeLine{\Hypertarget{_playlist_8java_source_l00106}00106\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ name.toLowerCase().hashCode();}
+\DoxyCodeLine{\Hypertarget{_playlist_8java_source_l00107}00107\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_playlist_8java_source_l00108}00108\ \}}
+
+\end{DoxyCode}

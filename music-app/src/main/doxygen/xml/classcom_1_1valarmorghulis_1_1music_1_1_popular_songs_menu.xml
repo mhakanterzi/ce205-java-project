@@ -1,0 +1,153 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.12.0" xml:lang="en-US">
+  <compounddef id="classcom_1_1valarmorghulis_1_1music_1_1_popular_songs_menu" kind="class" language="Java" prot="package">
+    <compoundname>com::valarmorghulis::music::PopularSongsMenu</compoundname>
+    <basecompoundref prot="public" virt="non-virtual">JFrame</basecompoundref>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="classcom_1_1valarmorghulis_1_1music_1_1_popular_songs_menu_1a4c2e24cf9bce0e561252b5408cfb2a2e" prot="private" static="no" mutable="no">
+        <type><ref refid="classcom_1_1valarmorghulis_1_1music_1_1_song_manager" kindref="compound">SongManager</ref></type>
+        <definition>SongManager com.valarmorghulis.music.PopularSongsMenu.songManager</definition>
+        <argsstring></argsstring>
+        <name>songManager</name>
+        <qualifiedname>com.valarmorghulis.music.PopularSongsMenu.songManager</qualifiedname>
+        <briefdescription>
+<para>Instance of <computeroutput><ref refid="classcom_1_1valarmorghulis_1_1music_1_1_song_manager" kindref="compound">SongManager</ref></computeroutput> to handle song operations. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/PopularSongsMenu.java" line="33" column="25" bodyfile="music-app/src/main/java/com/valarmorghulis/music/PopularSongsMenu.java" bodystart="33" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classcom_1_1valarmorghulis_1_1music_1_1_popular_songs_menu_1a9816d3087740ccd749ebb89f09f0a37d" prot="private" static="no" mutable="no">
+        <type>JList&lt; <ref refid="classcom_1_1valarmorghulis_1_1music_1_1_song" kindref="compound">Song</ref> &gt;</type>
+        <definition>JList&lt;Song&gt; com.valarmorghulis.music.PopularSongsMenu.popularSongsList</definition>
+        <argsstring></argsstring>
+        <name>popularSongsList</name>
+        <qualifiedname>com.valarmorghulis.music.PopularSongsMenu.popularSongsList</qualifiedname>
+        <briefdescription>
+<para>JList component to display the list of popular songs. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/PopularSongsMenu.java" line="38" column="19" bodyfile="music-app/src/main/java/com/valarmorghulis/music/PopularSongsMenu.java" bodystart="38" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classcom_1_1valarmorghulis_1_1music_1_1_popular_songs_menu_1a734a7721ed6c4c9805d8263f8202caa4" prot="private" static="no" mutable="no">
+        <type>DefaultListModel&lt; <ref refid="classcom_1_1valarmorghulis_1_1music_1_1_song" kindref="compound">Song</ref> &gt;</type>
+        <definition>DefaultListModel&lt;Song&gt; com.valarmorghulis.music.PopularSongsMenu.listModel</definition>
+        <argsstring></argsstring>
+        <name>listModel</name>
+        <qualifiedname>com.valarmorghulis.music.PopularSongsMenu.listModel</qualifiedname>
+        <briefdescription>
+<para>Model for the JList to manage song data. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/PopularSongsMenu.java" line="43" column="30" bodyfile="music-app/src/main/java/com/valarmorghulis/music/PopularSongsMenu.java" bodystart="43" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_popular_songs_menu_1a753a289ce3eecf06c8232ed918c8a34a" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>com.valarmorghulis.music.PopularSongsMenu.PopularSongsMenu</definition>
+        <argsstring>(SongManager songManager)</argsstring>
+        <name>PopularSongsMenu</name>
+        <qualifiedname>com.valarmorghulis.music.PopularSongsMenu.PopularSongsMenu</qualifiedname>
+        <param>
+          <type><ref refid="classcom_1_1valarmorghulis_1_1music_1_1_song_manager" kindref="compound">SongManager</ref></type>
+          <declname>songManager</declname>
+        </param>
+        <briefdescription>
+<para>Constructs the PopularSongsMenu with the specified <ref refid="classcom_1_1valarmorghulis_1_1music_1_1_song_manager" kindref="compound">SongManager</ref>. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>songManager</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The <computeroutput><ref refid="classcom_1_1valarmorghulis_1_1music_1_1_song_manager" kindref="compound">SongManager</ref></computeroutput> instance to manage songs. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/PopularSongsMenu.java" line="49" column="12" bodyfile="music-app/src/main/java/com/valarmorghulis/music/PopularSongsMenu.java" bodystart="49" bodyend="106"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-func">
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_popular_songs_menu_1a74c2b61733831d1e33eb7c672ec39cea" prot="private" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void com.valarmorghulis.music.PopularSongsMenu.loadPopularSongs</definition>
+        <argsstring>()</argsstring>
+        <name>loadPopularSongs</name>
+        <qualifiedname>com.valarmorghulis.music.PopularSongsMenu.loadPopularSongs</qualifiedname>
+        <briefdescription>
+<para>Loads all popular songs from the <computeroutput><ref refid="classcom_1_1valarmorghulis_1_1music_1_1_song_manager" kindref="compound">SongManager</ref></computeroutput> and populates the JList. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/PopularSongsMenu.java" line="111" column="18" bodyfile="music-app/src/main/java/com/valarmorghulis/music/PopularSongsMenu.java" bodystart="111" bodyend="117"/>
+      </memberdef>
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_popular_songs_menu_1a65cbc88f2026f952e7d7b87448580b8d" prot="private" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void com.valarmorghulis.music.PopularSongsMenu.playSelectedSong</definition>
+        <argsstring>()</argsstring>
+        <name>playSelectedSong</name>
+        <qualifiedname>com.valarmorghulis.music.PopularSongsMenu.playSelectedSong</qualifiedname>
+        <briefdescription>
+<para>Plays the selected song from the JList. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This method retrieves the selected song from <computeroutput><ref refid="_1a9816d3087740ccd749ebb89f09f0a37d" kindref="member">popularSongsList</ref></computeroutput>, attempts to play it using <computeroutput><ref refid="classcom_1_1valarmorghulis_1_1music_1_1_song_manager_1ab4a7ffe5f7f457a12459a931f83c2d1f" kindref="member">SongManager#playSong(String)</ref></computeroutput>, and displays appropriate messages based on the success of the operation. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/PopularSongsMenu.java" line="123" column="18" bodyfile="music-app/src/main/java/com/valarmorghulis/music/PopularSongsMenu.java" bodystart="123" bodyend="139"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>Provides a graphical user interface for displaying and managing popular songs. </para>
+    </briefdescription>
+    <detaileddescription>
+<para>This class extends <computeroutput><ref refid="" kindref="compound">JFrame</ref></computeroutput> and allows users to view a list of popular songs, play selected songs, and refresh the song list. It utilizes <computeroutput><ref refid="classcom_1_1valarmorghulis_1_1music_1_1_song_manager" kindref="compound">SongManager</ref></computeroutput> to handle song data and operations. </para>
+    </detaileddescription>
+    <inheritancegraph>
+      <node id="1">
+        <label>com.valarmorghulis.music.PopularSongsMenu</label>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>JFrame</label>
+      </node>
+    </inheritancegraph>
+    <collaborationgraph>
+      <node id="1">
+        <label>com.valarmorghulis.music.PopularSongsMenu</label>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>JFrame</label>
+      </node>
+    </collaborationgraph>
+    <location file="music-app/src/main/java/com/valarmorghulis/music/PopularSongsMenu.java" line="29" column="1" bodyfile="music-app/src/main/java/com/valarmorghulis/music/PopularSongsMenu.java" bodystart="29" bodyend="140"/>
+    <listofallmembers>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_popular_songs_menu_1a734a7721ed6c4c9805d8263f8202caa4" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::PopularSongsMenu</scope><name>listModel</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_popular_songs_menu_1a74c2b61733831d1e33eb7c672ec39cea" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::PopularSongsMenu</scope><name>loadPopularSongs</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_popular_songs_menu_1a65cbc88f2026f952e7d7b87448580b8d" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::PopularSongsMenu</scope><name>playSelectedSong</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_popular_songs_menu_1a9816d3087740ccd749ebb89f09f0a37d" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::PopularSongsMenu</scope><name>popularSongsList</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_popular_songs_menu_1a753a289ce3eecf06c8232ed918c8a34a" prot="public" virt="non-virtual"><scope>com::valarmorghulis::music::PopularSongsMenu</scope><name>PopularSongsMenu</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_popular_songs_menu_1a4c2e24cf9bce0e561252b5408cfb2a2e" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::PopularSongsMenu</scope><name>songManager</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

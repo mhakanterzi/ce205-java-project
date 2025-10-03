@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.12.0" xml:lang="en-US">
+  <compounddef id="dir_e9631a311d2000083547c77d70c7e54c" kind="dir">
+    <compoundname>music-app/src/main</compoundname>
+    <innerdir refid="dir_4208c4ea375f0dcce1313ee4ed887563">music-app/src/main/java</innerdir>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="music-app/src/main/"/>
+  </compounddef>
+</doxygen>

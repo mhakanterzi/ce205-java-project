@@ -1,0 +1,236 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.12.0" xml:lang="en-US">
+  <compounddef id="classcom_1_1valarmorghulis_1_1music_1_1_playlist_manager" kind="class" language="Java" prot="public">
+    <compoundname>com::valarmorghulis::music::PlaylistManager</compoundname>
+    <sectiondef kind="private-static-attrib">
+      <memberdef kind="variable" id="classcom_1_1valarmorghulis_1_1music_1_1_playlist_manager_1a06f4acbb58d015011fc95bd76783bf21" prot="private" static="yes" mutable="no">
+        <type>final String</type>
+        <definition>final String com.valarmorghulis.music.PlaylistManager.PLAYLIST_FILE</definition>
+        <argsstring></argsstring>
+        <name>PLAYLIST_FILE</name>
+        <qualifiedname>com.valarmorghulis.music.PlaylistManager.PLAYLIST_FILE</qualifiedname>
+        <initializer>= &quot;Playlists.bin&quot;</initializer>
+        <briefdescription>
+<para>The file path where playlists are stored. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/PlaylistManager.java" line="21" column="33" bodyfile="music-app/src/main/java/com/valarmorghulis/music/PlaylistManager.java" bodystart="21" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="classcom_1_1valarmorghulis_1_1music_1_1_playlist_manager_1a973aee6549a8dfad8037214f26937fb6" prot="private" static="no" mutable="no">
+        <type>HashMap&lt; String, <ref refid="classcom_1_1valarmorghulis_1_1music_1_1_playlist" kindref="compound">Playlist</ref> &gt;</type>
+        <definition>HashMap&lt;String, Playlist&gt; com.valarmorghulis.music.PlaylistManager.playlistMap</definition>
+        <argsstring></argsstring>
+        <name>playlistMap</name>
+        <qualifiedname>com.valarmorghulis.music.PlaylistManager.playlistMap</qualifiedname>
+        <briefdescription>
+<para>HashMap to store playlists with playlist name as the key. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/PlaylistManager.java" line="26" column="21" bodyfile="music-app/src/main/java/com/valarmorghulis/music/PlaylistManager.java" bodystart="26" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_playlist_manager_1a3059fb15a5af7c2882283355bf8715a8" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>com.valarmorghulis.music.PlaylistManager.PlaylistManager</definition>
+        <argsstring>()</argsstring>
+        <name>PlaylistManager</name>
+        <qualifiedname>com.valarmorghulis.music.PlaylistManager.PlaylistManager</qualifiedname>
+        <briefdescription>
+<para>Constructs a <ref refid="classcom_1_1valarmorghulis_1_1music_1_1_playlist_manager" kindref="compound">PlaylistManager</ref> and initializes the playlist map by loading existing playlists. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/PlaylistManager.java" line="31" column="12" bodyfile="music-app/src/main/java/com/valarmorghulis/music/PlaylistManager.java" bodystart="31" bodyend="33"/>
+      </memberdef>
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_playlist_manager_1a49bbf0b15aaf5dce19ba43b2ef04c9a5" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>boolean</type>
+        <definition>boolean com.valarmorghulis.music.PlaylistManager.addPlaylist</definition>
+        <argsstring>(String playlistName)</argsstring>
+        <name>addPlaylist</name>
+        <qualifiedname>com.valarmorghulis.music.PlaylistManager.addPlaylist</qualifiedname>
+        <param>
+          <type>String</type>
+          <declname>playlistName</declname>
+        </param>
+        <briefdescription>
+<para>Adds a new playlist to the playlist map. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>playlistName</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The name of the playlist to be added. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para><javadoccode>true</javadoccode> if the playlist was added successfully; <javadoccode>false</javadoccode> otherwise. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/PlaylistManager.java" line="64" column="20" bodyfile="music-app/src/main/java/com/valarmorghulis/music/PlaylistManager.java" bodystart="64" bodyend="72"/>
+        <references refid="classcom_1_1valarmorghulis_1_1music_1_1_playlist_1a5f2dbe61d172e6e5b32bb239523303a3" compoundref="_playlist_8java" startline="42" endline="44">com.valarmorghulis.music.Playlist.getName</references>
+      </memberdef>
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_playlist_manager_1abc091efeecc52da1762e8934de21edb5" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>boolean</type>
+        <definition>boolean com.valarmorghulis.music.PlaylistManager.removePlaylist</definition>
+        <argsstring>(String playlistName)</argsstring>
+        <name>removePlaylist</name>
+        <qualifiedname>com.valarmorghulis.music.PlaylistManager.removePlaylist</qualifiedname>
+        <param>
+          <type>String</type>
+          <declname>playlistName</declname>
+        </param>
+        <briefdescription>
+<para>Removes an existing playlist from the playlist map. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>playlistName</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The name of the playlist to be removed. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para><javadoccode>true</javadoccode> if the playlist was removed successfully; <javadoccode>false</javadoccode> otherwise. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/PlaylistManager.java" line="79" column="20" bodyfile="music-app/src/main/java/com/valarmorghulis/music/PlaylistManager.java" bodystart="79" bodyend="86"/>
+      </memberdef>
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_playlist_manager_1a9a508f8f332d7bb9508aa76886baf109" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>boolean</type>
+        <definition>boolean com.valarmorghulis.music.PlaylistManager.updatePlaylist</definition>
+        <argsstring>(String oldName, Playlist updatedPlaylist)</argsstring>
+        <name>updatePlaylist</name>
+        <qualifiedname>com.valarmorghulis.music.PlaylistManager.updatePlaylist</qualifiedname>
+        <param>
+          <type>String</type>
+          <declname>oldName</declname>
+        </param>
+        <param>
+          <type><ref refid="classcom_1_1valarmorghulis_1_1music_1_1_playlist" kindref="compound">Playlist</ref></type>
+          <declname>updatedPlaylist</declname>
+        </param>
+        <briefdescription>
+<para>Updates an existing playlist with new details. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>oldName</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The current name of the playlist to be updated. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>updatedPlaylist</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The <computeroutput><ref refid="classcom_1_1valarmorghulis_1_1music_1_1_playlist" kindref="compound">Playlist</ref></computeroutput> object containing updated playlist information. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para><javadoccode>true</javadoccode> if the playlist was updated successfully; <javadoccode>false</javadoccode> otherwise. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/PlaylistManager.java" line="94" column="20" bodyfile="music-app/src/main/java/com/valarmorghulis/music/PlaylistManager.java" bodystart="94" bodyend="113"/>
+        <references refid="classcom_1_1valarmorghulis_1_1music_1_1_playlist_1a5f2dbe61d172e6e5b32bb239523303a3" compoundref="_playlist_8java" startline="42" endline="44">com.valarmorghulis.music.Playlist.getName</references>
+      </memberdef>
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_playlist_manager_1a3026f2696807588487e055852f001dd0" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>Collection&lt; <ref refid="classcom_1_1valarmorghulis_1_1music_1_1_playlist" kindref="compound">Playlist</ref> &gt;</type>
+        <definition>Collection&lt; Playlist &gt; com.valarmorghulis.music.PlaylistManager.getAllPlaylists</definition>
+        <argsstring>()</argsstring>
+        <name>getAllPlaylists</name>
+        <qualifiedname>com.valarmorghulis.music.PlaylistManager.getAllPlaylists</qualifiedname>
+        <briefdescription>
+<para>Retrieves all playlists from the playlist map. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para>A <javadoccode>Collection</javadoccode> of <computeroutput><ref refid="classcom_1_1valarmorghulis_1_1music_1_1_playlist" kindref="compound">Playlist</ref></computeroutput> objects representing all playlists. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/PlaylistManager.java" line="119" column="23" bodyfile="music-app/src/main/java/com/valarmorghulis/music/PlaylistManager.java" bodystart="119" bodyend="121"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-func">
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_playlist_manager_1a017335d7475eee0200e2b2f7d9fb8cbf" prot="private" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>HashMap&lt; String, <ref refid="classcom_1_1valarmorghulis_1_1music_1_1_playlist" kindref="compound">Playlist</ref> &gt;</type>
+        <definition>HashMap&lt; String, Playlist &gt; com.valarmorghulis.music.PlaylistManager.loadPlaylists</definition>
+        <argsstring>()</argsstring>
+        <name>loadPlaylists</name>
+        <qualifiedname>com.valarmorghulis.music.PlaylistManager.loadPlaylists</qualifiedname>
+        <briefdescription>
+<para>Loads playlists from the persistent storage into the HashMap. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para>A <computeroutput><ref refid="" kindref="compound">HashMap</ref></computeroutput> containing all loaded playlists. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/PlaylistManager.java" line="40" column="21" bodyfile="music-app/src/main/java/com/valarmorghulis/music/PlaylistManager.java" bodystart="40" bodyend="46"/>
+      </memberdef>
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_playlist_manager_1a4ecc0f99285793613109ad1548f04b7f" prot="private" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void com.valarmorghulis.music.PlaylistManager.savePlaylists</definition>
+        <argsstring>()</argsstring>
+        <name>savePlaylists</name>
+        <qualifiedname>com.valarmorghulis.music.PlaylistManager.savePlaylists</qualifiedname>
+        <briefdescription>
+<para>Saves the current state of playlists to the persistent storage. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/PlaylistManager.java" line="51" column="18" bodyfile="music-app/src/main/java/com/valarmorghulis/music/PlaylistManager.java" bodystart="51" bodyend="57"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>Manages user playlists including addition, removal, updating, and retrieval of playlists. </para>
+    </briefdescription>
+    <detaileddescription>
+<para>This class handles the storage and manipulation of user playlists using a HashMap. It supports operations such as adding a new playlist, removing an existing playlist, updating playlist details, and fetching all playlists from persistent storage. </para>
+    </detaileddescription>
+    <location file="music-app/src/main/java/com/valarmorghulis/music/PlaylistManager.java" line="17" column="7" bodyfile="music-app/src/main/java/com/valarmorghulis/music/PlaylistManager.java" bodystart="17" bodyend="122"/>
+    <listofallmembers>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_playlist_manager_1a49bbf0b15aaf5dce19ba43b2ef04c9a5" prot="public" virt="non-virtual"><scope>com::valarmorghulis::music::PlaylistManager</scope><name>addPlaylist</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_playlist_manager_1a3026f2696807588487e055852f001dd0" prot="public" virt="non-virtual"><scope>com::valarmorghulis::music::PlaylistManager</scope><name>getAllPlaylists</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_playlist_manager_1a017335d7475eee0200e2b2f7d9fb8cbf" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::PlaylistManager</scope><name>loadPlaylists</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_playlist_manager_1a06f4acbb58d015011fc95bd76783bf21" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::PlaylistManager</scope><name>PLAYLIST_FILE</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_playlist_manager_1a3059fb15a5af7c2882283355bf8715a8" prot="public" virt="non-virtual"><scope>com::valarmorghulis::music::PlaylistManager</scope><name>PlaylistManager</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_playlist_manager_1a973aee6549a8dfad8037214f26937fb6" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::PlaylistManager</scope><name>playlistMap</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_playlist_manager_1abc091efeecc52da1762e8934de21edb5" prot="public" virt="non-virtual"><scope>com::valarmorghulis::music::PlaylistManager</scope><name>removePlaylist</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_playlist_manager_1a4ecc0f99285793613109ad1548f04b7f" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::PlaylistManager</scope><name>savePlaylists</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_playlist_manager_1a9a508f8f332d7bb9508aa76886baf109" prot="public" virt="non-virtual"><scope>com::valarmorghulis::music::PlaylistManager</scope><name>updatePlaylist</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

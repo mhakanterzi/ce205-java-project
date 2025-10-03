@@ -1,0 +1,112 @@
+\doxysection{Post\+Login\+Menu.\+java}
+\hypertarget{_post_login_menu_8java_source}{}\label{_post_login_menu_8java_source}\index{music-\/app/src/main/java/com/valarmorghulis/music/PostLoginMenu.java@{music-\/app/src/main/java/com/valarmorghulis/music/PostLoginMenu.java}}
+\mbox{\hyperlink{_post_login_menu_8java}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\Hypertarget{_post_login_menu_8java_source_l00001}00001\ }
+\DoxyCodeLine{\Hypertarget{_post_login_menu_8java_source_l00006}00006\ \textcolor{keyword}{package\ }com.valarmorghulis.music;}
+\DoxyCodeLine{\Hypertarget{_post_login_menu_8java_source_l00007}00007\ }
+\DoxyCodeLine{\Hypertarget{_post_login_menu_8java_source_l00008}00008\ \textcolor{keyword}{import}\ java.awt.GridLayout;}
+\DoxyCodeLine{\Hypertarget{_post_login_menu_8java_source_l00009}00009\ \textcolor{keyword}{import}\ java.util.ArrayList;}
+\DoxyCodeLine{\Hypertarget{_post_login_menu_8java_source_l00010}00010\ \textcolor{keyword}{import}\ java.util.Collection;}
+\DoxyCodeLine{\Hypertarget{_post_login_menu_8java_source_l00011}00011\ \textcolor{keyword}{import}\ java.util.List;}
+\DoxyCodeLine{\Hypertarget{_post_login_menu_8java_source_l00012}00012\ \textcolor{keyword}{import}\ java.util.Random;}
+\DoxyCodeLine{\Hypertarget{_post_login_menu_8java_source_l00013}00013\ }
+\DoxyCodeLine{\Hypertarget{_post_login_menu_8java_source_l00014}00014\ \textcolor{keyword}{import}\ javax.swing.DefaultListModel;}
+\DoxyCodeLine{\Hypertarget{_post_login_menu_8java_source_l00015}00015\ \textcolor{keyword}{import}\ javax.swing.JButton;}
+\DoxyCodeLine{\Hypertarget{_post_login_menu_8java_source_l00016}00016\ \textcolor{keyword}{import}\ javax.swing.JFrame;}
+\DoxyCodeLine{\Hypertarget{_post_login_menu_8java_source_l00017}00017\ \textcolor{keyword}{import}\ javax.swing.JOptionPane;}
+\DoxyCodeLine{\Hypertarget{_post_login_menu_8java_source_l00018}00018\ \textcolor{keyword}{import}\ javax.swing.JLabel;}
+\DoxyCodeLine{\Hypertarget{_post_login_menu_8java_source_l00019}00019\ \textcolor{keyword}{import}\ javax.swing.ImageIcon;}
+\DoxyCodeLine{\Hypertarget{_post_login_menu_8java_source_l00020}00020\ \textcolor{keyword}{import}\ java.awt.Color;}
+\DoxyCodeLine{\Hypertarget{_post_login_menu_8java_source_l00021}00021\ \textcolor{keyword}{import}\ javax.swing.JLabel;}
+\DoxyCodeLine{\Hypertarget{_post_login_menu_8java_source_l00022}00022\ \textcolor{keyword}{import}\ java.awt.Font;}
+\DoxyCodeLine{\Hypertarget{_post_login_menu_8java_source_l00023}00023\ }
+\DoxyCodeLine{\Hypertarget{_post_login_menu_8java_source_l00029}00029\ \textcolor{keyword}{class\ }PostLoginMenu\ \textcolor{keyword}{extends}\ JFrame\ \{}
+\DoxyCodeLine{\Hypertarget{_post_login_menu_8java_source_l00033}00033\ \ \ \ \ \textcolor{keyword}{private}\ SongManager\ songManager;}
+\DoxyCodeLine{\Hypertarget{_post_login_menu_8java_source_l00034}00034\ \ \ \ \ }
+\DoxyCodeLine{\Hypertarget{_post_login_menu_8java_source_l00038}00038\ \ \ \ \ \textcolor{keyword}{private}\ PlaylistManager\ playlistManager;}
+\DoxyCodeLine{\Hypertarget{_post_login_menu_8java_source_l00039}00039\ }
+\DoxyCodeLine{\Hypertarget{_post_login_menu_8java_source_l00045}00045\ \ \ \ \ \textcolor{keyword}{public}\ PostLoginMenu(SongManager\ songManager,\ PlaylistManager\ playlistManager)\ \{}
+\DoxyCodeLine{\Hypertarget{_post_login_menu_8java_source_l00046}00046\ \ \ \ \ \ \ \ \ getContentPane().setBackground(Color.BLACK);}
+\DoxyCodeLine{\Hypertarget{_post_login_menu_8java_source_l00047}00047\ \ \ \ \ \ \ \ \ this.songManager\ =\ songManager;}
+\DoxyCodeLine{\Hypertarget{_post_login_menu_8java_source_l00048}00048\ \ \ \ \ \ \ \ \ this.playlistManager\ =\ playlistManager;}
+\DoxyCodeLine{\Hypertarget{_post_login_menu_8java_source_l00049}00049\ }
+\DoxyCodeLine{\Hypertarget{_post_login_menu_8java_source_l00050}00050\ \ \ \ \ \ \ \ \ setTitle(\textcolor{stringliteral}{"{}Main\ Menu"{}});}
+\DoxyCodeLine{\Hypertarget{_post_login_menu_8java_source_l00051}00051\ \ \ \ \ \ \ \ \ setSize(700,\ 460);}
+\DoxyCodeLine{\Hypertarget{_post_login_menu_8java_source_l00052}00052\ \ \ \ \ \ \ \ \ setDefaultCloseOperation(JFrame.EXIT\_ON\_CLOSE);}
+\DoxyCodeLine{\Hypertarget{_post_login_menu_8java_source_l00053}00053\ }
+\DoxyCodeLine{\Hypertarget{_post_login_menu_8java_source_l00054}00054\ \ \ \ \ \ \ \ \ JButton\ searchButton\ =\ \textcolor{keyword}{new}\ JButton(\textcolor{stringliteral}{"{}Search\ Menu"{}});}
+\DoxyCodeLine{\Hypertarget{_post_login_menu_8java_source_l00055}00055\ \ \ \ \ \ \ \ \ searchButton.setFont(\textcolor{keyword}{new}\ Font(\textcolor{stringliteral}{"{}Bookman\ Old\ Style"{}},\ Font.BOLD,\ 14));}
+\DoxyCodeLine{\Hypertarget{_post_login_menu_8java_source_l00056}00056\ \ \ \ \ \ \ \ \ searchButton.setBorderPainted(\textcolor{keyword}{false});}
+\DoxyCodeLine{\Hypertarget{_post_login_menu_8java_source_l00057}00057\ \ \ \ \ \ \ \ \ searchButton.setBackground(\textcolor{keyword}{new}\ Color(216,\ 191,\ 216));}
+\DoxyCodeLine{\Hypertarget{_post_login_menu_8java_source_l00058}00058\ \ \ \ \ \ \ \ \ searchButton.setBounds(432,\ 37,\ 220,\ 54);}
+\DoxyCodeLine{\Hypertarget{_post_login_menu_8java_source_l00059}00059\ \ \ \ \ \ \ \ \ searchButton.addActionListener(e\ -\/>\ \textcolor{keyword}{new}\ SearchMenu(songManager,\ playlistManager));}
+\DoxyCodeLine{\Hypertarget{_post_login_menu_8java_source_l00060}00060\ }
+\DoxyCodeLine{\Hypertarget{_post_login_menu_8java_source_l00061}00061\ \ \ \ \ \ \ \ \ JButton\ playlistButton\ =\ \textcolor{keyword}{new}\ JButton(\textcolor{stringliteral}{"{}Playlist\ Menu"{}});}
+\DoxyCodeLine{\Hypertarget{_post_login_menu_8java_source_l00062}00062\ \ \ \ \ \ \ \ \ playlistButton.setFont(\textcolor{keyword}{new}\ Font(\textcolor{stringliteral}{"{}Bookman\ Old\ Style"{}},\ Font.BOLD,\ 14));}
+\DoxyCodeLine{\Hypertarget{_post_login_menu_8java_source_l00063}00063\ \ \ \ \ \ \ \ \ playlistButton.setBorderPainted(\textcolor{keyword}{false});}
+\DoxyCodeLine{\Hypertarget{_post_login_menu_8java_source_l00064}00064\ \ \ \ \ \ \ \ \ playlistButton.setBackground(\textcolor{keyword}{new}\ Color(216,\ 191,\ 216));}
+\DoxyCodeLine{\Hypertarget{_post_login_menu_8java_source_l00065}00065\ \ \ \ \ \ \ \ \ playlistButton.setBounds(432,\ 110,\ 220,\ 54);}
+\DoxyCodeLine{\Hypertarget{_post_login_menu_8java_source_l00066}00066\ \ \ \ \ \ \ \ \ playlistButton.addActionListener(e\ -\/>\ \textcolor{keyword}{new}\ PlaylistMenu(playlistManager,\ songManager));}
+\DoxyCodeLine{\Hypertarget{_post_login_menu_8java_source_l00067}00067\ }
+\DoxyCodeLine{\Hypertarget{_post_login_menu_8java_source_l00068}00068\ \ \ \ \ \ \ \ \ JButton\ popularSongsButton\ =\ \textcolor{keyword}{new}\ JButton(\textcolor{stringliteral}{"{}Popular\ Songs"{}});}
+\DoxyCodeLine{\Hypertarget{_post_login_menu_8java_source_l00069}00069\ \ \ \ \ \ \ \ \ popularSongsButton.setFont(\textcolor{keyword}{new}\ Font(\textcolor{stringliteral}{"{}Bookman\ Old\ Style"{}},\ Font.BOLD,\ 14));}
+\DoxyCodeLine{\Hypertarget{_post_login_menu_8java_source_l00070}00070\ \ \ \ \ \ \ \ \ popularSongsButton.setBorderPainted(\textcolor{keyword}{false});}
+\DoxyCodeLine{\Hypertarget{_post_login_menu_8java_source_l00071}00071\ \ \ \ \ \ \ \ \ popularSongsButton.setBackground(\textcolor{keyword}{new}\ Color(216,\ 191,\ 216));}
+\DoxyCodeLine{\Hypertarget{_post_login_menu_8java_source_l00072}00072\ \ \ \ \ \ \ \ \ popularSongsButton.setBounds(432,\ 256,\ 220,\ 54);}
+\DoxyCodeLine{\Hypertarget{_post_login_menu_8java_source_l00073}00073\ \ \ \ \ \ \ \ \ popularSongsButton.addActionListener(e\ -\/>\ \textcolor{keyword}{new}\ PopularSongsMenu(songManager));}
+\DoxyCodeLine{\Hypertarget{_post_login_menu_8java_source_l00074}00074\ }
+\DoxyCodeLine{\Hypertarget{_post_login_menu_8java_source_l00075}00075\ \ \ \ \ \ \ \ \ JButton\ recommendedSongsButton\ =\ \textcolor{keyword}{new}\ JButton(\textcolor{stringliteral}{"{}Recommended\ Songs"{}});}
+\DoxyCodeLine{\Hypertarget{_post_login_menu_8java_source_l00076}00076\ \ \ \ \ \ \ \ \ recommendedSongsButton.setFont(\textcolor{keyword}{new}\ Font(\textcolor{stringliteral}{"{}Bookman\ Old\ Style"{}},\ Font.BOLD,\ 14));}
+\DoxyCodeLine{\Hypertarget{_post_login_menu_8java_source_l00077}00077\ \ \ \ \ \ \ \ \ recommendedSongsButton.setBorderPainted(\textcolor{keyword}{false});}
+\DoxyCodeLine{\Hypertarget{_post_login_menu_8java_source_l00078}00078\ \ \ \ \ \ \ \ \ recommendedSongsButton.setBackground(\textcolor{keyword}{new}\ Color(216,\ 191,\ 216));}
+\DoxyCodeLine{\Hypertarget{_post_login_menu_8java_source_l00079}00079\ \ \ \ \ \ \ \ \ recommendedSongsButton.setBounds(432,\ 183,\ 220,\ 54);}
+\DoxyCodeLine{\Hypertarget{_post_login_menu_8java_source_l00080}00080\ \ \ \ \ \ \ \ \ recommendedSongsButton.addActionListener(e\ -\/>\ showRecommendedSong());}
+\DoxyCodeLine{\Hypertarget{_post_login_menu_8java_source_l00081}00081\ }
+\DoxyCodeLine{\Hypertarget{_post_login_menu_8java_source_l00082}00082\ \ \ \ \ \ \ \ \ JButton\ exitButton\ =\ \textcolor{keyword}{new}\ JButton(\textcolor{stringliteral}{"{}Exit"{}});}
+\DoxyCodeLine{\Hypertarget{_post_login_menu_8java_source_l00083}00083\ \ \ \ \ \ \ \ \ exitButton.setFont(\textcolor{keyword}{new}\ Font(\textcolor{stringliteral}{"{}Bookman\ Old\ Style"{}},\ Font.BOLD,\ 14));}
+\DoxyCodeLine{\Hypertarget{_post_login_menu_8java_source_l00084}00084\ \ \ \ \ \ \ \ \ exitButton.setBorderPainted(\textcolor{keyword}{false});}
+\DoxyCodeLine{\Hypertarget{_post_login_menu_8java_source_l00085}00085\ \ \ \ \ \ \ \ \ exitButton.setBackground(\textcolor{keyword}{new}\ Color(255,\ 204,\ 204));}
+\DoxyCodeLine{\Hypertarget{_post_login_menu_8java_source_l00086}00086\ \ \ \ \ \ \ \ \ exitButton.setBounds(457,\ 338,\ 166,\ 44);}
+\DoxyCodeLine{\Hypertarget{_post_login_menu_8java_source_l00087}00087\ \ \ \ \ \ \ \ \ exitButton.addActionListener(e\ -\/>\ System.exit(0));}
+\DoxyCodeLine{\Hypertarget{_post_login_menu_8java_source_l00088}00088\ \ \ \ \ \ \ \ \ getContentPane().setLayout(\textcolor{keyword}{null});}
+\DoxyCodeLine{\Hypertarget{_post_login_menu_8java_source_l00089}00089\ }
+\DoxyCodeLine{\Hypertarget{_post_login_menu_8java_source_l00090}00090\ \ \ \ \ \ \ \ \ getContentPane().add(searchButton);}
+\DoxyCodeLine{\Hypertarget{_post_login_menu_8java_source_l00091}00091\ \ \ \ \ \ \ \ \ getContentPane().add(playlistButton);}
+\DoxyCodeLine{\Hypertarget{_post_login_menu_8java_source_l00092}00092\ \ \ \ \ \ \ \ \ getContentPane().add(popularSongsButton);}
+\DoxyCodeLine{\Hypertarget{_post_login_menu_8java_source_l00093}00093\ \ \ \ \ \ \ \ \ getContentPane().add(recommendedSongsButton);}
+\DoxyCodeLine{\Hypertarget{_post_login_menu_8java_source_l00094}00094\ \ \ \ \ \ \ \ \ getContentPane().add(exitButton);}
+\DoxyCodeLine{\Hypertarget{_post_login_menu_8java_source_l00095}00095\ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{\Hypertarget{_post_login_menu_8java_source_l00096}00096\ \ \ \ \ \ \ \ \ JLabel\ lblNewLabel\ =\ \textcolor{keyword}{new}\ JLabel();}
+\DoxyCodeLine{\Hypertarget{_post_login_menu_8java_source_l00097}00097\ \ \ \ \ \ \ \ \ lblNewLabel.setIcon(\textcolor{keyword}{new}\ ImageIcon(getClass().getResource(\textcolor{stringliteral}{"{}/assets/valar.JPG"{}})));}
+\DoxyCodeLine{\Hypertarget{_post_login_menu_8java_source_l00098}00098\ \ \ \ \ \ \ \ \ lblNewLabel.setBounds(0,\ 0,\ 478,\ 422);}
+\DoxyCodeLine{\Hypertarget{_post_login_menu_8java_source_l00099}00099\ \ \ \ \ \ \ \ \ getContentPane().add(lblNewLabel);}
+\DoxyCodeLine{\Hypertarget{_post_login_menu_8java_source_l00100}00100\ }
+\DoxyCodeLine{\Hypertarget{_post_login_menu_8java_source_l00101}00101\ \ \ \ \ \ \ \ \ setVisible(\textcolor{keyword}{true});}
+\DoxyCodeLine{\Hypertarget{_post_login_menu_8java_source_l00102}00102\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_post_login_menu_8java_source_l00103}00103\ }
+\DoxyCodeLine{\Hypertarget{_post_login_menu_8java_source_l00108}00108\ \ \ \ \ \textcolor{keyword}{private}\ \textcolor{keywordtype}{void}\ showRecommendedSong()\ \{}
+\DoxyCodeLine{\Hypertarget{_post_login_menu_8java_source_l00109}00109\ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ Tüm\ şarkıları\ al}}
+\DoxyCodeLine{\Hypertarget{_post_login_menu_8java_source_l00110}00110\ \ \ \ \ \ \ \ \ Collection<Song>\ songs\ =\ songManager.getAllSongs();}
+\DoxyCodeLine{\Hypertarget{_post_login_menu_8java_source_l00111}00111\ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{\Hypertarget{_post_login_menu_8java_source_l00112}00112\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (songs.isEmpty())\ \{}
+\DoxyCodeLine{\Hypertarget{_post_login_menu_8java_source_l00113}00113\ \ \ \ \ \ \ \ \ \ \ \ \ JOptionPane.showMessageDialog(\textcolor{keyword}{this},\ \textcolor{stringliteral}{"{}Önerilecek\ şarkı\ yok."{}});}
+\DoxyCodeLine{\Hypertarget{_post_login_menu_8java_source_l00114}00114\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return};}
+\DoxyCodeLine{\Hypertarget{_post_login_menu_8java_source_l00115}00115\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_post_login_menu_8java_source_l00116}00116\ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{\Hypertarget{_post_login_menu_8java_source_l00117}00117\ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ Şarkıları\ bir\ listeye\ dönüştür}}
+\DoxyCodeLine{\Hypertarget{_post_login_menu_8java_source_l00118}00118\ \ \ \ \ \ \ \ \ List<Song>\ songList\ =\ \textcolor{keyword}{new}\ ArrayList<>(songs);}
+\DoxyCodeLine{\Hypertarget{_post_login_menu_8java_source_l00119}00119\ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{\Hypertarget{_post_login_menu_8java_source_l00120}00120\ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ Rastgele\ bir\ indeks\ seç}}
+\DoxyCodeLine{\Hypertarget{_post_login_menu_8java_source_l00121}00121\ \ \ \ \ \ \ \ \ Random\ rand\ =\ \textcolor{keyword}{new}\ Random();}
+\DoxyCodeLine{\Hypertarget{_post_login_menu_8java_source_l00122}00122\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ randomIndex\ =\ rand.nextInt(songList.size());}
+\DoxyCodeLine{\Hypertarget{_post_login_menu_8java_source_l00123}00123\ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{\Hypertarget{_post_login_menu_8java_source_l00124}00124\ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ Rastgele\ seçilen\ şarkıyı\ al}}
+\DoxyCodeLine{\Hypertarget{_post_login_menu_8java_source_l00125}00125\ \ \ \ \ \ \ \ \ Song\ recommended\ =\ songList.get(randomIndex);}
+\DoxyCodeLine{\Hypertarget{_post_login_menu_8java_source_l00126}00126\ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{\Hypertarget{_post_login_menu_8java_source_l00127}00127\ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ Şarkıyı\ kullanıcıya\ göster}}
+\DoxyCodeLine{\Hypertarget{_post_login_menu_8java_source_l00128}00128\ \ \ \ \ \ \ \ \ JOptionPane.showMessageDialog(\textcolor{keyword}{this},\ \textcolor{stringliteral}{"{}Önerilen\ Şarkı:\(\backslash\)n"{}}\ +\ recommended.toString(),\ \textcolor{stringliteral}{"{}Recommended\ Song"{}},\ JOptionPane.INFORMATION\_MESSAGE);}
+\DoxyCodeLine{\Hypertarget{_post_login_menu_8java_source_l00129}00129\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_post_login_menu_8java_source_l00130}00130\ \}}
+
+\end{DoxyCode}

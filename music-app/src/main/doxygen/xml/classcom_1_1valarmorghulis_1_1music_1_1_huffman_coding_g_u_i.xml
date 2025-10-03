@@ -1,0 +1,186 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.12.0" xml:lang="en-US">
+  <compounddef id="classcom_1_1valarmorghulis_1_1music_1_1_huffman_coding_g_u_i" kind="class" language="Java" prot="package">
+    <compoundname>com::valarmorghulis::music::HuffmanCodingGUI</compoundname>
+    <basecompoundref prot="public" virt="non-virtual">JFrame</basecompoundref>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="classcom_1_1valarmorghulis_1_1music_1_1_huffman_coding_g_u_i_1abc92a4ec02e8a216040385840ea84bfa" prot="private" static="no" mutable="no">
+        <type><ref refid="classcom_1_1valarmorghulis_1_1music_1_1_song_manager" kindref="compound">SongManager</ref></type>
+        <definition>SongManager com.valarmorghulis.music.HuffmanCodingGUI.songManager</definition>
+        <argsstring></argsstring>
+        <name>songManager</name>
+        <qualifiedname>com.valarmorghulis.music.HuffmanCodingGUI.songManager</qualifiedname>
+        <briefdescription>
+<para>Instance of <ref refid="classcom_1_1valarmorghulis_1_1music_1_1_song_manager" kindref="compound">SongManager</ref> to handle compression and decompression operations. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/HuffmanCodingGUI.java" line="28" column="25" bodyfile="music-app/src/main/java/com/valarmorghulis/music/HuffmanCodingGUI.java" bodystart="28" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classcom_1_1valarmorghulis_1_1music_1_1_huffman_coding_g_u_i_1afe4c69636037dfdaa800fbc7c4a91753" prot="private" static="no" mutable="no">
+        <type>JTextField</type>
+        <definition>JTextField com.valarmorghulis.music.HuffmanCodingGUI.inputField</definition>
+        <argsstring></argsstring>
+        <name>inputField</name>
+        <qualifiedname>com.valarmorghulis.music.HuffmanCodingGUI.inputField</qualifiedname>
+        <briefdescription>
+<para>Text field for entering the text to compress or decompress. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/HuffmanCodingGUI.java" line="33" column="24" bodyfile="music-app/src/main/java/com/valarmorghulis/music/HuffmanCodingGUI.java" bodystart="33" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classcom_1_1valarmorghulis_1_1music_1_1_huffman_coding_g_u_i_1ae018a62a80b61e2e0941701dd5f172eb" prot="private" static="no" mutable="no">
+        <type>JTextArea</type>
+        <definition>JTextArea com.valarmorghulis.music.HuffmanCodingGUI.outputArea</definition>
+        <argsstring></argsstring>
+        <name>outputArea</name>
+        <qualifiedname>com.valarmorghulis.music.HuffmanCodingGUI.outputArea</qualifiedname>
+        <briefdescription>
+<para>Text area to display the output of compression or decompression. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/HuffmanCodingGUI.java" line="38" column="23" bodyfile="music-app/src/main/java/com/valarmorghulis/music/HuffmanCodingGUI.java" bodystart="38" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classcom_1_1valarmorghulis_1_1music_1_1_huffman_coding_g_u_i_1a3753c7a26d08cd4b3c4fa008fe327415" prot="private" static="no" mutable="no">
+        <type>JButton</type>
+        <definition>JButton com.valarmorghulis.music.HuffmanCodingGUI.compressButton</definition>
+        <argsstring></argsstring>
+        <name>compressButton</name>
+        <qualifiedname>com.valarmorghulis.music.HuffmanCodingGUI.compressButton</qualifiedname>
+        <briefdescription>
+<para>Button to initiate the compression of input text. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/HuffmanCodingGUI.java" line="43" column="21" bodyfile="music-app/src/main/java/com/valarmorghulis/music/HuffmanCodingGUI.java" bodystart="43" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classcom_1_1valarmorghulis_1_1music_1_1_huffman_coding_g_u_i_1abfb66873996cf50d80bdb9398d674180" prot="private" static="no" mutable="no">
+        <type>JButton</type>
+        <definition>JButton com.valarmorghulis.music.HuffmanCodingGUI.decompressButton</definition>
+        <argsstring></argsstring>
+        <name>decompressButton</name>
+        <qualifiedname>com.valarmorghulis.music.HuffmanCodingGUI.decompressButton</qualifiedname>
+        <briefdescription>
+<para>Button to initiate the decompression of input text. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/HuffmanCodingGUI.java" line="48" column="21" bodyfile="music-app/src/main/java/com/valarmorghulis/music/HuffmanCodingGUI.java" bodystart="48" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_huffman_coding_g_u_i_1a9527d9422b7a31cf52cfea53eb39ab87" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>com.valarmorghulis.music.HuffmanCodingGUI.HuffmanCodingGUI</definition>
+        <argsstring>(SongManager songManager)</argsstring>
+        <name>HuffmanCodingGUI</name>
+        <qualifiedname>com.valarmorghulis.music.HuffmanCodingGUI.HuffmanCodingGUI</qualifiedname>
+        <param>
+          <type><ref refid="classcom_1_1valarmorghulis_1_1music_1_1_song_manager" kindref="compound">SongManager</ref></type>
+          <declname>songManager</declname>
+        </param>
+        <briefdescription>
+<para>Constructs the HuffmanCodingGUI with the specified <ref refid="classcom_1_1valarmorghulis_1_1music_1_1_song_manager" kindref="compound">SongManager</ref>. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>songManager</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The <ref refid="classcom_1_1valarmorghulis_1_1music_1_1_song_manager" kindref="compound">SongManager</ref> instance to handle compression and decompression. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/HuffmanCodingGUI.java" line="54" column="12" bodyfile="music-app/src/main/java/com/valarmorghulis/music/HuffmanCodingGUI.java" bodystart="54" bodyend="115"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-func">
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_huffman_coding_g_u_i_1a3300fbf61b233be2dacd75a33abee11b" prot="private" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void com.valarmorghulis.music.HuffmanCodingGUI.compressText</definition>
+        <argsstring>()</argsstring>
+        <name>compressText</name>
+        <qualifiedname>com.valarmorghulis.music.HuffmanCodingGUI.compressText</qualifiedname>
+        <briefdescription>
+<para>Compresses the input text using Huffman coding and displays the compressed data. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This method retrieves the text from <computeroutput><ref refid="_1afe4c69636037dfdaa800fbc7c4a91753" kindref="member">inputField</ref></computeroutput>, validates it, and uses <computeroutput><ref refid="classcom_1_1valarmorghulis_1_1music_1_1_song_manager_1a24a4c17f6fe1728dae8876ecc5b0caf3" kindref="member">SongManager#compressSongName(String)</ref></computeroutput> to compress the text. The compressed byte array is then displayed in <computeroutput><ref refid="_1ae018a62a80b61e2e0941701dd5f172eb" kindref="member">outputArea</ref></computeroutput>. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/HuffmanCodingGUI.java" line="121" column="18" bodyfile="music-app/src/main/java/com/valarmorghulis/music/HuffmanCodingGUI.java" bodystart="121" bodyend="135"/>
+      </memberdef>
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_huffman_coding_g_u_i_1a7e1397fcb9486002939470377c1ac1af" prot="private" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void com.valarmorghulis.music.HuffmanCodingGUI.decompressText</definition>
+        <argsstring>()</argsstring>
+        <name>decompressText</name>
+        <qualifiedname>com.valarmorghulis.music.HuffmanCodingGUI.decompressText</qualifiedname>
+        <briefdescription>
+<para>Decompresses the input text using Huffman coding and displays the decompressed text. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This method retrieves the text from <computeroutput><ref refid="_1afe4c69636037dfdaa800fbc7c4a91753" kindref="member">inputField</ref></computeroutput>, validates it, and uses <computeroutput><ref refid="classcom_1_1valarmorghulis_1_1music_1_1_song_manager_1ab51695c402186333e0dcca1aad38a86a" kindref="member">SongManager#decompressSongName(byte[])</ref></computeroutput> to decompress the text. The decompressed string is then displayed in <computeroutput><ref refid="_1ae018a62a80b61e2e0941701dd5f172eb" kindref="member">outputArea</ref></computeroutput>. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/HuffmanCodingGUI.java" line="141" column="18" bodyfile="music-app/src/main/java/com/valarmorghulis/music/HuffmanCodingGUI.java" bodystart="141" bodyend="156"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>Provides a graphical user interface for performing Huffman coding compression and decompression. </para>
+    </briefdescription>
+    <detaileddescription>
+<para>This class extends <computeroutput><ref refid="" kindref="compound">JFrame</ref></computeroutput> and allows users to input text to compress or decompress using Huffman coding algorithms. It utilizes <computeroutput><ref refid="classcom_1_1valarmorghulis_1_1music_1_1_song_manager" kindref="compound">SongManager</ref></computeroutput> for handling the compression and decompression logic. </para>
+    </detaileddescription>
+    <inheritancegraph>
+      <node id="1">
+        <label>com.valarmorghulis.music.HuffmanCodingGUI</label>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>JFrame</label>
+      </node>
+    </inheritancegraph>
+    <collaborationgraph>
+      <node id="1">
+        <label>com.valarmorghulis.music.HuffmanCodingGUI</label>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>JFrame</label>
+      </node>
+    </collaborationgraph>
+    <location file="music-app/src/main/java/com/valarmorghulis/music/HuffmanCodingGUI.java" line="24" column="1" bodyfile="music-app/src/main/java/com/valarmorghulis/music/HuffmanCodingGUI.java" bodystart="24" bodyend="157"/>
+    <listofallmembers>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_huffman_coding_g_u_i_1a3753c7a26d08cd4b3c4fa008fe327415" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::HuffmanCodingGUI</scope><name>compressButton</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_huffman_coding_g_u_i_1a3300fbf61b233be2dacd75a33abee11b" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::HuffmanCodingGUI</scope><name>compressText</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_huffman_coding_g_u_i_1abfb66873996cf50d80bdb9398d674180" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::HuffmanCodingGUI</scope><name>decompressButton</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_huffman_coding_g_u_i_1a7e1397fcb9486002939470377c1ac1af" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::HuffmanCodingGUI</scope><name>decompressText</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_huffman_coding_g_u_i_1a9527d9422b7a31cf52cfea53eb39ab87" prot="public" virt="non-virtual"><scope>com::valarmorghulis::music::HuffmanCodingGUI</scope><name>HuffmanCodingGUI</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_huffman_coding_g_u_i_1afe4c69636037dfdaa800fbc7c4a91753" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::HuffmanCodingGUI</scope><name>inputField</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_huffman_coding_g_u_i_1ae018a62a80b61e2e0941701dd5f172eb" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::HuffmanCodingGUI</scope><name>outputArea</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_huffman_coding_g_u_i_1abc92a4ec02e8a216040385840ea84bfa" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::HuffmanCodingGUI</scope><name>songManager</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

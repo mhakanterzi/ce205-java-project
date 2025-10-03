@@ -1,0 +1,227 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.12.0" xml:lang="en-US">
+  <compounddef id="classcom_1_1valarmorghulis_1_1music_1_1_search_menu" kind="class" language="Java" prot="package">
+    <compoundname>com::valarmorghulis::music::SearchMenu</compoundname>
+    <basecompoundref prot="public" virt="non-virtual">JFrame</basecompoundref>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="classcom_1_1valarmorghulis_1_1music_1_1_search_menu_1a94f5dbf3883ef4c4b5d3c03e74e420ce" prot="private" static="no" mutable="no">
+        <type>JTextField</type>
+        <definition>JTextField com.valarmorghulis.music.SearchMenu.searchField</definition>
+        <argsstring></argsstring>
+        <name>searchField</name>
+        <qualifiedname>com.valarmorghulis.music.SearchMenu.searchField</qualifiedname>
+        <briefdescription>
+<para>Text field for entering search queries. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/SearchMenu.java" line="37" column="24" bodyfile="music-app/src/main/java/com/valarmorghulis/music/SearchMenu.java" bodystart="37" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classcom_1_1valarmorghulis_1_1music_1_1_search_menu_1a8eba0094e2a7b094d2a9ebbb8708f838" prot="private" static="no" mutable="no">
+        <type>JList&lt; String &gt;</type>
+        <definition>JList&lt;String&gt; com.valarmorghulis.music.SearchMenu.resultList</definition>
+        <argsstring></argsstring>
+        <name>resultList</name>
+        <qualifiedname>com.valarmorghulis.music.SearchMenu.resultList</qualifiedname>
+        <briefdescription>
+<para>JList component to display search results. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/SearchMenu.java" line="42" column="19" bodyfile="music-app/src/main/java/com/valarmorghulis/music/SearchMenu.java" bodystart="42" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classcom_1_1valarmorghulis_1_1music_1_1_search_menu_1acbc989924dc46ad6b5710486b2327553" prot="private" static="no" mutable="no">
+        <type>DefaultListModel&lt; String &gt;</type>
+        <definition>DefaultListModel&lt;String&gt; com.valarmorghulis.music.SearchMenu.listModel</definition>
+        <argsstring></argsstring>
+        <name>listModel</name>
+        <qualifiedname>com.valarmorghulis.music.SearchMenu.listModel</qualifiedname>
+        <briefdescription>
+<para>Model for the JList to manage search result data. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/SearchMenu.java" line="47" column="30" bodyfile="music-app/src/main/java/com/valarmorghulis/music/SearchMenu.java" bodystart="47" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classcom_1_1valarmorghulis_1_1music_1_1_search_menu_1a969d5d3859021f52d5de528dfac17214" prot="private" static="no" mutable="no">
+        <type><ref refid="classcom_1_1valarmorghulis_1_1music_1_1_song_manager" kindref="compound">SongManager</ref></type>
+        <definition>SongManager com.valarmorghulis.music.SearchMenu.songManager</definition>
+        <argsstring></argsstring>
+        <name>songManager</name>
+        <qualifiedname>com.valarmorghulis.music.SearchMenu.songManager</qualifiedname>
+        <briefdescription>
+<para>Instance of <computeroutput><ref refid="classcom_1_1valarmorghulis_1_1music_1_1_song_manager" kindref="compound">SongManager</ref></computeroutput> to handle song-related operations. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/SearchMenu.java" line="52" column="25" bodyfile="music-app/src/main/java/com/valarmorghulis/music/SearchMenu.java" bodystart="52" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classcom_1_1valarmorghulis_1_1music_1_1_search_menu_1aef134bb3ee332c8f674f526d1f62c4a7" prot="private" static="no" mutable="no">
+        <type><ref refid="classcom_1_1valarmorghulis_1_1music_1_1_playlist_manager" kindref="compound">PlaylistManager</ref></type>
+        <definition>PlaylistManager com.valarmorghulis.music.SearchMenu.playlistManager</definition>
+        <argsstring></argsstring>
+        <name>playlistManager</name>
+        <qualifiedname>com.valarmorghulis.music.SearchMenu.playlistManager</qualifiedname>
+        <briefdescription>
+<para>Instance of <computeroutput><ref refid="classcom_1_1valarmorghulis_1_1music_1_1_playlist_manager" kindref="compound">PlaylistManager</ref></computeroutput> to handle playlist-related operations. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/SearchMenu.java" line="57" column="29" bodyfile="music-app/src/main/java/com/valarmorghulis/music/SearchMenu.java" bodystart="57" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classcom_1_1valarmorghulis_1_1music_1_1_search_menu_1a4d82bf6d024ab1d6bbde8eb8dd35bec0" prot="private" static="no" mutable="no">
+        <type><ref refid="classcom_1_1valarmorghulis_1_1music_1_1_k_m_p_algorithm" kindref="compound">KMPAlgorithm</ref></type>
+        <definition>KMPAlgorithm com.valarmorghulis.music.SearchMenu.kmp</definition>
+        <argsstring></argsstring>
+        <name>kmp</name>
+        <qualifiedname>com.valarmorghulis.music.SearchMenu.kmp</qualifiedname>
+        <briefdescription>
+<para>Instance of <computeroutput><ref refid="classcom_1_1valarmorghulis_1_1music_1_1_k_m_p_algorithm" kindref="compound">KMPAlgorithm</ref></computeroutput> to perform efficient string searching. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/SearchMenu.java" line="62" column="26" bodyfile="music-app/src/main/java/com/valarmorghulis/music/SearchMenu.java" bodystart="62" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_search_menu_1ad14895dd031c6791f29567c9b3787386" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>com.valarmorghulis.music.SearchMenu.SearchMenu</definition>
+        <argsstring>(SongManager songManager, PlaylistManager playlistManager)</argsstring>
+        <name>SearchMenu</name>
+        <qualifiedname>com.valarmorghulis.music.SearchMenu.SearchMenu</qualifiedname>
+        <param>
+          <type><ref refid="classcom_1_1valarmorghulis_1_1music_1_1_song_manager" kindref="compound">SongManager</ref></type>
+          <declname>songManager</declname>
+        </param>
+        <param>
+          <type><ref refid="classcom_1_1valarmorghulis_1_1music_1_1_playlist_manager" kindref="compound">PlaylistManager</ref></type>
+          <declname>playlistManager</declname>
+        </param>
+        <briefdescription>
+<para>Constructs the SearchMenu with the specified <ref refid="classcom_1_1valarmorghulis_1_1music_1_1_song_manager" kindref="compound">SongManager</ref> and <ref refid="classcom_1_1valarmorghulis_1_1music_1_1_playlist_manager" kindref="compound">PlaylistManager</ref>. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>songManager</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The <computeroutput><ref refid="classcom_1_1valarmorghulis_1_1music_1_1_song_manager" kindref="compound">SongManager</ref></computeroutput> instance to manage songs. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>playlistManager</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The <computeroutput><ref refid="classcom_1_1valarmorghulis_1_1music_1_1_playlist_manager" kindref="compound">PlaylistManager</ref></computeroutput> instance to manage playlists. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/SearchMenu.java" line="69" column="12" bodyfile="music-app/src/main/java/com/valarmorghulis/music/SearchMenu.java" bodystart="69" bodyend="171"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-func">
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_search_menu_1a4fdf5834308eef979e679e2b0fef2156" prot="private" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void com.valarmorghulis.music.SearchMenu.filterResults</definition>
+        <argsstring>()</argsstring>
+        <name>filterResults</name>
+        <qualifiedname>com.valarmorghulis.music.SearchMenu.filterResults</qualifiedname>
+        <briefdescription>
+<para>Filters search results based on the input query using the KMP algorithm. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This method retrieves the search query from <computeroutput><ref refid="_1a94f5dbf3883ef4c4b5d3c03e74e420ce" kindref="member">searchField</ref></computeroutput>, clears the current <computeroutput><ref refid="_1acbc989924dc46ad6b5710486b2327553" kindref="member">listModel</ref></computeroutput>, and populates it with matching songs and playlists. It uses <computeroutput><ref refid="classcom_1_1valarmorghulis_1_1music_1_1_k_m_p_algorithm_1abac187a94ba13977b2280d22b7e7d65f" kindref="member">KMPAlgorithm#KMPSearch(String, String)</ref></computeroutput> to find occurrences of the query in the song and playlist data. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/SearchMenu.java" line="177" column="18" bodyfile="music-app/src/main/java/com/valarmorghulis/music/SearchMenu.java" bodystart="177" bodyend="197"/>
+      </memberdef>
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_search_menu_1abd7f00d10d3a79f6051367993b9b7d89" prot="private" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void com.valarmorghulis.music.SearchMenu.filterByType</definition>
+        <argsstring>(String type)</argsstring>
+        <name>filterByType</name>
+        <qualifiedname>com.valarmorghulis.music.SearchMenu.filterByType</qualifiedname>
+        <param>
+          <type>String</type>
+          <declname>type</declname>
+        </param>
+        <briefdescription>
+<para>Filters search results based on the specified type (song, artist, genre, playlist). </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>type</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The type of search to perform. Valid values are &quot;song&quot;, &quot;artist&quot;, &quot;genre&quot;, and &quot;playlist&quot;. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/SearchMenu.java" line="203" column="18" bodyfile="music-app/src/main/java/com/valarmorghulis/music/SearchMenu.java" bodystart="203" bodyend="247"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>Provides a graphical user interface for searching songs, artists, genres, and playlists. </para>
+    </briefdescription>
+    <detaileddescription>
+<para>This class extends <computeroutput><ref refid="" kindref="compound">JFrame</ref></computeroutput> and allows users to input search queries and filter results based on type (song, artist, genre, playlist). It utilizes <computeroutput><ref refid="classcom_1_1valarmorghulis_1_1music_1_1_song_manager" kindref="compound">SongManager</ref></computeroutput> and <computeroutput><ref refid="classcom_1_1valarmorghulis_1_1music_1_1_playlist_manager" kindref="compound">PlaylistManager</ref></computeroutput> to fetch and manage the data, and employs <computeroutput><ref refid="classcom_1_1valarmorghulis_1_1music_1_1_k_m_p_algorithm" kindref="compound">KMPAlgorithm</ref></computeroutput> for efficient search operations. </para>
+    </detaileddescription>
+    <inheritancegraph>
+      <node id="1">
+        <label>com.valarmorghulis.music.SearchMenu</label>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>JFrame</label>
+      </node>
+    </inheritancegraph>
+    <collaborationgraph>
+      <node id="1">
+        <label>com.valarmorghulis.music.SearchMenu</label>
+        <childnode refid="2" relation="public-inheritance">
+        </childnode>
+      </node>
+      <node id="2">
+        <label>JFrame</label>
+      </node>
+    </collaborationgraph>
+    <location file="music-app/src/main/java/com/valarmorghulis/music/SearchMenu.java" line="33" column="1" bodyfile="music-app/src/main/java/com/valarmorghulis/music/SearchMenu.java" bodystart="33" bodyend="248"/>
+    <listofallmembers>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_search_menu_1abd7f00d10d3a79f6051367993b9b7d89" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::SearchMenu</scope><name>filterByType</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_search_menu_1a4fdf5834308eef979e679e2b0fef2156" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::SearchMenu</scope><name>filterResults</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_search_menu_1a4d82bf6d024ab1d6bbde8eb8dd35bec0" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::SearchMenu</scope><name>kmp</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_search_menu_1acbc989924dc46ad6b5710486b2327553" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::SearchMenu</scope><name>listModel</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_search_menu_1aef134bb3ee332c8f674f526d1f62c4a7" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::SearchMenu</scope><name>playlistManager</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_search_menu_1a8eba0094e2a7b094d2a9ebbb8708f838" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::SearchMenu</scope><name>resultList</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_search_menu_1a94f5dbf3883ef4c4b5d3c03e74e420ce" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::SearchMenu</scope><name>searchField</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_search_menu_1ad14895dd031c6791f29567c9b3787386" prot="public" virt="non-virtual"><scope>com::valarmorghulis::music::SearchMenu</scope><name>SearchMenu</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_search_menu_1a969d5d3859021f52d5de528dfac17214" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::SearchMenu</scope><name>songManager</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

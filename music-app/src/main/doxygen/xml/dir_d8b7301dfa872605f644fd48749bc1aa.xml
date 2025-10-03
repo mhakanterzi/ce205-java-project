@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.12.0" xml:lang="en-US">
+  <compounddef id="dir_d8b7301dfa872605f644fd48749bc1aa" kind="dir">
+    <compoundname>music-app/src/main/java/com/valarmorghulis/music</compoundname>
+    <innerfile refid="_admin_menu_8java">AdminMenu.java</innerfile>
+    <innerfile refid="_artist_8java">Artist.java</innerfile>
+    <innerfile refid="_artist_manager_8java">ArtistManager.java</innerfile>
+    <innerfile refid="_artist_manager_g_u_i_8java">ArtistManagerGUI.java</innerfile>
+    <innerfile refid="_compression_manager_8java">CompressionManager.java</innerfile>
+    <innerfile refid="_connected_components_menu_8java">ConnectedComponentsMenu.java</innerfile>
+    <innerfile refid="_genre_8java">Genre.java</innerfile>
+    <innerfile refid="_genre_manager_8java">GenreManager.java</innerfile>
+    <innerfile refid="_genre_manager_g_u_i_8java">GenreManagerGUI.java</innerfile>
+    <innerfile refid="_graph_traversal_8java">GraphTraversal.java</innerfile>
+    <innerfile refid="_graph_traversal_g_u_i_8java">GraphTraversalGUI.java</innerfile>
+    <innerfile refid="_hash_table_8java">HashTable.java</innerfile>
+    <innerfile refid="_huffman_coding_8java">HuffmanCoding.java</innerfile>
+    <innerfile refid="_huffman_coding_g_u_i_8java">HuffmanCodingGUI.java</innerfile>
+    <innerfile refid="_k_m_p_algorithm_8java">KMPAlgorithm.java</innerfile>
+    <innerfile refid="_login_menu_8java">LoginMenu.java</innerfile>
+    <innerfile refid="_playlist_8java">Playlist.java</innerfile>
+    <innerfile refid="_playlist_manager_8java">PlaylistManager.java</innerfile>
+    <innerfile refid="_playlist_menu_8java">PlaylistMenu.java</innerfile>
+    <innerfile refid="_popular_songs_menu_8java">PopularSongsMenu.java</innerfile>
+    <innerfile refid="_post_login_menu_8java">PostLoginMenu.java</innerfile>
+    <innerfile refid="_relationships_manager_g_u_i_8java">RelationshipsManagerGUI.java</innerfile>
+    <innerfile refid="_search_menu_8java">SearchMenu.java</innerfile>
+    <innerfile refid="_song_8java">Song.java</innerfile>
+    <innerfile refid="_song_manager_8java">SongManager.java</innerfile>
+    <innerfile refid="_song_manager_g_u_i_8java">SongManagerGUI.java</innerfile>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="music-app/src/main/java/com/valarmorghulis/music/"/>
+  </compounddef>
+</doxygen>

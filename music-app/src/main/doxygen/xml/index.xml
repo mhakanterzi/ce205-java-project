@@ -1,0 +1,405 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygenindex xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="index.xsd" version="1.12.0" xml:lang="en-US">
+  <compound refid="classcom_1_1valarmorghulis_1_1music_1_1_admin_menu" kind="class"><name>com::valarmorghulis::music::AdminMenu</name>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_admin_menu_1ad9cc523deae0d322e03da865b6f85f5f" kind="variable"><name>genreManager</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_admin_menu_1abfaa08064f3cb23989e012a8378db13f" kind="variable"><name>artistManager</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_admin_menu_1aa433c7c681976398cadce6ba5711566c" kind="variable"><name>songManager</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_admin_menu_1aca787cf6464b6ecab944a368bd85862c" kind="variable"><name>playlistManager</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_admin_menu_1a37a3ab94edb951db2c141e2c512b5c16" kind="function"><name>AdminMenu</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_admin_menu_1a47e73acb90b79ffadcdb735b65c2d31c" kind="function"><name>addArtist</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_admin_menu_1a3d582a1548ae000bcf9417153bc99cf8" kind="function"><name>addGenre</name></member>
+  </compound>
+  <compound refid="classcom_1_1valarmorghulis_1_1music_1_1_artist" kind="class"><name>com::valarmorghulis::music::Artist</name>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_1a69d6d7e6bdb3bd941eaaf53e13647fb1" kind="variable"><name>serialVersionUID</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_1a9e5188baa19e6dfc03ce28b6e9c3f56b" kind="variable"><name>artistName</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_1a4d6f0e9e28b2907da67776ae50959683" kind="variable"><name>collaborations</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_1accd01e46f28b142d6885be79d69fdf08" kind="function"><name>Artist</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_1aa482d33795c4a0794ac7b16a40ae97c0" kind="function"><name>getArtistName</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_1a5ebc9b702a5fdf7ef017fc3239b0bf5a" kind="function"><name>setArtistName</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_1a039597d60e8f7ee520210bfe291fb4a6" kind="function"><name>getCollaborations</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_1ac9d8247f0695f35a1ee3c48e0795f975" kind="function"><name>addCollaboration</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_1aa1e2a7ee80ccb0bfd6929e5c35f01e64" kind="function"><name>removeCollaboration</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_1afbec2ebe9c2e04baa63230a98f5b1dab" kind="function"><name>toString</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_1a04da30a6c10111754501ab35f8c8a103" kind="function"><name>equals</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_1ae39d0b96c196d2f0f63fc078ce6093de" kind="function"><name>hashCode</name></member>
+  </compound>
+  <compound refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager" kind="class"><name>com::valarmorghulis::music::ArtistManager</name>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_1a771c0410b611d195b96d71c2316a3e2d" kind="variable"><name>ARTIST_FILE</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_1a4b0149b9791d60e2095339ae75d41cb8" kind="variable"><name>artistTable</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_1a43b9002794b0597ea77f9c1e5670babb" kind="variable"><name>tableSize</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_1a77da4ce0639384538395c9912ec67f1d" kind="function"><name>ArtistManager</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_1ab79f4c8806bcb5f2518f527c0ec91a42" kind="function"><name>addArtist</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_1aa5e6470919f0043d2df7371397e73874" kind="function"><name>removeArtist</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_1a6cc49e79d2857a089539ecccd49e6bdb" kind="function"><name>updateArtist</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_1a741cbd63a9990017d296e99479eaa886" kind="function"><name>addCollaboration</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_1aceb49ce68824e74100bc6fac6d0dbe79" kind="function"><name>removeCollaboration</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_1a0de26d0002b879f38c3d2d7fa4cea3fd" kind="function"><name>getAllArtists</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_1a9ae562f500df0816598a45216714ec27" kind="function"><name>getArtist</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_1a414676edb6aece454521da2f6933edef" kind="function"><name>loadArtists</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_1a21a7c907d178d4232b94610f9ef600d3" kind="function"><name>saveArtists</name></member>
+  </compound>
+  <compound refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_g_u_i" kind="class"><name>com::valarmorghulis::music::ArtistManagerGUI</name>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_g_u_i_1aa99df982a17287cb1e3726758906e791" kind="variable"><name>artistManager</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_g_u_i_1a18c7083e6ec0c8da08eb684ef6d68d56" kind="variable"><name>artistJList</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_g_u_i_1abe90cde466e6fa0548708bbf30011e89" kind="variable"><name>listModel</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_g_u_i_1adbdef34825ddfaa387b4266dcc5467ba" kind="function"><name>ArtistManagerGUI</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_g_u_i_1af1cb5afae61b20f656e2990176915c59" kind="function"><name>loadArtists</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_g_u_i_1a6085ad6ae96a62fb449813a1090c00c7" kind="function"><name>addArtist</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_g_u_i_1a4cccd33dbc0d0fd9049e01a3ee1092c9" kind="function"><name>editArtist</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_artist_manager_g_u_i_1a961b7e355eeead9d0cc1f2a4971474fc" kind="function"><name>deleteArtist</name></member>
+  </compound>
+  <compound refid="classcom_1_1valarmorghulis_1_1music_1_1_compression_manager" kind="class"><name>com::valarmorghulis::music::CompressionManager</name>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_compression_manager_1a5c94dcba821ea410f6885a31be95f505" kind="function"><name>compressText</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_compression_manager_1a4c73d66354bdfdb397b2fb19ea103be4" kind="function"><name>decompressText</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_compression_manager_1ab8b06e51138a7263e8fe331ade169f38" kind="function"><name>compressFile</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_compression_manager_1a10d435a8f3bc2eee22d3baa8826efa39" kind="function"><name>decompressFile</name></member>
+  </compound>
+  <compound refid="classcom_1_1valarmorghulis_1_1music_1_1_connected_components_menu" kind="class"><name>com::valarmorghulis::music::ConnectedComponentsMenu</name>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_connected_components_menu_1ae278381ac29850653d0af2248085fa3c" kind="variable"><name>artistManager</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_connected_components_menu_1ac69ab9b96ca3f247169bfcbe0e040579" kind="variable"><name>graphTraversal</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_connected_components_menu_1a5605b1d35789746f98a3400ce5d9b1d8" kind="variable"><name>resultArea</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_connected_components_menu_1a3f5ba85268d71fdc0283dfb5f720eecf" kind="variable"><name>refreshButton</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_connected_components_menu_1a4b3d145c221ecf4f999d99be17ce095c" kind="function"><name>ConnectedComponentsMenu</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_connected_components_menu_1af660c58e5fb7db4f6b0d4a6c14457a94" kind="function"><name>loadConnectedComponents</name></member>
+  </compound>
+  <compound refid="classcom_1_1valarmorghulis_1_1music_1_1_hash_table_1_1_entry" kind="class"><name>com::valarmorghulis::music::HashTable::Entry</name>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_hash_table_1_1_entry_1aebd0688af456f093c1f62d59d541eef4" kind="variable"><name>serialVersionUID</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_hash_table_1_1_entry_1a960557149cea2e681f6691f54489c89a" kind="variable"><name>key</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_hash_table_1_1_entry_1a288e48005a0e90149dd71cfe8a4960c9" kind="variable"><name>value</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_hash_table_1_1_entry_1a16aafb082501dd5043f7859b738a76a3" kind="function"><name>Entry</name></member>
+  </compound>
+  <compound refid="class_entry" kind="class"><name>Entry</name>
+  </compound>
+  <compound refid="classcom_1_1valarmorghulis_1_1music_1_1_genre" kind="class"><name>com::valarmorghulis::music::Genre</name>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_genre_1a53a2024250eca83fc64da3826db57a7b" kind="variable"><name>serialVersionUID</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_genre_1af90b7d7b9f89d73d6f24389916da61f8" kind="variable"><name>genreName</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_genre_1a027d79c6aec72517d94ab8a35f1e51e0" kind="function"><name>Genre</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_genre_1a8cb090636530b94268689afe34e7770f" kind="function"><name>getGenreName</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_genre_1a36f43aa9104c8cacf48e5b08b99a0241" kind="function"><name>setGenreName</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_genre_1ab2e677ed40eb36b98a595faab1b54261" kind="function"><name>toString</name></member>
+  </compound>
+  <compound refid="classcom_1_1valarmorghulis_1_1music_1_1_genre_manager" kind="class"><name>com::valarmorghulis::music::GenreManager</name>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_genre_manager_1a478e633e602505a4c8d18f35f53452b0" kind="variable"><name>GENRE_FILE</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_genre_manager_1a9449c498f26b0b377963fb21e78c82a1" kind="variable"><name>genreTable</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_genre_manager_1ade85453fbde0d04ff92ba14cc186bb9c" kind="variable"><name>tableSize</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_genre_manager_1ae55ddeec21fbbbb3f97dcef49ebfeec1" kind="function"><name>GenreManager</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_genre_manager_1ade6b60ac4d4f7475862950839cf49871" kind="function"><name>addGenre</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_genre_manager_1ac45d8a07ffe77751c0b6cabe68acdd51" kind="function"><name>removeGenre</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_genre_manager_1ab48d5ab588b8ddf48c297a23e0406136" kind="function"><name>updateGenre</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_genre_manager_1ac847d0a7c66c5afd92405c6f6e6dca1d" kind="function"><name>getAllGenres</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_genre_manager_1a08afb657e584b29ccb3fac8454968f91" kind="function"><name>getGenre</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_genre_manager_1ac0a322ceea39d567fe9e2a1ec9208649" kind="function"><name>loadGenres</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_genre_manager_1ac8099db3972dfc223a7249ea684186ff" kind="function"><name>saveGenres</name></member>
+  </compound>
+  <compound refid="classcom_1_1valarmorghulis_1_1music_1_1_genre_manager_g_u_i" kind="class"><name>com::valarmorghulis::music::GenreManagerGUI</name>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_genre_manager_g_u_i_1ae620ddd7954c0ab10b45ccd961d48996" kind="variable"><name>genreManager</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_genre_manager_g_u_i_1a269ed91f305576a4449508c62509c534" kind="variable"><name>genreJList</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_genre_manager_g_u_i_1ae7f118eadeed3dbdee7f650db3793c0c" kind="variable"><name>listModel</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_genre_manager_g_u_i_1af4f55d80f9109b36aeddb648ba8ed34e" kind="function"><name>GenreManagerGUI</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_genre_manager_g_u_i_1ade316017ac775fbd65241b99d5f8ef9a" kind="function"><name>loadGenres</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_genre_manager_g_u_i_1ab36dd4378eb1158168d1ec5b849fd924" kind="function"><name>addGenre</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_genre_manager_g_u_i_1ae3ab745fdcddfd957798b70cf15fad14" kind="function"><name>editGenre</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_genre_manager_g_u_i_1a68bf609bfe92182fafe53995c415b4af" kind="function"><name>deleteGenre</name></member>
+  </compound>
+  <compound refid="classcom_1_1valarmorghulis_1_1music_1_1_graph_traversal" kind="class"><name>com::valarmorghulis::music::GraphTraversal</name>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_graph_traversal_1a4132e26c8db51d0d4d6e9a5ff55db629" kind="variable"><name>artistManager</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_graph_traversal_1a92c77e6eb84579cbf30ba04caf624c9d" kind="function"><name>GraphTraversal</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_graph_traversal_1acebd9df9c79603badcb85245f9c75bf5" kind="function"><name>bfs</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_graph_traversal_1aed79f18685f5740a1428fad0b699fa27" kind="function"><name>dfs</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_graph_traversal_1a432a7506cac0b6d21f9a2d28efe24b33" kind="function"><name>bfsTraversal</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_graph_traversal_1a0af37dc649233854ba1f0863fbd55414" kind="function"><name>dfsTraversal</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_graph_traversal_1a01825a792fa50190e118d7e1dd9c9387" kind="function"><name>findConnectedComponents</name></member>
+  </compound>
+  <compound refid="classcom_1_1valarmorghulis_1_1music_1_1_graph_traversal_g_u_i" kind="class"><name>com::valarmorghulis::music::GraphTraversalGUI</name>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_graph_traversal_g_u_i_1a7bab2b12c2e1dac91ddfb0d4d00d20c6" kind="variable"><name>artistManager</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_graph_traversal_g_u_i_1a60d3e95adae9689ab9d4b9cd0e70ffd3" kind="variable"><name>graphTraversal</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_graph_traversal_g_u_i_1ad5e986c99df39964d64bd8c82e91b965" kind="variable"><name>startArtistField</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_graph_traversal_g_u_i_1a9397da3aeedf18146c9d100bc9e268db" kind="variable"><name>targetArtistField</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_graph_traversal_g_u_i_1ab2c0d3ccbb2ba7016daf01da64e1e4f0" kind="variable"><name>resultArea</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_graph_traversal_g_u_i_1aab1d87e6504b8e67ef17249979711045" kind="function"><name>GraphTraversalGUI</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_graph_traversal_g_u_i_1aac4d07e3b9e708ae2148330e25fb25c9" kind="function"><name>findPathBFS</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_graph_traversal_g_u_i_1af2103e291cda7111adb753293309ecf4" kind="function"><name>findPathDFS</name></member>
+  </compound>
+  <compound refid="classcom_1_1valarmorghulis_1_1music_1_1_hash_table" kind="class"><name>com::valarmorghulis::music::HashTable</name>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_hash_table_1a5660f0c7a36bc73422bf671efca9051d" kind="variable"><name>serialVersionUID</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_hash_table_1a3145823a386693933ca163de8dd85d3a" kind="variable"><name>LOAD_FACTOR_THRESHOLD</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_hash_table_1a191eb358401a02ffa75c2ed95305c6bb" kind="variable"><name>size</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_hash_table_1a58086b9120e4177c2f84b27f8b506669" kind="variable"><name>count</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_hash_table_1addefd6ad2d5d066d62f728da9aa745e7" kind="variable"><name>table</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_hash_table_1ab3a6ff02c8ee66b0f49ec8bcc8b26725" kind="function"><name>HashTable</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_hash_table_1a1dffd5f8847fc809c3d8509cee99fed0" kind="function"><name>put</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_hash_table_1a77c0de6adb803c49ab2f5965ad462f96" kind="function"><name>get</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_hash_table_1a9a4cedb8519f3f2543082e6081ab1bb2" kind="function"><name>remove</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_hash_table_1afab280aaf7f9710bbd2334fdfa0439c6" kind="function"><name>keys</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_hash_table_1adeca40c03d74b51c19ff51d1a61825dd" kind="function"><name>values</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_hash_table_1a4bc3c33088b6cc80908e0615fecda82c" kind="function"><name>hash</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_hash_table_1a0f5e9e15e12ed90093bae519f261a49f" kind="function"><name>resize</name></member>
+  </compound>
+  <compound refid="classcom_1_1valarmorghulis_1_1music_1_1_huffman_coding" kind="class"><name>com::valarmorghulis::music::HuffmanCoding</name>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_huffman_coding_1a767b59eb37c0174ff725dd1b7997ea69" kind="variable"><name>root</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_huffman_coding_1a325ec6739708e8fa23ec5b88e838eb17" kind="variable"><name>huffmanCodes</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_huffman_coding_1a1f0cd83dde70bddb4ad31e838532191b" kind="variable"><name>reverseCodes</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_huffman_coding_1a5d2d41c80876b24bbd62ec109f5a4800" kind="function"><name>compress</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_huffman_coding_1a5aa82e3ce2ad7a955a40e983a0d6e6c1" kind="function"><name>decompress</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_huffman_coding_1a39bab85641ba07163a545372466ccae1" kind="function"><name>buildFrequencyMap</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_huffman_coding_1a5abf4dff59dddb026b209325d51bff39" kind="function"><name>buildHuffmanTree</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_huffman_coding_1abab01ff066ab13cf1a9ebd3e36f428bf" kind="function"><name>buildHuffmanCodes</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_huffman_coding_1ad216e83becb3a929aad90772de9d0670" kind="function"><name>buildCodesRecursive</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_huffman_coding_1a3824b433bf850eae70af1d48a720197b" kind="function"><name>writeBitStringAsBytes</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_huffman_coding_1abbd3fe01225980da42ac61554244c957" kind="function"><name>readRemainingAsBitString</name></member>
+  </compound>
+  <compound refid="classcom_1_1valarmorghulis_1_1music_1_1_huffman_coding_g_u_i" kind="class"><name>com::valarmorghulis::music::HuffmanCodingGUI</name>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_huffman_coding_g_u_i_1abc92a4ec02e8a216040385840ea84bfa" kind="variable"><name>songManager</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_huffman_coding_g_u_i_1afe4c69636037dfdaa800fbc7c4a91753" kind="variable"><name>inputField</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_huffman_coding_g_u_i_1ae018a62a80b61e2e0941701dd5f172eb" kind="variable"><name>outputArea</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_huffman_coding_g_u_i_1a3753c7a26d08cd4b3c4fa008fe327415" kind="variable"><name>compressButton</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_huffman_coding_g_u_i_1abfb66873996cf50d80bdb9398d674180" kind="variable"><name>decompressButton</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_huffman_coding_g_u_i_1a9527d9422b7a31cf52cfea53eb39ab87" kind="function"><name>HuffmanCodingGUI</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_huffman_coding_g_u_i_1a3300fbf61b233be2dacd75a33abee11b" kind="function"><name>compressText</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_huffman_coding_g_u_i_1a7e1397fcb9486002939470377c1ac1af" kind="function"><name>decompressText</name></member>
+  </compound>
+  <compound refid="classcom_1_1valarmorghulis_1_1music_1_1_k_m_p_algorithm" kind="class"><name>com::valarmorghulis::music::KMPAlgorithm</name>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_k_m_p_algorithm_1a519bc1d574cac8c452fef82e8fdb0e1c" kind="function"><name>computeLPSArray</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_k_m_p_algorithm_1abac187a94ba13977b2280d22b7e7d65f" kind="function"><name>KMPSearch</name></member>
+  </compound>
+  <compound refid="classcom_1_1valarmorghulis_1_1music_1_1_login_menu" kind="class"><name>com::valarmorghulis::music::LoginMenu</name>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_login_menu_1a7ff7e255967b13a4257d91ba2e96837e" kind="variable"><name>USER_FILE</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_login_menu_1aa0390e93f1343111efdbe14ce4a37478" kind="variable"><name>ADMIN_USERNAME</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_login_menu_1a076ba403506599fe358240e3a1e0494a" kind="variable"><name>ADMIN_PASSWORD</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_login_menu_1a9b6ee7f341d8ac7076489439c456bd97" kind="function"><name>main</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_login_menu_1ac51e9cf1d9a577c2dced9be7285e0d14" kind="function"><name>LoginMenu</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_login_menu_1a3017efb1ba5bf0543ecccdb47b9f5d10" kind="function"><name>login</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_login_menu_1a79af897b284432bc954ed305d01488fb" kind="function"><name>register</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_login_menu_1a86091d771ce7f69953ab372edcec076c" kind="function"><name>adminLogin</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_login_menu_1a7e1ee0ac157efa7327f2c55e2ab32b6e" kind="function"><name>saveUser</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_login_menu_1a058f35e595fa72dd2841d9b7fb1c0da7" kind="function"><name>checkUser</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_login_menu_1a992c79c8e0a02b3128e78f748664075c" kind="function"><name>loadUsers</name></member>
+  </compound>
+  <compound refid="classcom_1_1valarmorghulis_1_1music_1_1_huffman_coding_1_1_node" kind="class"><name>com::valarmorghulis::music::HuffmanCoding::Node</name>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_huffman_coding_1_1_node_1a1d0a41b94a0ec2e5be051af909ea1136" kind="variable"><name>serialVersionUID</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_huffman_coding_1_1_node_1abd347991197dc2a01016963f560a6af3" kind="variable"><name>ch</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_huffman_coding_1_1_node_1a027fda153ad2443d8791714e4fecb238" kind="variable"><name>freq</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_huffman_coding_1_1_node_1aae63a8b583b8de8fc5e2b4b8435c0ee3" kind="variable"><name>left</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_huffman_coding_1_1_node_1a5d6ecc8229af0e31291166d208d30ced" kind="variable"><name>right</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_huffman_coding_1_1_node_1a0c37b1266aa0ce3fbfa966908312d335" kind="function"><name>Node</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_huffman_coding_1_1_node_1ac3ec2ca2217cb135c05d6c9448e41f94" kind="function"><name>Node</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_huffman_coding_1_1_node_1ae82f01be31b11c0d77f20a3bd2ec7f09" kind="function"><name>compareTo</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_huffman_coding_1_1_node_1af0e1dc33e25038997ed65c4f37ac5920" kind="function"><name>isLeaf</name></member>
+  </compound>
+  <compound refid="classcom_1_1valarmorghulis_1_1music_1_1_playlist" kind="class"><name>com::valarmorghulis::music::Playlist</name>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_playlist_1a499e7b0867c85cadbe5039f4c90d3a88" kind="variable"><name>serialVersionUID</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_playlist_1a349cda8e6a4cbc9084ada75893c6ae3b" kind="variable"><name>name</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_playlist_1ae5a0ea016b700ba77db3639ce9aadfe0" kind="variable"><name>songs</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_playlist_1ad76bd00a7f75a226e5dd4147b5d911e4" kind="function"><name>Playlist</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_playlist_1a5f2dbe61d172e6e5b32bb239523303a3" kind="function"><name>getName</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_playlist_1a821c8f01f375061cd802d5be0acdce38" kind="function"><name>getSongs</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_playlist_1a1d9aec764d51152a4569b6570999bcab" kind="function"><name>setName</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_playlist_1ac0c8f0e95c8c86e9af1ca6f8e4872ece" kind="function"><name>setSongs</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_playlist_1aa8e849c6979390669deda99cf3a78016" kind="function"><name>toString</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_playlist_1a2a42c3690e6ea169d8b2ed634dd9b9ee" kind="function"><name>equals</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_playlist_1a3300cb1173d8b68db0fde7bd41d64c2d" kind="function"><name>hashCode</name></member>
+  </compound>
+  <compound refid="classcom_1_1valarmorghulis_1_1music_1_1_playlist_manager" kind="class"><name>com::valarmorghulis::music::PlaylistManager</name>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_playlist_manager_1a06f4acbb58d015011fc95bd76783bf21" kind="variable"><name>PLAYLIST_FILE</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_playlist_manager_1a973aee6549a8dfad8037214f26937fb6" kind="variable"><name>playlistMap</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_playlist_manager_1a3059fb15a5af7c2882283355bf8715a8" kind="function"><name>PlaylistManager</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_playlist_manager_1a49bbf0b15aaf5dce19ba43b2ef04c9a5" kind="function"><name>addPlaylist</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_playlist_manager_1abc091efeecc52da1762e8934de21edb5" kind="function"><name>removePlaylist</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_playlist_manager_1a9a508f8f332d7bb9508aa76886baf109" kind="function"><name>updatePlaylist</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_playlist_manager_1a3026f2696807588487e055852f001dd0" kind="function"><name>getAllPlaylists</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_playlist_manager_1a017335d7475eee0200e2b2f7d9fb8cbf" kind="function"><name>loadPlaylists</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_playlist_manager_1a4ecc0f99285793613109ad1548f04b7f" kind="function"><name>savePlaylists</name></member>
+  </compound>
+  <compound refid="classcom_1_1valarmorghulis_1_1music_1_1_playlist_menu" kind="class"><name>com::valarmorghulis::music::PlaylistMenu</name>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_playlist_menu_1afdc068a5cc82389fce760927a93686f7" kind="variable"><name>playlistManager</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_playlist_menu_1a279042b50c218e1cd0cf864ab13d208f" kind="variable"><name>songManager</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_playlist_menu_1afc73880fdf510e4ad57aa3f00f38ea3e" kind="variable"><name>playlistJList</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_playlist_menu_1a94446bd6a8c006ee37bdb0b144e1a612" kind="variable"><name>playlistModel</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_playlist_menu_1ac801bb2c5d9dfd291de51e29bd6a809f" kind="function"><name>PlaylistMenu</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_playlist_menu_1a5222cf9ee1d8f129e8ee1f70e58015fa" kind="function"><name>loadPlaylists</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_playlist_menu_1a51183c60943d159c5c1499c96109fce8" kind="function"><name>createPlaylist</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_playlist_menu_1a4b2f0ca0581d22e61be7a814aeb52773" kind="function"><name>editPlaylist</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_playlist_menu_1a826ff25f39854e5830a4d2c217a33522" kind="function"><name>deletePlaylist</name></member>
+  </compound>
+  <compound refid="classcom_1_1valarmorghulis_1_1music_1_1_popular_songs_menu" kind="class"><name>com::valarmorghulis::music::PopularSongsMenu</name>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_popular_songs_menu_1a4c2e24cf9bce0e561252b5408cfb2a2e" kind="variable"><name>songManager</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_popular_songs_menu_1a9816d3087740ccd749ebb89f09f0a37d" kind="variable"><name>popularSongsList</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_popular_songs_menu_1a734a7721ed6c4c9805d8263f8202caa4" kind="variable"><name>listModel</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_popular_songs_menu_1a753a289ce3eecf06c8232ed918c8a34a" kind="function"><name>PopularSongsMenu</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_popular_songs_menu_1a74c2b61733831d1e33eb7c672ec39cea" kind="function"><name>loadPopularSongs</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_popular_songs_menu_1a65cbc88f2026f952e7d7b87448580b8d" kind="function"><name>playSelectedSong</name></member>
+  </compound>
+  <compound refid="classcom_1_1valarmorghulis_1_1music_1_1_post_login_menu" kind="class"><name>com::valarmorghulis::music::PostLoginMenu</name>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_post_login_menu_1af928036ebc0032c83c135942bd63a75c" kind="variable"><name>songManager</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_post_login_menu_1a55069a68447469d7e07b3b54a9bd07f4" kind="variable"><name>playlistManager</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_post_login_menu_1a94c553af678a6ab32a833a47cec16a72" kind="function"><name>PostLoginMenu</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_post_login_menu_1a6642344fb1d304a2b4389f978b9393e2" kind="function"><name>showRecommendedSong</name></member>
+  </compound>
+  <compound refid="classcom_1_1valarmorghulis_1_1music_1_1_relationships_manager_g_u_i" kind="class"><name>com::valarmorghulis::music::RelationshipsManagerGUI</name>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_relationships_manager_g_u_i_1ad1fadd948f4ed410f9f7c569279938d4" kind="variable"><name>artistManager</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_relationships_manager_g_u_i_1ac676ee2fa486bf5ba3ccf666fa772587" kind="variable"><name>artistJList1</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_relationships_manager_g_u_i_1a68a08c167268ba77b5388d563a5bc415" kind="variable"><name>artistJList2</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_relationships_manager_g_u_i_1a7600c9c04638fc4af779bfdae1022592" kind="variable"><name>listModel1</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_relationships_manager_g_u_i_1a275578e3605420f8564ad19608561eb6" kind="variable"><name>listModel2</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_relationships_manager_g_u_i_1a31bcfef977e8a933fde739b75e27c59d" kind="function"><name>RelationshipsManagerGUI</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_relationships_manager_g_u_i_1a9609c146236e30091a8c54b67a6abdbb" kind="function"><name>loadArtists</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_relationships_manager_g_u_i_1a8146f945aa92f8ceabc87eb46a03db80" kind="function"><name>addCollaboration</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_relationships_manager_g_u_i_1a0b534ddc27af3cc6fe318b2b64d1be60" kind="function"><name>removeCollaboration</name></member>
+  </compound>
+  <compound refid="classcom_1_1valarmorghulis_1_1music_1_1_search_menu" kind="class"><name>com::valarmorghulis::music::SearchMenu</name>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_search_menu_1a94f5dbf3883ef4c4b5d3c03e74e420ce" kind="variable"><name>searchField</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_search_menu_1a8eba0094e2a7b094d2a9ebbb8708f838" kind="variable"><name>resultList</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_search_menu_1acbc989924dc46ad6b5710486b2327553" kind="variable"><name>listModel</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_search_menu_1a969d5d3859021f52d5de528dfac17214" kind="variable"><name>songManager</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_search_menu_1aef134bb3ee332c8f674f526d1f62c4a7" kind="variable"><name>playlistManager</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_search_menu_1a4d82bf6d024ab1d6bbde8eb8dd35bec0" kind="variable"><name>kmp</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_search_menu_1ad14895dd031c6791f29567c9b3787386" kind="function"><name>SearchMenu</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_search_menu_1a4fdf5834308eef979e679e2b0fef2156" kind="function"><name>filterResults</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_search_menu_1abd7f00d10d3a79f6051367993b9b7d89" kind="function"><name>filterByType</name></member>
+  </compound>
+  <compound refid="classcom_1_1valarmorghulis_1_1music_1_1_song" kind="class"><name>com::valarmorghulis::music::Song</name>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_song_1a653e4c58929118f94be88bd200372d9d" kind="variable"><name>serialVersionUID</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_song_1a643ea1c28a8b62703ed1394450a16b97" kind="variable"><name>songName</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_song_1ab06af2e4c8b2be2ab282693ebee0216d" kind="variable"><name>artistName</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_song_1afb7f379b6242a071215a9772524d2d94" kind="variable"><name>genreName</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_song_1ab9bdf197804386fb39d196d2184aeee7" kind="variable"><name>albumName</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_song_1a46f0ba47adf8fabd6f6269ff1aaa0b4c" kind="variable"><name>playCount</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_song_1a56330021df91ee80250ee155f389f421" kind="function"><name>Song</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_song_1a12ef86e85fd8cc4e71781f600301d52b" kind="function"><name>Song</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_song_1a89b32e679680864e36ba52b5619a4f26" kind="function"><name>getSongName</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_song_1ac22ace1f4f8c5afa5c3347e52ae1a37f" kind="function"><name>getArtistName</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_song_1aca33934c83ad146cdfa64c34f62cc338" kind="function"><name>getGenreName</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_song_1a36dbd7e28fd90ae42ef6ec1c5a4c6e01" kind="function"><name>getAlbumName</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_song_1a2c118da39dd6cf42c72b147cb02f15ff" kind="function"><name>getPlayCount</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_song_1af0f6d111eab0d3a977e9922942dea8c4" kind="function"><name>setSongName</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_song_1adfbfb75378d9c4e3cbe40f2424d6210b" kind="function"><name>setArtistName</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_song_1aa925d07486dd96046f954150e3b35a51" kind="function"><name>setGenreName</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_song_1a3c5f246d215b21655e1a2a786544449e" kind="function"><name>setAlbumName</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_song_1a7fb475d82ac730b3ffd67654621a49c2" kind="function"><name>incrementPlayCount</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_song_1a4ae3cf8fbfbc9ce25c98c4175d5147d3" kind="function"><name>setPlayCount</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_song_1aedf8acbd7a595b88b4fe98d21ff409cf" kind="function"><name>toString</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_song_1a52bc4be189102b453fbb2b8f28baa266" kind="function"><name>equals</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_song_1a58a788b7b56f47e116aeae574b97fe3c" kind="function"><name>hashCode</name></member>
+  </compound>
+  <compound refid="classcom_1_1valarmorghulis_1_1music_1_1_song_manager" kind="class"><name>com::valarmorghulis::music::SongManager</name>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_song_manager_1a47bfc2d371fa6747644c330d25934fd9" kind="variable"><name>SONG_FILE</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_song_manager_1afc8b36e6a29e31d7c63bc81bcd97b18c" kind="variable"><name>songTable</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_song_manager_1a05c9e47bc68a8cd452d8351b770093a5" kind="variable"><name>tableSize</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_song_manager_1a99611225aa1c7feae9e31d381705a8b5" kind="variable"><name>compressionManager</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_song_manager_1a5beff766a253679d8c3bc4854619d013" kind="function"><name>SongManager</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_song_manager_1adb684a6d184d36abad60855198f5c897" kind="function"><name>addSong</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_song_manager_1a62c4c0882e0e9bb3a77f124b9d6b423f" kind="function"><name>removeSong</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_song_manager_1a6899cb3f9d1ecf0565f59792db295d64" kind="function"><name>updateSong</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_song_manager_1ab4a7ffe5f7f457a12459a931f83c2d1f" kind="function"><name>playSong</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_song_manager_1a8de373ec15e510be3a5808906b7f3aa3" kind="function"><name>getAllSongs</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_song_manager_1a24a4c17f6fe1728dae8876ecc5b0caf3" kind="function"><name>compressSongName</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_song_manager_1ab51695c402186333e0dcca1aad38a86a" kind="function"><name>decompressSongName</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_song_manager_1a247c5537ade365644a6f3f3f142ca82a" kind="function"><name>saveCompressedSongs</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_song_manager_1af7733bb0af3d320c37ff6b40960503f3" kind="function"><name>loadCompressedSongs</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_song_manager_1a3733dd106e86ae62bcb33878169183b0" kind="function"><name>loadSongs</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_song_manager_1a2f8d698d8bb05eb8833b6fd315f189aa" kind="function"><name>saveSongs</name></member>
+  </compound>
+  <compound refid="classcom_1_1valarmorghulis_1_1music_1_1_song_manager_g_u_i" kind="class"><name>com::valarmorghulis::music::SongManagerGUI</name>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_song_manager_g_u_i_1ab8eda05d1c627a9ab3567652ea7bae2f" kind="variable"><name>songManager</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_song_manager_g_u_i_1a408f716de73760f6a70a1863bab5ea00" kind="variable"><name>artistManager</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_song_manager_g_u_i_1a3eea23fbf5fa5b7c026127c7ad772ed3" kind="variable"><name>genreManager</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_song_manager_g_u_i_1acb8574d5b7200d8577979f4683a12eb7" kind="variable"><name>songJList</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_song_manager_g_u_i_1a3e2e459af904465c679494852d68b2b4" kind="variable"><name>listModel</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_song_manager_g_u_i_1a43df14f3acad6b825d164e5b5c41fe27" kind="function"><name>SongManagerGUI</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_song_manager_g_u_i_1aa564544ed5c6f5f1324e0b7dc29a9b70" kind="function"><name>loadSongs</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_song_manager_g_u_i_1a280744a5992b765b222631e46a2f5580" kind="function"><name>addSong</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_song_manager_g_u_i_1a502f6a47961491b5d37509c3ce71eff8" kind="function"><name>editSong</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_song_manager_g_u_i_1a649f78e50cd4c62ec5c06d1294e9c967" kind="function"><name>deleteSong</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_song_manager_g_u_i_1a1dec88f4528bf7d43414fba16ca3b78e" kind="function"><name>compressSongName</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_song_manager_g_u_i_1aa416920aea0a7fe2b7b3f9ca126931dc" kind="function"><name>decompressSongName</name></member>
+  </compound>
+  <compound refid="classcom_1_1valarmorghulis_1_1music_1_1_user" kind="class"><name>com::valarmorghulis::music::User</name>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_user_1acfbbc0a74d2deb00beb025c73edea93f" kind="variable"><name>username</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_user_1ad021341ee526f4c9f7a49311cc36abc6" kind="variable"><name>password</name></member>
+    <member refid="classcom_1_1valarmorghulis_1_1music_1_1_user_1a5d9d5352b6016aedc28c942b66b3da63" kind="function"><name>User</name></member>
+  </compound>
+  <compound refid="namespacecom" kind="namespace"><name>com</name>
+  </compound>
+  <compound refid="namespacecom_1_1valarmorghulis" kind="namespace"><name>com::valarmorghulis</name>
+  </compound>
+  <compound refid="namespacecom_1_1valarmorghulis_1_1music" kind="namespace"><name>com::valarmorghulis::music</name>
+  </compound>
+  <compound refid="namespacejava_1_1awt" kind="namespace"><name>java::awt</name>
+  </compound>
+  <compound refid="namespacejava_1_1io" kind="namespace"><name>java::io</name>
+  </compound>
+  <compound refid="namespacejava_1_1lang" kind="namespace"><name>java::lang</name>
+  </compound>
+  <compound refid="namespacejava_1_1util" kind="namespace"><name>java::util</name>
+  </compound>
+  <compound refid="namespacejava_1_1util_1_1zip" kind="namespace"><name>java::util::zip</name>
+  </compound>
+  <compound refid="namespacejavax_1_1swing" kind="namespace"><name>javax::swing</name>
+  </compound>
+  <compound refid="_admin_menu_8java" kind="file"><name>AdminMenu.java</name>
+  </compound>
+  <compound refid="_artist_8java" kind="file"><name>Artist.java</name>
+  </compound>
+  <compound refid="_artist_manager_8java" kind="file"><name>ArtistManager.java</name>
+  </compound>
+  <compound refid="_artist_manager_g_u_i_8java" kind="file"><name>ArtistManagerGUI.java</name>
+  </compound>
+  <compound refid="_compression_manager_8java" kind="file"><name>CompressionManager.java</name>
+  </compound>
+  <compound refid="_connected_components_menu_8java" kind="file"><name>ConnectedComponentsMenu.java</name>
+  </compound>
+  <compound refid="_genre_8java" kind="file"><name>Genre.java</name>
+  </compound>
+  <compound refid="_genre_manager_8java" kind="file"><name>GenreManager.java</name>
+  </compound>
+  <compound refid="_genre_manager_g_u_i_8java" kind="file"><name>GenreManagerGUI.java</name>
+  </compound>
+  <compound refid="_graph_traversal_8java" kind="file"><name>GraphTraversal.java</name>
+  </compound>
+  <compound refid="_graph_traversal_g_u_i_8java" kind="file"><name>GraphTraversalGUI.java</name>
+  </compound>
+  <compound refid="_hash_table_8java" kind="file"><name>HashTable.java</name>
+  </compound>
+  <compound refid="_huffman_coding_8java" kind="file"><name>HuffmanCoding.java</name>
+  </compound>
+  <compound refid="_huffman_coding_g_u_i_8java" kind="file"><name>HuffmanCodingGUI.java</name>
+  </compound>
+  <compound refid="_k_m_p_algorithm_8java" kind="file"><name>KMPAlgorithm.java</name>
+  </compound>
+  <compound refid="_login_menu_8java" kind="file"><name>LoginMenu.java</name>
+  </compound>
+  <compound refid="_playlist_8java" kind="file"><name>Playlist.java</name>
+  </compound>
+  <compound refid="_playlist_manager_8java" kind="file"><name>PlaylistManager.java</name>
+  </compound>
+  <compound refid="_playlist_menu_8java" kind="file"><name>PlaylistMenu.java</name>
+  </compound>
+  <compound refid="_popular_songs_menu_8java" kind="file"><name>PopularSongsMenu.java</name>
+  </compound>
+  <compound refid="_post_login_menu_8java" kind="file"><name>PostLoginMenu.java</name>
+  </compound>
+  <compound refid="_relationships_manager_g_u_i_8java" kind="file"><name>RelationshipsManagerGUI.java</name>
+  </compound>
+  <compound refid="_search_menu_8java" kind="file"><name>SearchMenu.java</name>
+  </compound>
+  <compound refid="_song_8java" kind="file"><name>Song.java</name>
+  </compound>
+  <compound refid="_song_manager_8java" kind="file"><name>SongManager.java</name>
+  </compound>
+  <compound refid="_song_manager_g_u_i_8java" kind="file"><name>SongManagerGUI.java</name>
+  </compound>
+  <compound refid="dir_c14661c843308885f3f86bf8f8fb7a72" kind="dir"><name>music-app/src/main/java/com</name>
+  </compound>
+  <compound refid="dir_4208c4ea375f0dcce1313ee4ed887563" kind="dir"><name>music-app/src/main/java</name>
+  </compound>
+  <compound refid="dir_e9631a311d2000083547c77d70c7e54c" kind="dir"><name>music-app/src/main</name>
+  </compound>
+  <compound refid="dir_d8b7301dfa872605f644fd48749bc1aa" kind="dir"><name>music-app/src/main/java/com/valarmorghulis/music</name>
+  </compound>
+  <compound refid="dir_7944ccd201ec8f67a82b3ebd64c08242" kind="dir"><name>music-app</name>
+  </compound>
+  <compound refid="dir_0d32a940ab15d815e73fadb9d2114a67" kind="dir"><name>music-app/src</name>
+  </compound>
+  <compound refid="dir_3562352f23a3e3e18385bbe576e9e68a" kind="dir"><name>music-app/src/main/java/com/valarmorghulis</name>
+  </compound>
+</doxygenindex>

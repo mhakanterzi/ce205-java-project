@@ -1,0 +1,70 @@
+\doxysection{Artist.\+java}
+\hypertarget{_artist_8java_source}{}\label{_artist_8java_source}\index{music-\/app/src/main/java/com/valarmorghulis/music/Artist.java@{music-\/app/src/main/java/com/valarmorghulis/music/Artist.java}}
+\mbox{\hyperlink{_artist_8java}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\Hypertarget{_artist_8java_source_l00001}00001\ \textcolor{keyword}{package\ }com.valarmorghulis.music;}
+\DoxyCodeLine{\Hypertarget{_artist_8java_source_l00002}00002\ }
+\DoxyCodeLine{\Hypertarget{_artist_8java_source_l00003}00003\ \textcolor{keyword}{import}\ java.io.Serializable;}
+\DoxyCodeLine{\Hypertarget{_artist_8java_source_l00004}00004\ \textcolor{keyword}{import}\ java.util.HashSet;}
+\DoxyCodeLine{\Hypertarget{_artist_8java_source_l00005}00005\ \textcolor{keyword}{import}\ java.util.Set;}
+\DoxyCodeLine{\Hypertarget{_artist_8java_source_l00006}00006\ }
+\DoxyCodeLine{\Hypertarget{_artist_8java_source_l00014}\mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_artist}{00014}}\ \textcolor{keyword}{public}\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_artist}{Artist}}\ \textcolor{keyword}{implements}\ Serializable\ \{}
+\DoxyCodeLine{\Hypertarget{_artist_8java_source_l00015}00015\ \ \ \ \ \textcolor{keyword}{private}\ \textcolor{keyword}{static}\ \textcolor{keyword}{final}\ \textcolor{keywordtype}{long}\ serialVersionUID\ =\ 1L;}
+\DoxyCodeLine{\Hypertarget{_artist_8java_source_l00016}00016\ }
+\DoxyCodeLine{\Hypertarget{_artist_8java_source_l00020}00020\ \ \ \ \ \textcolor{keyword}{private}\ String\ artistName;}
+\DoxyCodeLine{\Hypertarget{_artist_8java_source_l00021}00021\ }
+\DoxyCodeLine{\Hypertarget{_artist_8java_source_l00025}00025\ \ \ \ \ \textcolor{keyword}{private}\ Set<Artist>\ collaborations;}
+\DoxyCodeLine{\Hypertarget{_artist_8java_source_l00026}00026\ }
+\DoxyCodeLine{\Hypertarget{_artist_8java_source_l00032}\mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_artist_accd01e46f28b142d6885be79d69fdf08}{00032}}\ \ \ \ \ \textcolor{keyword}{public}\ \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_artist_accd01e46f28b142d6885be79d69fdf08}{Artist}}(String\ artistName)\ \{}
+\DoxyCodeLine{\Hypertarget{_artist_8java_source_l00033}00033\ \ \ \ \ \ \ \ \ this.artistName\ =\ artistName;}
+\DoxyCodeLine{\Hypertarget{_artist_8java_source_l00034}00034\ \ \ \ \ \ \ \ \ this.collaborations\ =\ \textcolor{keyword}{new}\ HashSet<>();}
+\DoxyCodeLine{\Hypertarget{_artist_8java_source_l00035}00035\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_artist_8java_source_l00036}00036\ }
+\DoxyCodeLine{\Hypertarget{_artist_8java_source_l00042}\mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_artist_aa482d33795c4a0794ac7b16a40ae97c0}{00042}}\ \ \ \ \ \textcolor{keyword}{public}\ String\ \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_artist_aa482d33795c4a0794ac7b16a40ae97c0}{getArtistName}}()\ \{}
+\DoxyCodeLine{\Hypertarget{_artist_8java_source_l00043}00043\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ artistName;}
+\DoxyCodeLine{\Hypertarget{_artist_8java_source_l00044}00044\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_artist_8java_source_l00045}00045\ }
+\DoxyCodeLine{\Hypertarget{_artist_8java_source_l00051}\mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_artist_a5ebc9b702a5fdf7ef017fc3239b0bf5a}{00051}}\ \ \ \ \ \textcolor{keyword}{public}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_artist_a5ebc9b702a5fdf7ef017fc3239b0bf5a}{setArtistName}}(String\ artistName)\ \{}
+\DoxyCodeLine{\Hypertarget{_artist_8java_source_l00052}00052\ \ \ \ \ \ \ \ \ this.artistName\ =\ artistName;}
+\DoxyCodeLine{\Hypertarget{_artist_8java_source_l00053}00053\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_artist_8java_source_l00054}00054\ }
+\DoxyCodeLine{\Hypertarget{_artist_8java_source_l00060}\mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_artist_a039597d60e8f7ee520210bfe291fb4a6}{00060}}\ \ \ \ \ \textcolor{keyword}{public}\ Set<Artist>\ \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_artist_a039597d60e8f7ee520210bfe291fb4a6}{getCollaborations}}()\ \{}
+\DoxyCodeLine{\Hypertarget{_artist_8java_source_l00061}00061\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ collaborations;}
+\DoxyCodeLine{\Hypertarget{_artist_8java_source_l00062}00062\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_artist_8java_source_l00063}00063\ }
+\DoxyCodeLine{\Hypertarget{_artist_8java_source_l00072}\mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_artist_ac9d8247f0695f35a1ee3c48e0795f975}{00072}}\ \ \ \ \ \textcolor{keyword}{public}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_artist_ac9d8247f0695f35a1ee3c48e0795f975}{addCollaboration}}(\mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_artist}{Artist}}\ artist)\ \{}
+\DoxyCodeLine{\Hypertarget{_artist_8java_source_l00073}00073\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (artist\ !=\ \textcolor{keyword}{null}\ \&\&\ !artist.\mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_artist_a04da30a6c10111754501ab35f8c8a103}{equals}}(\textcolor{keyword}{this}))\ \{}
+\DoxyCodeLine{\Hypertarget{_artist_8java_source_l00074}00074\ \ \ \ \ \ \ \ \ \ \ \ \ collaborations.add(artist);}
+\DoxyCodeLine{\Hypertarget{_artist_8java_source_l00075}00075\ \ \ \ \ \ \ \ \ \ \ \ \ artist.\mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_artist_a039597d60e8f7ee520210bfe291fb4a6}{getCollaborations}}().add(\textcolor{keyword}{this});}
+\DoxyCodeLine{\Hypertarget{_artist_8java_source_l00076}00076\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_artist_8java_source_l00077}00077\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_artist_8java_source_l00078}00078\ }
+\DoxyCodeLine{\Hypertarget{_artist_8java_source_l00086}\mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_artist_aa1e2a7ee80ccb0bfd6929e5c35f01e64}{00086}}\ \ \ \ \ \textcolor{keyword}{public}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_artist_aa1e2a7ee80ccb0bfd6929e5c35f01e64}{removeCollaboration}}(\mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_artist}{Artist}}\ artist)\ \{}
+\DoxyCodeLine{\Hypertarget{_artist_8java_source_l00087}00087\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (artist\ !=\ \textcolor{keyword}{null})\ \{}
+\DoxyCodeLine{\Hypertarget{_artist_8java_source_l00088}00088\ \ \ \ \ \ \ \ \ \ \ \ \ collaborations.remove(artist);}
+\DoxyCodeLine{\Hypertarget{_artist_8java_source_l00089}00089\ \ \ \ \ \ \ \ \ \ \ \ \ artist.\mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_artist_a039597d60e8f7ee520210bfe291fb4a6}{getCollaborations}}().remove(\textcolor{keyword}{this});}
+\DoxyCodeLine{\Hypertarget{_artist_8java_source_l00090}00090\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_artist_8java_source_l00091}00091\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_artist_8java_source_l00092}00092\ }
+\DoxyCodeLine{\Hypertarget{_artist_8java_source_l00098}00098\ \ \ \ \ @Override}
+\DoxyCodeLine{\Hypertarget{_artist_8java_source_l00099}\mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_artist_afbec2ebe9c2e04baa63230a98f5b1dab}{00099}}\ \ \ \ \ \textcolor{keyword}{public}\ String\ \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_artist_afbec2ebe9c2e04baa63230a98f5b1dab}{toString}}()\ \{}
+\DoxyCodeLine{\Hypertarget{_artist_8java_source_l00100}00100\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ artistName;}
+\DoxyCodeLine{\Hypertarget{_artist_8java_source_l00101}00101\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_artist_8java_source_l00102}00102\ }
+\DoxyCodeLine{\Hypertarget{_artist_8java_source_l00109}00109\ \ \ \ \ @Override}
+\DoxyCodeLine{\Hypertarget{_artist_8java_source_l00110}\mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_artist_a04da30a6c10111754501ab35f8c8a103}{00110}}\ \ \ \ \ \textcolor{keyword}{public}\ \textcolor{keywordtype}{boolean}\ \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_artist_a04da30a6c10111754501ab35f8c8a103}{equals}}(Object\ o)\ \{}
+\DoxyCodeLine{\Hypertarget{_artist_8java_source_l00111}00111\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (\textcolor{keyword}{this}\ ==\ o)\ \textcolor{keywordflow}{return}\ \textcolor{keyword}{true};}
+\DoxyCodeLine{\Hypertarget{_artist_8java_source_l00112}00112\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (o\ ==\ \textcolor{keyword}{null}\ ||\ getClass()\ !=\ o.getClass())\ \textcolor{keywordflow}{return}\ \textcolor{keyword}{false};}
+\DoxyCodeLine{\Hypertarget{_artist_8java_source_l00113}00113\ }
+\DoxyCodeLine{\Hypertarget{_artist_8java_source_l00114}00114\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_artist}{Artist}}\ artist\ =\ (\mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_artist_accd01e46f28b142d6885be79d69fdf08}{Artist}})\ o;}
+\DoxyCodeLine{\Hypertarget{_artist_8java_source_l00115}00115\ }
+\DoxyCodeLine{\Hypertarget{_artist_8java_source_l00116}00116\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ artistName.equalsIgnoreCase(artist.artistName);}
+\DoxyCodeLine{\Hypertarget{_artist_8java_source_l00117}00117\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_artist_8java_source_l00118}00118\ }
+\DoxyCodeLine{\Hypertarget{_artist_8java_source_l00124}00124\ \ \ \ \ @Override}
+\DoxyCodeLine{\Hypertarget{_artist_8java_source_l00125}\mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_artist_ae39d0b96c196d2f0f63fc078ce6093de}{00125}}\ \ \ \ \ \textcolor{keyword}{public}\ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_artist_ae39d0b96c196d2f0f63fc078ce6093de}{hashCode}}()\ \{}
+\DoxyCodeLine{\Hypertarget{_artist_8java_source_l00126}00126\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ artistName.toLowerCase().hashCode();}
+\DoxyCodeLine{\Hypertarget{_artist_8java_source_l00127}00127\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_artist_8java_source_l00128}00128\ \}}
+
+\end{DoxyCode}

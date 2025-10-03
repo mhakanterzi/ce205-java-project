@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"><html xmlns="http://www.w3.org/1999/xhtml" lang="en"><head><meta http-equiv="Content-Type" content="text/html;charset=UTF-8"/><link rel="stylesheet" href="../jacoco-resources/report.css" type="text/css"/><link rel="shortcut icon" href="../jacoco-resources/report.gif" type="image/gif"/><title>PlaylistManager.java</title><link rel="stylesheet" href="../jacoco-resources/prettify.css" type="text/css"/><script type="text/javascript" src="../jacoco-resources/prettify.js"></script></head><body onload="window['PR_TAB_WIDTH']=4;prettyPrint()"><div class="breadcrumb" id="breadcrumb"><span class="info"><a href="../jacoco-sessions.html" class="el_session">Sessions</a></span><a href="../index.html" class="el_report">music-app</a> &gt; <a href="index.source.html" class="el_package">com.valarmorghulis.music</a> &gt; <span class="el_source">PlaylistManager.java</span></div><h1>PlaylistManager.java</h1><pre class="source lang-java linenums">/**
+ * @file PlaylistManager.java
+ * @brief This file contains the PlaylistManager class responsible for managing user playlists.
+ * @details The PlaylistManager class provides functionalities to add, remove, update, and retrieve playlists. It handles the persistence of playlists by serializing and deserializing data to and from a binary file.
+ */
+package com.valarmorghulis.music;
+
+import java.io.*;
+import java.util.Collection;
+import java.util.HashMap;
+
+/**
+ * @class PlaylistManager
+ * @brief Manages user playlists including addition, removal, updating, and retrieval of playlists.
+ * @details This class handles the storage and manipulation of user playlists using a HashMap. It supports operations such as adding a new playlist, removing an existing playlist, updating playlist details, and fetching all playlists from persistent storage.
+ */
+public class PlaylistManager {
+    /**
+     * @brief The file path where playlists are stored.
+     */
+    private static final String PLAYLIST_FILE = &quot;Playlists.bin&quot;;
+    
+    /**
+     * @brief HashMap to store playlists with playlist name as the key.
+     */
+    private HashMap&lt;String, Playlist&gt; playlistMap;
+
+    /**
+     * @brief Constructs a PlaylistManager and initializes the playlist map by loading existing playlists.
+     */
+<span class="fc" id="L31">    public PlaylistManager() {</span>
+<span class="fc" id="L32">        playlistMap = loadPlaylists();</span>
+<span class="fc" id="L33">    }</span>
+
+    /**
+     * @brief Loads playlists from the persistent storage into the HashMap.
+     * @return A {@link HashMap} containing all loaded playlists.
+     */
+    @SuppressWarnings(&quot;unchecked&quot;)
+    private HashMap&lt;String, Playlist&gt; loadPlaylists() {
+<span class="nc" id="L41">        try (ObjectInputStream ois = new ObjectInputStream(new FileInputStream(PLAYLIST_FILE))) {</span>
+<span class="nc" id="L42">            return (HashMap&lt;String, Playlist&gt;) ois.readObject();</span>
+<span class="fc" id="L43">        } catch (Exception e) {</span>
+<span class="fc" id="L44">            return new HashMap&lt;&gt;();</span>
+        }
+    }
+
+    /**
+     * @brief Saves the current state of playlists to the persistent storage.
+     */
+    private void savePlaylists() {
+<span class="fc" id="L52">        try (ObjectOutputStream oos = new ObjectOutputStream(new FileOutputStream(PLAYLIST_FILE))) {</span>
+<span class="fc" id="L53">            oos.writeObject(playlistMap);</span>
+<span class="nc" id="L54">        } catch (IOException e) {</span>
+<span class="nc" id="L55">            e.printStackTrace();</span>
+<span class="fc" id="L56">        }</span>
+<span class="fc" id="L57">    }</span>
+
+    /**
+     * @brief Adds a new playlist to the playlist map.
+     * @param playlistName The name of the playlist to be added.
+     * @return {@code true} if the playlist was added successfully; {@code false} otherwise.
+     */
+    public boolean addPlaylist(String playlistName) {
+<span class="fc bfc" id="L65" title="All 6 branches covered.">        if (playlistName == null || playlistName.trim().isEmpty() || playlistMap.containsKey(playlistName.trim().toLowerCase())) {</span>
+<span class="fc" id="L66">            return false;</span>
+        }
+<span class="fc" id="L68">        Playlist newPlaylist = new Playlist(playlistName.trim());</span>
+<span class="fc" id="L69">        playlistMap.put(newPlaylist.getName().toLowerCase(), newPlaylist);</span>
+<span class="fc" id="L70">        savePlaylists();</span>
+<span class="fc" id="L71">        return true;</span>
+    }
+
+    /**
+     * @brief Removes an existing playlist from the playlist map.
+     * @param playlistName The name of the playlist to be removed.
+     * @return {@code true} if the playlist was removed successfully; {@code false} otherwise.
+     */
+    public boolean removePlaylist(String playlistName) {
+<span class="fc bfc" id="L80" title="All 2 branches covered.">        if (playlistMap.containsKey(playlistName.trim().toLowerCase())) {</span>
+<span class="fc" id="L81">            playlistMap.remove(playlistName.trim().toLowerCase());</span>
+<span class="fc" id="L82">            savePlaylists();</span>
+<span class="fc" id="L83">            return true;</span>
+        }
+<span class="fc" id="L85">        return false;</span>
+    }
+
+    /**
+     * @brief Updates an existing playlist with new details.
+     * @param oldName The current name of the playlist to be updated.
+     * @param updatedPlaylist The {@link Playlist} object containing updated playlist information.
+     * @return {@code true} if the playlist was updated successfully; {@code false} otherwise.
+     */
+    public boolean updatePlaylist(String oldName, Playlist updatedPlaylist) {
+<span class="fc bfc" id="L95" title="All 4 branches covered.">        if (oldName == null || updatedPlaylist == null) {</span>
+<span class="fc" id="L96">            return false;</span>
+        }
+<span class="fc" id="L98">        String oldKey = oldName.trim().toLowerCase();</span>
+<span class="fc" id="L99">        String newKey = updatedPlaylist.getName().trim().toLowerCase();</span>
+
+        // Eğer yeni isim farklıysa ve yeni isim zaten varsa
+<span class="pc bpc" id="L102" title="1 of 4 branches missed.">        if (!oldKey.equals(newKey) &amp;&amp; playlistMap.containsKey(newKey)) {</span>
+<span class="fc" id="L103">            return false;</span>
+        }
+
+        // Eski playlist'i kaldır
+<span class="fc" id="L107">        playlistMap.remove(oldKey);</span>
+
+        // Yeni playlist'i ekle
+<span class="fc" id="L110">        playlistMap.put(newKey, updatedPlaylist);</span>
+<span class="fc" id="L111">        savePlaylists();</span>
+<span class="fc" id="L112">        return true;</span>
+    }
+
+    /**
+     * @brief Retrieves all playlists from the playlist map.
+     * @return A {@code Collection} of {@link Playlist} objects representing all playlists.
+     */
+    public Collection&lt;Playlist&gt; getAllPlaylists() {
+<span class="fc" id="L120">        return playlistMap.values();</span>
+    }
+}
+</pre><div class="footer"><span class="right">Created with <a href="http://www.jacoco.org/jacoco">JaCoCo</a> 0.8.7.202105040129</span></div></body></html>

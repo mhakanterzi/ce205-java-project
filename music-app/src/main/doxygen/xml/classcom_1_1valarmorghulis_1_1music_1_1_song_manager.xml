@@ -1,0 +1,435 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.12.0" xml:lang="en-US">
+  <compounddef id="classcom_1_1valarmorghulis_1_1music_1_1_song_manager" kind="class" language="Java" prot="public">
+    <compoundname>com::valarmorghulis::music::SongManager</compoundname>
+    <sectiondef kind="private-static-attrib">
+      <memberdef kind="variable" id="classcom_1_1valarmorghulis_1_1music_1_1_song_manager_1a47bfc2d371fa6747644c330d25934fd9" prot="private" static="yes" mutable="no">
+        <type>final String</type>
+        <definition>final String com.valarmorghulis.music.SongManager.SONG_FILE</definition>
+        <argsstring></argsstring>
+        <name>SONG_FILE</name>
+        <qualifiedname>com.valarmorghulis.music.SongManager.SONG_FILE</qualifiedname>
+        <initializer>= &quot;Songs.bin&quot;</initializer>
+        <briefdescription>
+<para>The file path where song information is stored. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/SongManager.java" line="15" column="33" bodyfile="music-app/src/main/java/com/valarmorghulis/music/SongManager.java" bodystart="15" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="classcom_1_1valarmorghulis_1_1music_1_1_song_manager_1afc8b36e6a29e31d7c63bc81bcd97b18c" prot="private" static="no" mutable="no">
+        <type><ref refid="classcom_1_1valarmorghulis_1_1music_1_1_hash_table" kindref="compound">HashTable</ref>&lt; String, <ref refid="classcom_1_1valarmorghulis_1_1music_1_1_song" kindref="compound">Song</ref> &gt;</type>
+        <definition>HashTable&lt;String, Song&gt; com.valarmorghulis.music.SongManager.songTable</definition>
+        <argsstring></argsstring>
+        <name>songTable</name>
+        <qualifiedname>com.valarmorghulis.music.SongManager.songTable</qualifiedname>
+        <briefdescription>
+<para><ref refid="classcom_1_1valarmorghulis_1_1music_1_1_hash_table" kindref="compound">HashTable</ref> to store songs with song name as the key. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/SongManager.java" line="20" column="23" bodyfile="music-app/src/main/java/com/valarmorghulis/music/SongManager.java" bodystart="20" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classcom_1_1valarmorghulis_1_1music_1_1_song_manager_1a05c9e47bc68a8cd452d8351b770093a5" prot="private" static="no" mutable="no">
+        <type>int</type>
+        <definition>int com.valarmorghulis.music.SongManager.tableSize</definition>
+        <argsstring></argsstring>
+        <name>tableSize</name>
+        <qualifiedname>com.valarmorghulis.music.SongManager.tableSize</qualifiedname>
+        <initializer>= 100</initializer>
+        <briefdescription>
+<para>The size of the hash table used for storing songs. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/SongManager.java" line="25" column="17" bodyfile="music-app/src/main/java/com/valarmorghulis/music/SongManager.java" bodystart="25" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classcom_1_1valarmorghulis_1_1music_1_1_song_manager_1a99611225aa1c7feae9e31d381705a8b5" prot="private" static="no" mutable="no">
+        <type><ref refid="classcom_1_1valarmorghulis_1_1music_1_1_compression_manager" kindref="compound">CompressionManager</ref></type>
+        <definition>CompressionManager com.valarmorghulis.music.SongManager.compressionManager</definition>
+        <argsstring></argsstring>
+        <name>compressionManager</name>
+        <qualifiedname>com.valarmorghulis.music.SongManager.compressionManager</qualifiedname>
+        <briefdescription>
+<para>Instance of <computeroutput><ref refid="classcom_1_1valarmorghulis_1_1music_1_1_compression_manager" kindref="compound">CompressionManager</ref></computeroutput> to handle text compression and decompression. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/SongManager.java" line="30" column="32" bodyfile="music-app/src/main/java/com/valarmorghulis/music/SongManager.java" bodystart="30" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_song_manager_1a5beff766a253679d8c3bc4854619d013" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>com.valarmorghulis.music.SongManager.SongManager</definition>
+        <argsstring>()</argsstring>
+        <name>SongManager</name>
+        <qualifiedname>com.valarmorghulis.music.SongManager.SongManager</qualifiedname>
+        <briefdescription>
+<para>Constructs the <ref refid="classcom_1_1valarmorghulis_1_1music_1_1_song_manager" kindref="compound">SongManager</ref> and initializes the song table by loading existing songs. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/SongManager.java" line="35" column="12" bodyfile="music-app/src/main/java/com/valarmorghulis/music/SongManager.java" bodystart="35" bodyend="38"/>
+      </memberdef>
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_song_manager_1adb684a6d184d36abad60855198f5c897" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>boolean</type>
+        <definition>boolean com.valarmorghulis.music.SongManager.addSong</definition>
+        <argsstring>(Song song)</argsstring>
+        <name>addSong</name>
+        <qualifiedname>com.valarmorghulis.music.SongManager.addSong</qualifiedname>
+        <param>
+          <type><ref refid="classcom_1_1valarmorghulis_1_1music_1_1_song" kindref="compound">Song</ref></type>
+          <declname>song</declname>
+        </param>
+        <briefdescription>
+<para>Adds a new song to the song table. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>song</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The <computeroutput><ref refid="classcom_1_1valarmorghulis_1_1music_1_1_song" kindref="compound">Song</ref></computeroutput> object to be added. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para><javadoccode>true</javadoccode> if the song was added successfully; <javadoccode>false</javadoccode> if the song already exists. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/SongManager.java" line="79" column="20" bodyfile="music-app/src/main/java/com/valarmorghulis/music/SongManager.java" bodystart="79" bodyend="86"/>
+        <references refid="classcom_1_1valarmorghulis_1_1music_1_1_hash_table_1a77c0de6adb803c49ab2f5965ad462f96" compoundref="_hash_table_8java" startline="123" endline="132">com.valarmorghulis.music.HashTable&lt; K, V &gt;.get</references>
+        <references refid="classcom_1_1valarmorghulis_1_1music_1_1_song_1a89b32e679680864e36ba52b5619a4f26" compoundref="_song_8java" startline="75" endline="77">com.valarmorghulis.music.Song.getSongName</references>
+        <references refid="classcom_1_1valarmorghulis_1_1music_1_1_hash_table_1a1dffd5f8847fc809c3d8509cee99fed0" compoundref="_hash_table_8java" startline="100" endline="115">com.valarmorghulis.music.HashTable&lt; K, V &gt;.put</references>
+      </memberdef>
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_song_manager_1a62c4c0882e0e9bb3a77f124b9d6b423f" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>boolean</type>
+        <definition>boolean com.valarmorghulis.music.SongManager.removeSong</definition>
+        <argsstring>(String songName)</argsstring>
+        <name>removeSong</name>
+        <qualifiedname>com.valarmorghulis.music.SongManager.removeSong</qualifiedname>
+        <param>
+          <type>String</type>
+          <declname>songName</declname>
+        </param>
+        <briefdescription>
+<para>Removes an existing song from the song table. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>songName</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The name of the song to be removed. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para><javadoccode>true</javadoccode> if the song was removed successfully; <javadoccode>false</javadoccode> otherwise. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/SongManager.java" line="93" column="20" bodyfile="music-app/src/main/java/com/valarmorghulis/music/SongManager.java" bodystart="93" bodyend="99"/>
+        <references refid="classcom_1_1valarmorghulis_1_1music_1_1_hash_table_1a9a4cedb8519f3f2543082e6081ab1bb2" compoundref="_hash_table_8java" startline="140" endline="151">com.valarmorghulis.music.HashTable&lt; K, V &gt;.remove</references>
+      </memberdef>
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_song_manager_1a6899cb3f9d1ecf0565f59792db295d64" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>boolean</type>
+        <definition>boolean com.valarmorghulis.music.SongManager.updateSong</definition>
+        <argsstring>(String oldSongName, Song updatedSong)</argsstring>
+        <name>updateSong</name>
+        <qualifiedname>com.valarmorghulis.music.SongManager.updateSong</qualifiedname>
+        <param>
+          <type>String</type>
+          <declname>oldSongName</declname>
+        </param>
+        <param>
+          <type><ref refid="classcom_1_1valarmorghulis_1_1music_1_1_song" kindref="compound">Song</ref></type>
+          <declname>updatedSong</declname>
+        </param>
+        <briefdescription>
+<para>Updates the details of an existing song. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>oldSongName</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The current name of the song to be updated. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>updatedSong</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The <computeroutput><ref refid="classcom_1_1valarmorghulis_1_1music_1_1_song" kindref="compound">Song</ref></computeroutput> object containing updated information. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para><javadoccode>true</javadoccode> if the song was updated successfully; <javadoccode>false</javadoccode> if a song with the new name already exists. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/SongManager.java" line="107" column="20" bodyfile="music-app/src/main/java/com/valarmorghulis/music/SongManager.java" bodystart="107" bodyend="115"/>
+        <references refid="classcom_1_1valarmorghulis_1_1music_1_1_hash_table_1a77c0de6adb803c49ab2f5965ad462f96" compoundref="_hash_table_8java" startline="123" endline="132">com.valarmorghulis.music.HashTable&lt; K, V &gt;.get</references>
+        <references refid="classcom_1_1valarmorghulis_1_1music_1_1_song_1a89b32e679680864e36ba52b5619a4f26" compoundref="_song_8java" startline="75" endline="77">com.valarmorghulis.music.Song.getSongName</references>
+        <references refid="classcom_1_1valarmorghulis_1_1music_1_1_hash_table_1a1dffd5f8847fc809c3d8509cee99fed0" compoundref="_hash_table_8java" startline="100" endline="115">com.valarmorghulis.music.HashTable&lt; K, V &gt;.put</references>
+        <references refid="classcom_1_1valarmorghulis_1_1music_1_1_hash_table_1a9a4cedb8519f3f2543082e6081ab1bb2" compoundref="_hash_table_8java" startline="140" endline="151">com.valarmorghulis.music.HashTable&lt; K, V &gt;.remove</references>
+      </memberdef>
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_song_manager_1ab4a7ffe5f7f457a12459a931f83c2d1f" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>boolean</type>
+        <definition>boolean com.valarmorghulis.music.SongManager.playSong</definition>
+        <argsstring>(String songName)</argsstring>
+        <name>playSong</name>
+        <qualifiedname>com.valarmorghulis.music.SongManager.playSong</qualifiedname>
+        <param>
+          <type>String</type>
+          <declname>songName</declname>
+        </param>
+        <briefdescription>
+<para>Plays the specified song by incrementing its play count. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>songName</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The name of the song to be played. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para><javadoccode>true</javadoccode> if the song exists and was played successfully; <javadoccode>false</javadoccode> otherwise. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/SongManager.java" line="122" column="20" bodyfile="music-app/src/main/java/com/valarmorghulis/music/SongManager.java" bodystart="122" bodyend="130"/>
+        <references refid="classcom_1_1valarmorghulis_1_1music_1_1_hash_table_1a77c0de6adb803c49ab2f5965ad462f96" compoundref="_hash_table_8java" startline="123" endline="132">com.valarmorghulis.music.HashTable&lt; K, V &gt;.get</references>
+        <references refid="classcom_1_1valarmorghulis_1_1music_1_1_song_1a7fb475d82ac730b3ffd67654621a49c2" compoundref="_song_8java" startline="154" endline="156">com.valarmorghulis.music.Song.incrementPlayCount</references>
+      </memberdef>
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_song_manager_1a8de373ec15e510be3a5808906b7f3aa3" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>Collection&lt; <ref refid="classcom_1_1valarmorghulis_1_1music_1_1_song" kindref="compound">Song</ref> &gt;</type>
+        <definition>Collection&lt; Song &gt; com.valarmorghulis.music.SongManager.getAllSongs</definition>
+        <argsstring>()</argsstring>
+        <name>getAllSongs</name>
+        <qualifiedname>com.valarmorghulis.music.SongManager.getAllSongs</qualifiedname>
+        <briefdescription>
+<para>Retrieves all songs from the song table. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para>A <computeroutput><ref refid="" kindref="compound">Collection</ref></computeroutput> of <computeroutput><ref refid="classcom_1_1valarmorghulis_1_1music_1_1_song" kindref="compound">Song</ref></computeroutput> objects representing all songs. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/SongManager.java" line="136" column="23" bodyfile="music-app/src/main/java/com/valarmorghulis/music/SongManager.java" bodystart="136" bodyend="138"/>
+        <references refid="classcom_1_1valarmorghulis_1_1music_1_1_hash_table_1adeca40c03d74b51c19ff51d1a61825dd" compoundref="_hash_table_8java" startline="196" endline="204">com.valarmorghulis.music.HashTable&lt; K, V &gt;.values</references>
+      </memberdef>
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_song_manager_1a24a4c17f6fe1728dae8876ecc5b0caf3" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>byte[]</type>
+        <definition>byte[] com.valarmorghulis.music.SongManager.compressSongName</definition>
+        <argsstring>(String songName)</argsstring>
+        <name>compressSongName</name>
+        <qualifiedname>com.valarmorghulis.music.SongManager.compressSongName</qualifiedname>
+        <param>
+          <type>String</type>
+          <declname>songName</declname>
+        </param>
+        <exceptions> throws IOException </exceptions>
+        <briefdescription>
+<para>Compresses the song name using Huffman coding. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>songName</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The name of the song to be compressed. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>A byte array representing the compressed song name. </para>
+</simplesect>
+<parameterlist kind="exception"><parameteritem>
+<parameternamelist>
+<parametername>IOException</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>If an I/O error occurs during compression. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/SongManager.java" line="146" column="17" bodyfile="music-app/src/main/java/com/valarmorghulis/music/SongManager.java" bodystart="146" bodyend="148"/>
+        <references refid="classcom_1_1valarmorghulis_1_1music_1_1_compression_manager_1a5c94dcba821ea410f6885a31be95f505" compoundref="_compression_manager_8java" startline="30" endline="39">com.valarmorghulis.music.CompressionManager.compressText</references>
+      </memberdef>
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_song_manager_1ab51695c402186333e0dcca1aad38a86a" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>String</type>
+        <definition>String com.valarmorghulis.music.SongManager.decompressSongName</definition>
+        <argsstring>(byte[] compressedData)</argsstring>
+        <name>decompressSongName</name>
+        <qualifiedname>com.valarmorghulis.music.SongManager.decompressSongName</qualifiedname>
+        <param>
+          <type>byte[]</type>
+          <declname>compressedData</declname>
+        </param>
+        <exceptions> throws IOException </exceptions>
+        <briefdescription>
+<para>Decompresses the song name using Huffman coding. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>compressedData</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The byte array representing the compressed song name. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>The decompressed song name as a <computeroutput><ref refid="" kindref="compound">String</ref></computeroutput>. </para>
+</simplesect>
+<parameterlist kind="exception"><parameteritem>
+<parameternamelist>
+<parametername>IOException</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>If an I/O error occurs during decompression. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/SongManager.java" line="156" column="19" bodyfile="music-app/src/main/java/com/valarmorghulis/music/SongManager.java" bodystart="156" bodyend="158"/>
+        <references refid="classcom_1_1valarmorghulis_1_1music_1_1_compression_manager_1a4c73d66354bdfdb397b2fb19ea103be4" compoundref="_compression_manager_8java" startline="51" endline="65">com.valarmorghulis.music.CompressionManager.decompressText</references>
+      </memberdef>
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_song_manager_1a247c5537ade365644a6f3f3f142ca82a" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void com.valarmorghulis.music.SongManager.saveCompressedSongs</definition>
+        <argsstring>()</argsstring>
+        <name>saveCompressedSongs</name>
+        <qualifiedname>com.valarmorghulis.music.SongManager.saveCompressedSongs</qualifiedname>
+        <briefdescription>
+<para>Saves songs with compressed song names to the persistent storage. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This method compresses the song names using <computeroutput><ref refid="classcom_1_1valarmorghulis_1_1music_1_1_compression_manager_1a5c94dcba821ea410f6885a31be95f505" kindref="member">CompressionManager#compressText(String)</ref></computeroutput> and saves the compressed data to the song file. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/SongManager.java" line="164" column="17" bodyfile="music-app/src/main/java/com/valarmorghulis/music/SongManager.java" bodystart="164" bodyend="176"/>
+        <references refid="classcom_1_1valarmorghulis_1_1music_1_1_compression_manager_1a5c94dcba821ea410f6885a31be95f505" compoundref="_compression_manager_8java" startline="30" endline="39">com.valarmorghulis.music.CompressionManager.compressText</references>
+        <references refid="classcom_1_1valarmorghulis_1_1music_1_1_hash_table_1a1dffd5f8847fc809c3d8509cee99fed0" compoundref="_hash_table_8java" startline="100" endline="115">com.valarmorghulis.music.HashTable&lt; K, V &gt;.put</references>
+        <references refid="classcom_1_1valarmorghulis_1_1music_1_1_hash_table_1adeca40c03d74b51c19ff51d1a61825dd" compoundref="_hash_table_8java" startline="196" endline="204">com.valarmorghulis.music.HashTable&lt; K, V &gt;.values</references>
+      </memberdef>
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_song_manager_1af7733bb0af3d320c37ff6b40960503f3" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void com.valarmorghulis.music.SongManager.loadCompressedSongs</definition>
+        <argsstring>()</argsstring>
+        <name>loadCompressedSongs</name>
+        <qualifiedname>com.valarmorghulis.music.SongManager.loadCompressedSongs</qualifiedname>
+        <briefdescription>
+<para>Loads songs with decompressed song names from the persistent storage. </para>
+        </briefdescription>
+        <detaileddescription>
+<para>This method reads compressed song names from the song file, decompresses them using <computeroutput><ref refid="classcom_1_1valarmorghulis_1_1music_1_1_compression_manager_1a4c73d66354bdfdb397b2fb19ea103be4" kindref="member">CompressionManager#decompressText(byte[])</ref></computeroutput>, and updates the song table accordingly. </para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/SongManager.java" line="182" column="17" bodyfile="music-app/src/main/java/com/valarmorghulis/music/SongManager.java" bodystart="182" bodyend="204"/>
+        <references refid="classcom_1_1valarmorghulis_1_1music_1_1_compression_manager_1a4c73d66354bdfdb397b2fb19ea103be4" compoundref="_compression_manager_8java" startline="51" endline="65">com.valarmorghulis.music.CompressionManager.decompressText</references>
+        <references refid="classcom_1_1valarmorghulis_1_1music_1_1_hash_table_1a77c0de6adb803c49ab2f5965ad462f96" compoundref="_hash_table_8java" startline="123" endline="132">com.valarmorghulis.music.HashTable&lt; K, V &gt;.get</references>
+        <references refid="classcom_1_1valarmorghulis_1_1music_1_1_hash_table_1afab280aaf7f9710bbd2334fdfa0439c6" compoundref="_hash_table_8java" startline="181" endline="189">com.valarmorghulis.music.HashTable&lt; K, V &gt;.keys</references>
+        <references refid="classcom_1_1valarmorghulis_1_1music_1_1_song_1af0f6d111eab0d3a977e9922942dea8c4" compoundref="_song_8java" startline="120" endline="122">com.valarmorghulis.music.Song.setSongName</references>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-func">
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_song_manager_1a3733dd106e86ae62bcb33878169183b0" prot="private" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type><ref refid="classcom_1_1valarmorghulis_1_1music_1_1_hash_table" kindref="compound">HashTable</ref>&lt; String, <ref refid="classcom_1_1valarmorghulis_1_1music_1_1_song" kindref="compound">Song</ref> &gt;</type>
+        <definition>HashTable&lt; String, Song &gt; com.valarmorghulis.music.SongManager.loadSongs</definition>
+        <argsstring>()</argsstring>
+        <name>loadSongs</name>
+        <qualifiedname>com.valarmorghulis.music.SongManager.loadSongs</qualifiedname>
+        <briefdescription>
+<para>Loads songs from the persistent storage into the hash table. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para>A <computeroutput><ref refid="classcom_1_1valarmorghulis_1_1music_1_1_hash_table" kindref="compound">HashTable</ref></computeroutput> containing all loaded songs. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/SongManager.java" line="45" column="23" bodyfile="music-app/src/main/java/com/valarmorghulis/music/SongManager.java" bodystart="45" bodyend="61"/>
+      </memberdef>
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_song_manager_1a2f8d698d8bb05eb8833b6fd315f189aa" prot="private" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void com.valarmorghulis.music.SongManager.saveSongs</definition>
+        <argsstring>()</argsstring>
+        <name>saveSongs</name>
+        <qualifiedname>com.valarmorghulis.music.SongManager.saveSongs</qualifiedname>
+        <briefdescription>
+<para>Saves the current state of songs to the persistent storage. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/SongManager.java" line="66" column="18" bodyfile="music-app/src/main/java/com/valarmorghulis/music/SongManager.java" bodystart="66" bodyend="72"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="music-app/src/main/java/com/valarmorghulis/music/SongManager.java" line="11" column="7" bodyfile="music-app/src/main/java/com/valarmorghulis/music/SongManager.java" bodystart="11" bodyend="205"/>
+    <listofallmembers>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_song_manager_1adb684a6d184d36abad60855198f5c897" prot="public" virt="non-virtual"><scope>com::valarmorghulis::music::SongManager</scope><name>addSong</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_song_manager_1a99611225aa1c7feae9e31d381705a8b5" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::SongManager</scope><name>compressionManager</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_song_manager_1a24a4c17f6fe1728dae8876ecc5b0caf3" prot="public" virt="non-virtual"><scope>com::valarmorghulis::music::SongManager</scope><name>compressSongName</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_song_manager_1ab51695c402186333e0dcca1aad38a86a" prot="public" virt="non-virtual"><scope>com::valarmorghulis::music::SongManager</scope><name>decompressSongName</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_song_manager_1a8de373ec15e510be3a5808906b7f3aa3" prot="public" virt="non-virtual"><scope>com::valarmorghulis::music::SongManager</scope><name>getAllSongs</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_song_manager_1af7733bb0af3d320c37ff6b40960503f3" prot="public" virt="non-virtual"><scope>com::valarmorghulis::music::SongManager</scope><name>loadCompressedSongs</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_song_manager_1a3733dd106e86ae62bcb33878169183b0" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::SongManager</scope><name>loadSongs</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_song_manager_1ab4a7ffe5f7f457a12459a931f83c2d1f" prot="public" virt="non-virtual"><scope>com::valarmorghulis::music::SongManager</scope><name>playSong</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_song_manager_1a62c4c0882e0e9bb3a77f124b9d6b423f" prot="public" virt="non-virtual"><scope>com::valarmorghulis::music::SongManager</scope><name>removeSong</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_song_manager_1a247c5537ade365644a6f3f3f142ca82a" prot="public" virt="non-virtual"><scope>com::valarmorghulis::music::SongManager</scope><name>saveCompressedSongs</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_song_manager_1a2f8d698d8bb05eb8833b6fd315f189aa" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::SongManager</scope><name>saveSongs</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_song_manager_1a47bfc2d371fa6747644c330d25934fd9" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::SongManager</scope><name>SONG_FILE</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_song_manager_1a5beff766a253679d8c3bc4854619d013" prot="public" virt="non-virtual"><scope>com::valarmorghulis::music::SongManager</scope><name>SongManager</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_song_manager_1afc8b36e6a29e31d7c63bc81bcd97b18c" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::SongManager</scope><name>songTable</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_song_manager_1a05c9e47bc68a8cd452d8351b770093a5" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::SongManager</scope><name>tableSize</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_song_manager_1a6899cb3f9d1ecf0565f59792db295d64" prot="public" virt="non-virtual"><scope>com::valarmorghulis::music::SongManager</scope><name>updateSong</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

@@ -1,0 +1,165 @@
+\doxysection{Genre\+Manager\+GUI.\+java}
+\hypertarget{_genre_manager_g_u_i_8java_source}{}\label{_genre_manager_g_u_i_8java_source}\index{music-\/app/src/main/java/com/valarmorghulis/music/GenreManagerGUI.java@{music-\/app/src/main/java/com/valarmorghulis/music/GenreManagerGUI.java}}
+\mbox{\hyperlink{_genre_manager_g_u_i_8java}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00001}00001\ }
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00006}00006\ \textcolor{keyword}{package\ }com.valarmorghulis.music;}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00007}00007\ }
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00008}00008\ \textcolor{keyword}{import}\ java.awt.BorderLayout;}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00009}00009\ \textcolor{keyword}{import}\ java.awt.GridLayout;}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00010}00010\ \textcolor{keyword}{import}\ java.util.Collection;}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00011}00011\ \textcolor{keyword}{import}\ javax.swing.*;}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00012}00012\ \textcolor{keyword}{import}\ java.awt.Color;}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00013}00013\ \textcolor{keyword}{import}\ java.awt.Font;}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00014}00014\ }
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00020}00020\ \textcolor{keyword}{class\ }GenreManagerGUI\ \textcolor{keyword}{extends}\ JFrame\ \{}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00024}00024\ \ \ \ \ \textcolor{keyword}{private}\ GenreManager\ genreManager;}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00025}00025\ \ \ \ \ }
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00029}00029\ \ \ \ \ \textcolor{keyword}{private}\ JList<Genre>\ genreJList;}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00030}00030\ \ \ \ \ }
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00034}00034\ \ \ \ \ \textcolor{keyword}{private}\ DefaultListModel<Genre>\ listModel;}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00035}00035\ }
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00040}00040\ \ \ \ \ \textcolor{keyword}{public}\ GenreManagerGUI(GenreManager\ genreManager)\ \{}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00041}00041\ \ \ \ \ \ \ \ \ getContentPane().setBackground(Color.BLACK);}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00042}00042\ \ \ \ \ \ \ \ \ this.genreManager\ =\ genreManager;}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00043}00043\ \ \ \ \ \ \ \ \ setTitle(\textcolor{stringliteral}{"{}Manage\ Genres"{}});}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00044}00044\ \ \ \ \ \ \ \ \ setSize(300,\ 400);}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00045}00045\ \ \ \ \ \ \ \ \ setDefaultCloseOperation(JFrame.DISPOSE\_ON\_CLOSE);}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00046}00046\ }
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00047}00047\ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ Liste\ Modeli\ ve\ JList}}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00048}00048\ \ \ \ \ \ \ \ \ listModel\ =\ \textcolor{keyword}{new}\ DefaultListModel<>();}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00049}00049\ \ \ \ \ \ \ \ \ genreJList\ =\ \textcolor{keyword}{new}\ JList<>(listModel);}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00050}00050\ \ \ \ \ \ \ \ \ genreJList.setForeground(Color.WHITE);}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00051}00051\ \ \ \ \ \ \ \ \ genreJList.setBackground(Color.BLACK);}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00052}00052\ \ \ \ \ \ \ \ \ genreJList.setFont(\textcolor{keyword}{new}\ Font(\textcolor{stringliteral}{"{}Tahoma"{}},\ Font.PLAIN,\ 13));}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00053}00053\ \ \ \ \ \ \ \ \ genreJList.setSelectionMode(ListSelectionModel.SINGLE\_SELECTION);}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00054}00054\ \ \ \ \ \ \ \ \ loadGenres();}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00055}00055\ \ \ \ \ \ \ \ \ getContentPane().setLayout(\textcolor{keyword}{null});}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00056}00056\ }
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00057}00057\ \ \ \ \ \ \ \ \ JScrollPane\ scrollPane\ =\ \textcolor{keyword}{new}\ JScrollPane(genreJList);}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00058}00058\ \ \ \ \ \ \ \ \ scrollPane.setBackground(\textcolor{keyword}{new}\ Color(216,\ 191,\ 216));}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00059}00059\ \ \ \ \ \ \ \ \ scrollPane.setBounds(10,\ 11,\ 108,\ 339);}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00060}00060\ \ \ \ \ \ \ \ \ getContentPane().add(scrollPane);}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00061}00061\ }
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00062}00062\ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ Sağ\ panel:\ Tür\ işlemleri}}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00063}00063\ \ \ \ \ \ \ \ \ JPanel\ buttonPanel\ =\ \textcolor{keyword}{new}\ JPanel();}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00064}00064\ \ \ \ \ \ \ \ \ buttonPanel.setBackground(Color.BLACK);}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00065}00065\ \ \ \ \ \ \ \ \ buttonPanel.setBounds(120,\ 11,\ 149,\ 211);}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00066}00066\ }
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00067}00067\ \ \ \ \ \ \ \ \ JButton\ addButton\ =\ \textcolor{keyword}{new}\ JButton(\textcolor{stringliteral}{"{}Add\ Genre"{}});}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00068}00068\ \ \ \ \ \ \ \ \ addButton.setBorderPainted(\textcolor{keyword}{false});}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00069}00069\ \ \ \ \ \ \ \ \ addButton.setBackground(\textcolor{keyword}{new}\ Color(216,\ 191,\ 216));}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00070}00070\ \ \ \ \ \ \ \ \ addButton.setBounds(25,\ 11,\ 110,\ 50);}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00071}00071\ \ \ \ \ \ \ \ \ addButton.addActionListener(e\ -\/>\ addGenre());}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00072}00072\ }
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00073}00073\ \ \ \ \ \ \ \ \ JButton\ editButton\ =\ \textcolor{keyword}{new}\ JButton(\textcolor{stringliteral}{"{}Edit\ Genre"{}});}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00074}00074\ \ \ \ \ \ \ \ \ editButton.setBorderPainted(\textcolor{keyword}{false});}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00075}00075\ \ \ \ \ \ \ \ \ editButton.setBackground(\textcolor{keyword}{new}\ Color(216,\ 191,\ 216));}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00076}00076\ \ \ \ \ \ \ \ \ editButton.setBounds(25,\ 76,\ 110,\ 50);}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00077}00077\ \ \ \ \ \ \ \ \ editButton.addActionListener(e\ -\/>\ editGenre());}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00078}00078\ }
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00079}00079\ \ \ \ \ \ \ \ \ JButton\ deleteButton\ =\ \textcolor{keyword}{new}\ JButton(\textcolor{stringliteral}{"{}Delete\ Genre"{}});}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00080}00080\ \ \ \ \ \ \ \ \ deleteButton.setBorderPainted(\textcolor{keyword}{false});}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00081}00081\ \ \ \ \ \ \ \ \ deleteButton.setBackground(\textcolor{keyword}{new}\ Color(216,\ 191,\ 216));}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00082}00082\ \ \ \ \ \ \ \ \ deleteButton.setBounds(25,\ 137,\ 110,\ 50);}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00083}00083\ \ \ \ \ \ \ \ \ deleteButton.addActionListener(e\ -\/>\ deleteGenre());}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00084}00084\ \ \ \ \ \ \ \ \ buttonPanel.setLayout(\textcolor{keyword}{null});}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00085}00085\ }
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00086}00086\ \ \ \ \ \ \ \ \ buttonPanel.add(addButton);}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00087}00087\ \ \ \ \ \ \ \ \ buttonPanel.add(editButton);}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00088}00088\ \ \ \ \ \ \ \ \ buttonPanel.add(deleteButton);}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00089}00089\ }
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00090}00090\ \ \ \ \ \ \ \ \ getContentPane().add(buttonPanel);}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00091}00091\ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00092}00092\ \ \ \ \ \ \ \ \ JLabel\ lblNewLabel\ =\ \textcolor{keyword}{new}\ JLabel();}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00093}00093\ \ \ \ \ \ \ \ \ lblNewLabel.setIcon(\textcolor{keyword}{new}\ ImageIcon(getClass().getResource(\textcolor{stringliteral}{"{}/assets/genre.png"{}})));}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00094}00094\ \ \ \ \ \ \ \ \ lblNewLabel.setBounds(47,\ 200,\ 230,\ 198);}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00095}00095\ \ \ \ \ \ \ \ \ getContentPane().add(lblNewLabel);}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00096}00096\ }
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00097}00097\ \ \ \ \ \ \ \ \ setVisible(\textcolor{keyword}{true});}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00098}00098\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00099}00099\ }
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00103}00103\ \ \ \ \ \textcolor{keyword}{private}\ \textcolor{keywordtype}{void}\ loadGenres()\ \{}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00104}00104\ \ \ \ \ \ \ \ \ Collection<Genre>\ genres\ =\ genreManager.getAllGenres();}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00105}00105\ \ \ \ \ \ \ \ \ listModel.clear();}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00106}00106\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{for}\ (Genre\ genre\ :\ genres)\ \{}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00107}00107\ \ \ \ \ \ \ \ \ \ \ \ \ listModel.addElement(genre);}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00108}00108\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00109}00109\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00110}00110\ }
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00114}00114\ \ \ \ \ \textcolor{keyword}{private}\ \textcolor{keywordtype}{void}\ addGenre()\ \{}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00115}00115\ \ \ \ \ \ \ \ \ JTextField\ nameField\ =\ \textcolor{keyword}{new}\ JTextField();}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00116}00116\ }
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00117}00117\ \ \ \ \ \ \ \ \ Object[]\ message\ =\ \{}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00118}00118\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{stringliteral}{"{}Genre\ Name:"{}},\ nameField}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00119}00119\ \ \ \ \ \ \ \ \ \};}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00120}00120\ }
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00121}00121\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ option\ =\ JOptionPane.showConfirmDialog(\textcolor{keyword}{this},\ message,\ \textcolor{stringliteral}{"{}Add\ New\ Genre"{}},\ JOptionPane.OK\_CANCEL\_OPTION);}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00122}00122\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (option\ ==\ JOptionPane.OK\_OPTION)\ \{}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00123}00123\ \ \ \ \ \ \ \ \ \ \ \ \ String\ name\ =\ nameField.getText().trim();}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00124}00124\ }
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00125}00125\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (name.isEmpty())\ \{}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00126}00126\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ JOptionPane.showMessageDialog(\textcolor{keyword}{this},\ \textcolor{stringliteral}{"{}Genre\ name\ must\ be\ filled."{}});}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00127}00127\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return};}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00128}00128\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00129}00129\ }
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00130}00130\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (genreManager.addGenre(name))\ \{}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00131}00131\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ listModel.addElement(\textcolor{keyword}{new}\ Genre(name));}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00132}00132\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ JOptionPane.showMessageDialog(\textcolor{keyword}{this},\ \textcolor{stringliteral}{"{}Genre\ added\ successfully."{}});}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00133}00133\ \ \ \ \ \ \ \ \ \ \ \ \ \}\ \textcolor{keywordflow}{else}\ \{}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00134}00134\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ JOptionPane.showMessageDialog(\textcolor{keyword}{this},\ \textcolor{stringliteral}{"{}Genre\ already\ exists\ or\ invalid\ name."{}});}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00135}00135\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00136}00136\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00137}00137\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00138}00138\ }
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00142}00142\ \ \ \ \ \textcolor{keyword}{private}\ \textcolor{keywordtype}{void}\ editGenre()\ \{}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00143}00143\ \ \ \ \ \ \ \ \ Genre\ selectedGenre\ =\ genreJList.getSelectedValue();}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00144}00144\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (selectedGenre\ ==\ \textcolor{keyword}{null})\ \{}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00145}00145\ \ \ \ \ \ \ \ \ \ \ \ \ JOptionPane.showMessageDialog(\textcolor{keyword}{this},\ \textcolor{stringliteral}{"{}Please\ select\ a\ genre\ to\ edit."{}});}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00146}00146\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return};}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00147}00147\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00148}00148\ }
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00149}00149\ \ \ \ \ \ \ \ \ JTextField\ nameField\ =\ \textcolor{keyword}{new}\ JTextField(selectedGenre.getGenreName());}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00150}00150\ }
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00151}00151\ \ \ \ \ \ \ \ \ Object[]\ message\ =\ \{}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00152}00152\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{stringliteral}{"{}Genre\ Name:"{}},\ nameField}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00153}00153\ \ \ \ \ \ \ \ \ \};}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00154}00154\ }
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00155}00155\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ option\ =\ JOptionPane.showConfirmDialog(\textcolor{keyword}{this},\ message,\ \textcolor{stringliteral}{"{}Edit\ Genre"{}},\ JOptionPane.OK\_CANCEL\_OPTION);}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00156}00156\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (option\ ==\ JOptionPane.OK\_OPTION)\ \{}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00157}00157\ \ \ \ \ \ \ \ \ \ \ \ \ String\ newName\ =\ nameField.getText().trim();}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00158}00158\ }
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00159}00159\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (newName.isEmpty())\ \{}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00160}00160\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ JOptionPane.showMessageDialog(\textcolor{keyword}{this},\ \textcolor{stringliteral}{"{}Genre\ name\ must\ be\ filled."{}});}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00161}00161\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return};}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00162}00162\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00163}00163\ }
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00164}00164\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (genreManager.updateGenre(selectedGenre.getGenreName(),\ newName))\ \{}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00165}00165\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ listModel.setElementAt(\textcolor{keyword}{new}\ Genre(newName),\ genreJList.getSelectedIndex());}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00166}00166\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ JOptionPane.showMessageDialog(\textcolor{keyword}{this},\ \textcolor{stringliteral}{"{}Genre\ updated\ successfully."{}});}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00167}00167\ \ \ \ \ \ \ \ \ \ \ \ \ \}\ \textcolor{keywordflow}{else}\ \{}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00168}00168\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ JOptionPane.showMessageDialog(\textcolor{keyword}{this},\ \textcolor{stringliteral}{"{}Failed\ to\ update\ genre.\ A\ name\ conflict\ might\ exist."{}});}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00169}00169\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00170}00170\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00171}00171\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00172}00172\ }
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00176}00176\ \ \ \ \ \textcolor{keyword}{private}\ \textcolor{keywordtype}{void}\ deleteGenre()\ \{}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00177}00177\ \ \ \ \ \ \ \ \ Genre\ selectedGenre\ =\ genreJList.getSelectedValue();}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00178}00178\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (selectedGenre\ ==\ \textcolor{keyword}{null})\ \{}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00179}00179\ \ \ \ \ \ \ \ \ \ \ \ \ JOptionPane.showMessageDialog(\textcolor{keyword}{this},\ \textcolor{stringliteral}{"{}Please\ select\ a\ genre\ to\ delete."{}});}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00180}00180\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return};}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00181}00181\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00182}00182\ }
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00183}00183\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ confirmation\ =\ JOptionPane.showConfirmDialog(\textcolor{keyword}{this},\ \textcolor{stringliteral}{"{}Are\ you\ sure\ you\ want\ to\ delete\ the\ genre:\ "{}}\ +\ selectedGenre.getGenreName()\ +\ \textcolor{stringliteral}{"{}?"{}},\ \textcolor{stringliteral}{"{}Confirm\ Delete"{}},\ JOptionPane.YES\_NO\_OPTION);}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00184}00184\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (confirmation\ ==\ JOptionPane.YES\_OPTION)\ \{}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00185}00185\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (genreManager.removeGenre(selectedGenre.getGenreName()))\ \{}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00186}00186\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ listModel.removeElement(selectedGenre);}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00187}00187\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ JOptionPane.showMessageDialog(\textcolor{keyword}{this},\ \textcolor{stringliteral}{"{}Genre\ deleted\ successfully."{}});}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00188}00188\ \ \ \ \ \ \ \ \ \ \ \ \ \}\ \textcolor{keywordflow}{else}\ \{}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00189}00189\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ JOptionPane.showMessageDialog(\textcolor{keyword}{this},\ \textcolor{stringliteral}{"{}Failed\ to\ delete\ genre."{}});}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00190}00190\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00191}00191\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00192}00192\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{_genre_manager_g_u_i_8java_source_l00193}00193\ \}}
+
+\end{DoxyCode}

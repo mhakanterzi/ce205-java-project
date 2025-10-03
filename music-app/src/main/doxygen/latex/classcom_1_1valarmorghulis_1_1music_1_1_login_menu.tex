@@ -1,0 +1,143 @@
+\doxysection{com.\+valarmorghulis.\+music.\+Login\+Menu Class Reference}
+\hypertarget{classcom_1_1valarmorghulis_1_1music_1_1_login_menu}{}\label{classcom_1_1valarmorghulis_1_1music_1_1_login_menu}\index{com.valarmorghulis.music.LoginMenu@{com.valarmorghulis.music.LoginMenu}}
+
+
+Provides a graphical user interface for user login, registration, and admin access.  
+
+
+Inheritance diagram for com.\+valarmorghulis.\+music.\+Login\+Menu\+:\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[height=2.000000cm]{classcom_1_1valarmorghulis_1_1music_1_1_login_menu}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_login_menu_ac51e9cf1d9a577c2dced9be7285e0d14}{Login\+Menu}} ()
+\begin{DoxyCompactList}\small\item\em Constructs the \doxylink{classcom_1_1valarmorghulis_1_1music_1_1_login_menu}{Login\+Menu} GUI. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Static Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+static void \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_login_menu_a9b6ee7f341d8ac7076489439c456bd97}{main}} (String\mbox{[}$\,$\mbox{]} args)
+\begin{DoxyCompactList}\small\item\em The entry point of the application. Initializes the \doxylink{classcom_1_1valarmorghulis_1_1music_1_1_login_menu}{Login\+Menu}. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Provides a graphical user interface for user login, registration, and admin access. 
+
+This class extends {\ttfamily \doxylink{}{JFrame}} and allows users to log in with existing credentials, register new accounts, or access the admin panel. It handles user data storage and retrieval using serialization. 
+
+Definition at line \mbox{\hyperlink{_login_menu_8java_source_l00018}{18}} of file \mbox{\hyperlink{_login_menu_8java_source}{Login\+Menu.\+java}}.
+
+
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{classcom_1_1valarmorghulis_1_1music_1_1_login_menu_ac51e9cf1d9a577c2dced9be7285e0d14}\index{com.valarmorghulis.music.LoginMenu@{com.valarmorghulis.music.LoginMenu}!LoginMenu@{LoginMenu}}
+\index{LoginMenu@{LoginMenu}!com.valarmorghulis.music.LoginMenu@{com.valarmorghulis.music.LoginMenu}}
+\doxysubsubsection{\texorpdfstring{LoginMenu()}{LoginMenu()}}
+{\footnotesize\ttfamily \label{classcom_1_1valarmorghulis_1_1music_1_1_login_menu_ac51e9cf1d9a577c2dced9be7285e0d14} 
+com.\+valarmorghulis.\+music.\+Login\+Menu.\+Login\+Menu (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Constructs the \doxylink{classcom_1_1valarmorghulis_1_1music_1_1_login_menu}{Login\+Menu} GUI. 
+
+
+
+Definition at line \mbox{\hyperlink{_login_menu_8java_source_l00045}{45}} of file \mbox{\hyperlink{_login_menu_8java_source}{Login\+Menu.\+java}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00045\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00046\ \ \ \ \ \ \ \ \ getContentPane().setBackground(Color.BLACK);}
+\DoxyCodeLine{00047\ \ \ \ \ \ \ \ \ setTitle(\textcolor{stringliteral}{"{}Login\ Menu"{}});}
+\DoxyCodeLine{00048\ \ \ \ \ \ \ \ \ setSize(675,\ 468);}
+\DoxyCodeLine{00049\ \ \ \ \ \ \ \ \ setDefaultCloseOperation(JFrame.EXIT\_ON\_CLOSE);}
+\DoxyCodeLine{00050\ }
+\DoxyCodeLine{00051\ \ \ \ \ \ \ \ \ JButton\ loginButton\ =\ \textcolor{keyword}{new}\ JButton(\textcolor{stringliteral}{"{}Login"{}});}
+\DoxyCodeLine{00052\ \ \ \ \ \ \ \ \ loginButton.setFont(\textcolor{keyword}{new}\ Font(\textcolor{stringliteral}{"{}Bookman\ Old\ Style"{}},\ Font.BOLD,\ 20));}
+\DoxyCodeLine{00053\ \ \ \ \ \ \ \ \ loginButton.setBackground(\textcolor{keyword}{new}\ Color(216,\ 191,\ 216));}
+\DoxyCodeLine{00054\ \ \ \ \ \ \ \ \ loginButton.setBorderPainted(\textcolor{keyword}{false});}
+\DoxyCodeLine{00055\ \ \ \ \ \ \ \ \ loginButton.setBounds(30,\ 298,\ 189,\ 49);}
+\DoxyCodeLine{00056\ \ \ \ \ \ \ \ \ loginButton.addActionListener(e\ -\/>\ login());}
+\DoxyCodeLine{00057\ }
+\DoxyCodeLine{00058\ \ \ \ \ \ \ \ \ JButton\ registerButton\ =\ \textcolor{keyword}{new}\ JButton(\textcolor{stringliteral}{"{}Register"{}});}
+\DoxyCodeLine{00059\ \ \ \ \ \ \ \ \ registerButton.setFont(\textcolor{keyword}{new}\ Font(\textcolor{stringliteral}{"{}Bookman\ Old\ Style"{}},\ Font.BOLD,\ 20));}
+\DoxyCodeLine{00060\ \ \ \ \ \ \ \ \ registerButton.setBackground(\textcolor{keyword}{new}\ Color(216,\ 191,\ 216));}
+\DoxyCodeLine{00061\ \ \ \ \ \ \ \ \ registerButton.setBorderPainted(\textcolor{keyword}{false});}
+\DoxyCodeLine{00062\ \ \ \ \ \ \ \ \ registerButton.setBounds(240,\ 298,\ 189,\ 49);}
+\DoxyCodeLine{00063\ \ \ \ \ \ \ \ \ registerButton.addActionListener(e\ -\/>\ register());}
+\DoxyCodeLine{00064\ }
+\DoxyCodeLine{00065\ \ \ \ \ \ \ \ \ JButton\ adminLoginButton\ =\ \textcolor{keyword}{new}\ JButton(\textcolor{stringliteral}{"{}Admin\ Login"{}});}
+\DoxyCodeLine{00066\ \ \ \ \ \ \ \ \ adminLoginButton.setFont(\textcolor{keyword}{new}\ Font(\textcolor{stringliteral}{"{}Bookman\ Old\ Style"{}},\ Font.BOLD,\ 20));}
+\DoxyCodeLine{00067\ \ \ \ \ \ \ \ \ adminLoginButton.setBackground(\textcolor{keyword}{new}\ Color(216,\ 191,\ 216));}
+\DoxyCodeLine{00068\ \ \ \ \ \ \ \ \ adminLoginButton.setBorderPainted(\textcolor{keyword}{false});}
+\DoxyCodeLine{00069\ \ \ \ \ \ \ \ \ adminLoginButton.setBounds(450,\ 298,\ 189,\ 49);}
+\DoxyCodeLine{00070\ \ \ \ \ \ \ \ \ adminLoginButton.addActionListener(e\ -\/>\ adminLogin());}
+\DoxyCodeLine{00071\ }
+\DoxyCodeLine{00072\ \ \ \ \ \ \ \ \ JButton\ exitButton\ =\ \textcolor{keyword}{new}\ JButton(\textcolor{stringliteral}{"{}Exit"{}});}
+\DoxyCodeLine{00073\ \ \ \ \ \ \ \ \ exitButton.setFont(\textcolor{keyword}{new}\ Font(\textcolor{stringliteral}{"{}Bookman\ Old\ Style"{}},\ Font.BOLD,\ 20));}
+\DoxyCodeLine{00074\ \ \ \ \ \ \ \ \ exitButton.setBackground(\textcolor{keyword}{new}\ Color(204,\ 153,\ 153));}
+\DoxyCodeLine{00075\ \ \ \ \ \ \ \ \ exitButton.setBorderPainted(\textcolor{keyword}{false});}
+\DoxyCodeLine{00076\ \ \ \ \ \ \ \ \ exitButton.setBounds(265,\ 365,\ 140,\ 38);}
+\DoxyCodeLine{00077\ \ \ \ \ \ \ \ \ exitButton.addActionListener(e\ -\/>\ System.exit(0));}
+\DoxyCodeLine{00078\ \ \ \ \ \ \ \ \ getContentPane().setLayout(\textcolor{keyword}{null});}
+\DoxyCodeLine{00079\ }
+\DoxyCodeLine{00080\ \ \ \ \ \ \ \ \ getContentPane().add(loginButton);}
+\DoxyCodeLine{00081\ \ \ \ \ \ \ \ \ getContentPane().add(registerButton);}
+\DoxyCodeLine{00082\ \ \ \ \ \ \ \ \ getContentPane().add(adminLoginButton);}
+\DoxyCodeLine{00083\ \ \ \ \ \ \ \ \ getContentPane().add(exitButton);}
+\DoxyCodeLine{00084\ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00085\ \ \ \ \ \ \ \ \ JLabel\ lblNewLabel\ =\ \textcolor{keyword}{new}\ JLabel();}
+\DoxyCodeLine{00086\ \ \ \ \ \ \ \ \ lblNewLabel.setBackground(\textcolor{keyword}{new}\ Color(255,\ 204,\ 153));}
+\DoxyCodeLine{00087\ \ \ \ \ \ \ \ \ lblNewLabel.setIcon(\textcolor{keyword}{new}\ ImageIcon(getClass().getResource(\textcolor{stringliteral}{"{}/assets/logoOnly.JPG"{}})));}
+\DoxyCodeLine{00088\ \ \ \ \ \ \ \ \ lblNewLabel.setBounds(106,\ -\/16,\ 430,\ 325);}
+\DoxyCodeLine{00089\ \ \ \ \ \ \ \ \ getContentPane().add(lblNewLabel);}
+\DoxyCodeLine{00090\ }
+\DoxyCodeLine{00091\ \ \ \ \ \ \ \ \ setVisible(\textcolor{keyword}{true});}
+\DoxyCodeLine{00092\ \ \ \ \ \}}
+
+\end{DoxyCode}
+
+
+Referenced by \mbox{\hyperlink{_login_menu_8java_source_l00038}{com.\+valarmorghulis.\+music.\+Login\+Menu.\+main()}}.
+
+
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classcom_1_1valarmorghulis_1_1music_1_1_login_menu_a9b6ee7f341d8ac7076489439c456bd97}\index{com.valarmorghulis.music.LoginMenu@{com.valarmorghulis.music.LoginMenu}!main@{main}}
+\index{main@{main}!com.valarmorghulis.music.LoginMenu@{com.valarmorghulis.music.LoginMenu}}
+\doxysubsubsection{\texorpdfstring{main()}{main()}}
+{\footnotesize\ttfamily \label{classcom_1_1valarmorghulis_1_1music_1_1_login_menu_a9b6ee7f341d8ac7076489439c456bd97} 
+static void com.\+valarmorghulis.\+music.\+Login\+Menu.\+main (\begin{DoxyParamCaption}\item[{String\mbox{[}$\,$\mbox{]}}]{args}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+
+
+The entry point of the application. Initializes the \doxylink{classcom_1_1valarmorghulis_1_1music_1_1_login_menu}{Login\+Menu}. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em args} & Command-\/line arguments (not used). \\
+\hline
+\end{DoxyParams}
+
+
+Definition at line \mbox{\hyperlink{_login_menu_8java_source_l00038}{38}} of file \mbox{\hyperlink{_login_menu_8java_source}{Login\+Menu.\+java}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00038\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00039\ \ \ \ \ \ \ \ \ \textcolor{keyword}{new}\ \mbox{\hyperlink{classcom_1_1valarmorghulis_1_1music_1_1_login_menu_ac51e9cf1d9a577c2dced9be7285e0d14}{LoginMenu}}();}
+\DoxyCodeLine{00040\ \ \ \ \ \}}
+
+\end{DoxyCode}
+
+
+References \mbox{\hyperlink{_login_menu_8java_source_l00045}{com.\+valarmorghulis.\+music.\+Login\+Menu.\+Login\+Menu()}}.
+
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+music-\/app/src/main/java/com/valarmorghulis/music/\mbox{\hyperlink{_login_menu_8java}{Login\+Menu.\+java}}\end{DoxyCompactItemize}

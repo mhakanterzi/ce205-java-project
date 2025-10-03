@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"><html xmlns="http://www.w3.org/1999/xhtml" lang="en"><head><meta http-equiv="Content-Type" content="text/html;charset=UTF-8"/><link rel="stylesheet" href="../jacoco-resources/report.css" type="text/css"/><link rel="shortcut icon" href="../jacoco-resources/report.gif" type="image/gif"/><title>ConnectedComponentsMenu.java</title><link rel="stylesheet" href="../jacoco-resources/prettify.css" type="text/css"/><script type="text/javascript" src="../jacoco-resources/prettify.js"></script></head><body onload="window['PR_TAB_WIDTH']=4;prettyPrint()"><div class="breadcrumb" id="breadcrumb"><span class="info"><a href="../jacoco-sessions.html" class="el_session">Sessions</a></span><a href="../index.html" class="el_report">music-app</a> &gt; <a href="index.source.html" class="el_package">com.valarmorghulis.music</a> &gt; <span class="el_source">ConnectedComponentsMenu.java</span></div><h1>ConnectedComponentsMenu.java</h1><pre class="source lang-java linenums">package com.valarmorghulis.music;
+
+import java.awt.BorderLayout;
+import java.util.List;
+import java.util.Set;
+
+import javax.swing.*;
+import java.awt.Color;
+import java.awt.Font;
+
+/**
+ * @class ConnectedComponentsMenu
+ * @brief Provides a graphical user interface to display connected components among artists.
+ *
+ * @details This class extends JFrame and offers a user interface for viewing connected components
+ * within the artist collaboration graph. It utilizes the GraphTraversal class to compute connected
+ * components and displays the results in a JTextArea. Users can refresh the displayed data using
+ * the provided button.
+ */
+class ConnectedComponentsMenu extends JFrame {
+    /**
+     * @brief Manages artist-related operations.
+     */
+    private ArtistManager artistManager;
+
+    /**
+     * @brief Handles graph traversal operations to find connected components.
+     */
+    private GraphTraversal graphTraversal;
+
+    /**
+     * @brief Text area to display the connected components results.
+     */
+    private JTextArea resultArea;
+
+    /**
+     * @brief Button to refresh and reload the connected components data.
+     */
+    private JButton refreshButton;
+
+    /**
+     * @brief Constructor for the ConnectedComponentsMenu class.
+     *
+     * @param artistManager The manager responsible for artist operations.
+     *
+     * @details Initializes the GUI components, sets up the layout, and loads the initial
+     * connected components data.
+     */
+<span class="fc" id="L49">    public ConnectedComponentsMenu(ArtistManager artistManager) {</span>
+<span class="fc" id="L50">        this.artistManager = artistManager;</span>
+<span class="fc" id="L51">        this.graphTraversal = new GraphTraversal(artistManager);</span>
+<span class="fc" id="L52">        setTitle(&quot;Connected Components&quot;);</span>
+<span class="fc" id="L53">        setSize(310, 500);</span>
+<span class="fc" id="L54">        setDefaultCloseOperation(JFrame.DISPOSE_ON_CLOSE);</span>
+<span class="fc" id="L55">        getContentPane().setLayout(null);</span>
+
+        /**
+         * @brief Initializes the JTextArea for displaying connected components.
+         */
+        // Result Area
+<span class="fc" id="L61">        resultArea = new JTextArea();</span>
+<span class="fc" id="L62">        resultArea.setForeground(Color.WHITE);</span>
+<span class="fc" id="L63">        resultArea.setFont(new Font(&quot;Tahoma&quot;, Font.PLAIN, 12));</span>
+<span class="fc" id="L64">        resultArea.setBackground(Color.BLACK);</span>
+<span class="fc" id="L65">        resultArea.setEditable(false);</span>
+<span class="fc" id="L66">        JScrollPane scrollPane = new JScrollPane(resultArea);</span>
+<span class="fc" id="L67">        scrollPane.setBackground(new Color(216, 191, 216));</span>
+<span class="fc" id="L68">        scrollPane.setBounds(0, 0, 293, 390);</span>
+<span class="fc" id="L69">        scrollPane.setBorder(BorderFactory.createTitledBorder(&quot;Connected Components&quot;));</span>
+<span class="fc" id="L70">        getContentPane().add(scrollPane);</span>
+
+        /**
+         * @brief Initializes the Refresh button to reload connected components.
+         */
+        // Refresh Button
+<span class="fc" id="L76">        refreshButton = new JButton(&quot;Refresh&quot;);</span>
+<span class="fc" id="L77">        refreshButton.setFont(new Font(&quot;Bookman Old Style&quot;, Font.BOLD, 14));</span>
+<span class="fc" id="L78">        refreshButton.setBackground(new Color(216, 191, 216));</span>
+<span class="fc" id="L79">        refreshButton.setBorderPainted(false);</span>
+<span class="fc" id="L80">        refreshButton.setBounds(72, 16, 136, 41);</span>
+<span class="fc" id="L81">        refreshButton.addActionListener(e -&gt; loadConnectedComponents());</span>
+
+        /**
+         * @brief Panel containing the Refresh button.
+         */
+<span class="fc" id="L86">        JPanel buttonPanel = new JPanel();</span>
+<span class="fc" id="L87">        buttonPanel.setBackground(Color.BLACK);</span>
+<span class="fc" id="L88">        buttonPanel.setBounds(0, 387, 293, 74);</span>
+<span class="fc" id="L89">        buttonPanel.setLayout(null);</span>
+<span class="fc" id="L90">        buttonPanel.add(refreshButton);</span>
+<span class="fc" id="L91">        getContentPane().add(buttonPanel);</span>
+
+        /**
+         * @brief Label to display an image/icon related to connected components.
+         */
+<span class="fc" id="L96">        JLabel lblNewLabel = new JLabel();</span>
+<span class="fc" id="L97">        lblNewLabel.setIcon(new ImageIcon(getClass().getResource(&quot;/assets/artist.png&quot;)));</span>
+<span class="fc" id="L98">        lblNewLabel.setBounds(83, 11, 445, 265);</span>
+<span class="fc" id="L99">        getContentPane().add(lblNewLabel);</span>
+
+<span class="fc" id="L101">        loadConnectedComponents();</span>
+<span class="fc" id="L102">        setVisible(true);</span>
+<span class="fc" id="L103">    }</span>
+
+    /**
+     * @brief Loads and displays the connected components in the JTextArea.
+     *
+     * @details This method retrieves all connected components using the GraphTraversal
+     * class, formats the data, and displays it in the resultArea JTextArea.
+     */
+    // Load Connected Components
+    private void loadConnectedComponents() {
+<span class="fc" id="L113">        List&lt;Set&lt;Artist&gt;&gt; components = graphTraversal.findConnectedComponents();</span>
+<span class="fc" id="L114">        StringBuilder sb = new StringBuilder();</span>
+<span class="fc" id="L115">        int count = 1;</span>
+<span class="fc bfc" id="L116" title="All 2 branches covered.">        for (Set&lt;Artist&gt; component : components) {</span>
+<span class="fc" id="L117">            sb.append(&quot;Component &quot;).append(count++).append(&quot;:\n&quot;);</span>
+<span class="fc bfc" id="L118" title="All 2 branches covered.">            for (Artist artist : component) {</span>
+<span class="fc" id="L119">                sb.append(&quot;- &quot;).append(artist.getArtistName()).append(&quot;\n&quot;);</span>
+<span class="fc" id="L120">            }</span>
+<span class="fc" id="L121">            sb.append(&quot;\n&quot;);</span>
+<span class="fc" id="L122">        }</span>
+<span class="fc" id="L123">        resultArea.setText(sb.toString());</span>
+<span class="fc" id="L124">    }</span>
+}
+</pre><div class="footer"><span class="right">Created with <a href="http://www.jacoco.org/jacoco">JaCoCo</a> 0.8.7.202105040129</span></div></body></html>

@@ -1,0 +1,292 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.12.0" xml:lang="en-US">
+  <compounddef id="classcom_1_1valarmorghulis_1_1music_1_1_genre_manager" kind="class" language="Java" prot="public">
+    <compoundname>com::valarmorghulis::music::GenreManager</compoundname>
+    <sectiondef kind="private-static-attrib">
+      <memberdef kind="variable" id="classcom_1_1valarmorghulis_1_1music_1_1_genre_manager_1a478e633e602505a4c8d18f35f53452b0" prot="private" static="yes" mutable="no">
+        <type>final String</type>
+        <definition>final String com.valarmorghulis.music.GenreManager.GENRE_FILE</definition>
+        <argsstring></argsstring>
+        <name>GENRE_FILE</name>
+        <qualifiedname>com.valarmorghulis.music.GenreManager.GENRE_FILE</qualifiedname>
+        <initializer>= &quot;Genres.bin&quot;</initializer>
+        <briefdescription>
+<para>The file path where genres are stored. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/GenreManager.java" line="20" column="33" bodyfile="music-app/src/main/java/com/valarmorghulis/music/GenreManager.java" bodystart="20" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-attrib">
+      <memberdef kind="variable" id="classcom_1_1valarmorghulis_1_1music_1_1_genre_manager_1a9449c498f26b0b377963fb21e78c82a1" prot="private" static="no" mutable="no">
+        <type><ref refid="classcom_1_1valarmorghulis_1_1music_1_1_hash_table" kindref="compound">HashTable</ref>&lt; String, Genre &gt;</type>
+        <definition>HashTable&lt;String, Genre&gt; com.valarmorghulis.music.GenreManager.genreTable</definition>
+        <argsstring></argsstring>
+        <name>genreTable</name>
+        <qualifiedname>com.valarmorghulis.music.GenreManager.genreTable</qualifiedname>
+        <briefdescription>
+<para>Hash table to store genres with genre name as the key. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/GenreManager.java" line="25" column="23" bodyfile="music-app/src/main/java/com/valarmorghulis/music/GenreManager.java" bodystart="25" bodyend="-1"/>
+      </memberdef>
+      <memberdef kind="variable" id="classcom_1_1valarmorghulis_1_1music_1_1_genre_manager_1ade85453fbde0d04ff92ba14cc186bb9c" prot="private" static="no" mutable="no">
+        <type>int</type>
+        <definition>int com.valarmorghulis.music.GenreManager.tableSize</definition>
+        <argsstring></argsstring>
+        <name>tableSize</name>
+        <qualifiedname>com.valarmorghulis.music.GenreManager.tableSize</qualifiedname>
+        <initializer>= 100</initializer>
+        <briefdescription>
+<para>The size of the hash table. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/GenreManager.java" line="30" column="17" bodyfile="music-app/src/main/java/com/valarmorghulis/music/GenreManager.java" bodystart="30" bodyend="-1"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_genre_manager_1ae55ddeec21fbbbb3f97dcef49ebfeec1" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>com.valarmorghulis.music.GenreManager.GenreManager</definition>
+        <argsstring>()</argsstring>
+        <name>GenreManager</name>
+        <qualifiedname>com.valarmorghulis.music.GenreManager.GenreManager</qualifiedname>
+        <briefdescription>
+<para>Constructs a <ref refid="classcom_1_1valarmorghulis_1_1music_1_1_genre_manager" kindref="compound">GenreManager</ref> and initializes the genre table by loading existing genres. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/GenreManager.java" line="35" column="12" bodyfile="music-app/src/main/java/com/valarmorghulis/music/GenreManager.java" bodystart="35" bodyend="37"/>
+      </memberdef>
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_genre_manager_1ade6b60ac4d4f7475862950839cf49871" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>boolean</type>
+        <definition>boolean com.valarmorghulis.music.GenreManager.addGenre</definition>
+        <argsstring>(String genreName)</argsstring>
+        <name>addGenre</name>
+        <qualifiedname>com.valarmorghulis.music.GenreManager.addGenre</qualifiedname>
+        <param>
+          <type>String</type>
+          <declname>genreName</declname>
+        </param>
+        <briefdescription>
+<para>Adds a new genre to the genre table. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>genreName</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The name of the genre to be added. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para><javadoccode>true</javadoccode> if the genre was added successfully; <javadoccode>false</javadoccode> otherwise. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/GenreManager.java" line="78" column="20" bodyfile="music-app/src/main/java/com/valarmorghulis/music/GenreManager.java" bodystart="78" bodyend="86"/>
+        <references refid="classcom_1_1valarmorghulis_1_1music_1_1_hash_table_1a77c0de6adb803c49ab2f5965ad462f96" compoundref="_hash_table_8java" startline="123" endline="132">com.valarmorghulis.music.HashTable&lt; K, V &gt;.get</references>
+        <references refid="classcom_1_1valarmorghulis_1_1music_1_1_hash_table_1a1dffd5f8847fc809c3d8509cee99fed0" compoundref="_hash_table_8java" startline="100" endline="115">com.valarmorghulis.music.HashTable&lt; K, V &gt;.put</references>
+      </memberdef>
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_genre_manager_1ac45d8a07ffe77751c0b6cabe68acdd51" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>boolean</type>
+        <definition>boolean com.valarmorghulis.music.GenreManager.removeGenre</definition>
+        <argsstring>(String genreName)</argsstring>
+        <name>removeGenre</name>
+        <qualifiedname>com.valarmorghulis.music.GenreManager.removeGenre</qualifiedname>
+        <param>
+          <type>String</type>
+          <declname>genreName</declname>
+        </param>
+        <briefdescription>
+<para>Removes an existing genre from the genre table. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>genreName</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The name of the genre to be removed. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para><javadoccode>true</javadoccode> if the genre was removed successfully; <javadoccode>false</javadoccode> otherwise. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/GenreManager.java" line="93" column="20" bodyfile="music-app/src/main/java/com/valarmorghulis/music/GenreManager.java" bodystart="93" bodyend="101"/>
+        <references refid="classcom_1_1valarmorghulis_1_1music_1_1_hash_table_1a77c0de6adb803c49ab2f5965ad462f96" compoundref="_hash_table_8java" startline="123" endline="132">com.valarmorghulis.music.HashTable&lt; K, V &gt;.get</references>
+        <references refid="classcom_1_1valarmorghulis_1_1music_1_1_hash_table_1a9a4cedb8519f3f2543082e6081ab1bb2" compoundref="_hash_table_8java" startline="140" endline="151">com.valarmorghulis.music.HashTable&lt; K, V &gt;.remove</references>
+      </memberdef>
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_genre_manager_1ab48d5ab588b8ddf48c297a23e0406136" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>boolean</type>
+        <definition>boolean com.valarmorghulis.music.GenreManager.updateGenre</definition>
+        <argsstring>(String oldName, String newName)</argsstring>
+        <name>updateGenre</name>
+        <qualifiedname>com.valarmorghulis.music.GenreManager.updateGenre</qualifiedname>
+        <param>
+          <type>String</type>
+          <declname>oldName</declname>
+        </param>
+        <param>
+          <type>String</type>
+          <declname>newName</declname>
+        </param>
+        <briefdescription>
+<para>Updates the name of an existing genre. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>oldName</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The current name of the genre. </para>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>newName</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The new name to be assigned to the genre. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para><javadoccode>true</javadoccode> if the genre was updated successfully; <javadoccode>false</javadoccode> otherwise. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/GenreManager.java" line="109" column="20" bodyfile="music-app/src/main/java/com/valarmorghulis/music/GenreManager.java" bodystart="109" bodyend="127"/>
+        <references refid="classcom_1_1valarmorghulis_1_1music_1_1_hash_table_1a77c0de6adb803c49ab2f5965ad462f96" compoundref="_hash_table_8java" startline="123" endline="132">com.valarmorghulis.music.HashTable&lt; K, V &gt;.get</references>
+        <references refid="classcom_1_1valarmorghulis_1_1music_1_1_hash_table_1a1dffd5f8847fc809c3d8509cee99fed0" compoundref="_hash_table_8java" startline="100" endline="115">com.valarmorghulis.music.HashTable&lt; K, V &gt;.put</references>
+        <references refid="classcom_1_1valarmorghulis_1_1music_1_1_hash_table_1a9a4cedb8519f3f2543082e6081ab1bb2" compoundref="_hash_table_8java" startline="140" endline="151">com.valarmorghulis.music.HashTable&lt; K, V &gt;.remove</references>
+      </memberdef>
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_genre_manager_1ac847d0a7c66c5afd92405c6f6e6dca1d" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>Collection&lt; Genre &gt;</type>
+        <definition>Collection&lt; Genre &gt; com.valarmorghulis.music.GenreManager.getAllGenres</definition>
+        <argsstring>()</argsstring>
+        <name>getAllGenres</name>
+        <qualifiedname>com.valarmorghulis.music.GenreManager.getAllGenres</qualifiedname>
+        <briefdescription>
+<para>Retrieves all genres from the genre table. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para>A <javadoccode>Collection</javadoccode> of <javadoccode>Genre</javadoccode> objects representing all genres. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/GenreManager.java" line="133" column="23" bodyfile="music-app/src/main/java/com/valarmorghulis/music/GenreManager.java" bodystart="133" bodyend="135"/>
+        <references refid="classcom_1_1valarmorghulis_1_1music_1_1_hash_table_1adeca40c03d74b51c19ff51d1a61825dd" compoundref="_hash_table_8java" startline="196" endline="204">com.valarmorghulis.music.HashTable&lt; K, V &gt;.values</references>
+      </memberdef>
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_genre_manager_1a08afb657e584b29ccb3fac8454968f91" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>Genre</type>
+        <definition>Genre com.valarmorghulis.music.GenreManager.getGenre</definition>
+        <argsstring>(String genreName)</argsstring>
+        <name>getGenre</name>
+        <qualifiedname>com.valarmorghulis.music.GenreManager.getGenre</qualifiedname>
+        <param>
+          <type>String</type>
+          <declname>genreName</declname>
+        </param>
+        <briefdescription>
+<para>Retrieves a specific genre by its name. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>genreName</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>The name of the genre to retrieve. </para>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+<simplesect kind="return"><para>The <javadoccode>Genre</javadoccode> object if found; <javadoccode>null</javadoccode> otherwise. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/GenreManager.java" line="142" column="18" bodyfile="music-app/src/main/java/com/valarmorghulis/music/GenreManager.java" bodystart="142" bodyend="144"/>
+        <references refid="classcom_1_1valarmorghulis_1_1music_1_1_hash_table_1a77c0de6adb803c49ab2f5965ad462f96" compoundref="_hash_table_8java" startline="123" endline="132">com.valarmorghulis.music.HashTable&lt; K, V &gt;.get</references>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="private-func">
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_genre_manager_1ac0a322ceea39d567fe9e2a1ec9208649" prot="private" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type><ref refid="classcom_1_1valarmorghulis_1_1music_1_1_hash_table" kindref="compound">HashTable</ref>&lt; String, Genre &gt;</type>
+        <definition>HashTable&lt; String, Genre &gt; com.valarmorghulis.music.GenreManager.loadGenres</definition>
+        <argsstring>()</argsstring>
+        <name>loadGenres</name>
+        <qualifiedname>com.valarmorghulis.music.GenreManager.loadGenres</qualifiedname>
+        <briefdescription>
+<para>Loads genres from the persistent storage into the hash table. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><simplesect kind="return"><para>A <ref refid="classcom_1_1valarmorghulis_1_1music_1_1_hash_table" kindref="compound">HashTable</ref> containing all loaded genres. </para>
+</simplesect>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/GenreManager.java" line="44" column="23" bodyfile="music-app/src/main/java/com/valarmorghulis/music/GenreManager.java" bodystart="44" bodyend="60"/>
+      </memberdef>
+      <memberdef kind="function" id="classcom_1_1valarmorghulis_1_1music_1_1_genre_manager_1ac8099db3972dfc223a7249ea684186ff" prot="private" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type>void</type>
+        <definition>void com.valarmorghulis.music.GenreManager.saveGenres</definition>
+        <argsstring>()</argsstring>
+        <name>saveGenres</name>
+        <qualifiedname>com.valarmorghulis.music.GenreManager.saveGenres</qualifiedname>
+        <briefdescription>
+<para>Saves the current state of genres to the persistent storage. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="music-app/src/main/java/com/valarmorghulis/music/GenreManager.java" line="65" column="18" bodyfile="music-app/src/main/java/com/valarmorghulis/music/GenreManager.java" bodystart="65" bodyend="71"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>Manages music genres including addition, removal, update, and retrieval of genres. </para>
+    </briefdescription>
+    <detaileddescription>
+<para>This class handles the storage and manipulation of music genres using a hash table. It supports operations such as adding a new genre, removing an existing genre, updating genre names, and fetching genres from persistent storage. </para>
+    </detaileddescription>
+    <location file="music-app/src/main/java/com/valarmorghulis/music/GenreManager.java" line="16" column="7" bodyfile="music-app/src/main/java/com/valarmorghulis/music/GenreManager.java" bodystart="16" bodyend="145"/>
+    <listofallmembers>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_genre_manager_1ade6b60ac4d4f7475862950839cf49871" prot="public" virt="non-virtual"><scope>com::valarmorghulis::music::GenreManager</scope><name>addGenre</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_genre_manager_1a478e633e602505a4c8d18f35f53452b0" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::GenreManager</scope><name>GENRE_FILE</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_genre_manager_1ae55ddeec21fbbbb3f97dcef49ebfeec1" prot="public" virt="non-virtual"><scope>com::valarmorghulis::music::GenreManager</scope><name>GenreManager</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_genre_manager_1a9449c498f26b0b377963fb21e78c82a1" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::GenreManager</scope><name>genreTable</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_genre_manager_1ac847d0a7c66c5afd92405c6f6e6dca1d" prot="public" virt="non-virtual"><scope>com::valarmorghulis::music::GenreManager</scope><name>getAllGenres</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_genre_manager_1a08afb657e584b29ccb3fac8454968f91" prot="public" virt="non-virtual"><scope>com::valarmorghulis::music::GenreManager</scope><name>getGenre</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_genre_manager_1ac0a322ceea39d567fe9e2a1ec9208649" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::GenreManager</scope><name>loadGenres</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_genre_manager_1ac45d8a07ffe77751c0b6cabe68acdd51" prot="public" virt="non-virtual"><scope>com::valarmorghulis::music::GenreManager</scope><name>removeGenre</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_genre_manager_1ac8099db3972dfc223a7249ea684186ff" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::GenreManager</scope><name>saveGenres</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_genre_manager_1ade85453fbde0d04ff92ba14cc186bb9c" prot="private" virt="non-virtual"><scope>com::valarmorghulis::music::GenreManager</scope><name>tableSize</name></member>
+      <member refid="classcom_1_1valarmorghulis_1_1music_1_1_genre_manager_1ab48d5ab588b8ddf48c297a23e0406136" prot="public" virt="non-virtual"><scope>com::valarmorghulis::music::GenreManager</scope><name>updateGenre</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>
